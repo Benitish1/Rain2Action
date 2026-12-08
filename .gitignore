@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime output
+*.log
+backend/model_store/*
+!backend/model_store/.gitkeep
+
+# Raw public datasets (about 40 MB; re-download with backend/scripts/download_public_data.py)
+backend/data/raw/
+
+# Secrets
+.env
