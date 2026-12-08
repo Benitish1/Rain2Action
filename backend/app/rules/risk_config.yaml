@@ -1,0 +1,30 @@
+# Risk classification configuration.
+#
+# STATUS: PLACEHOLDER. These cut-offs were chosen by the development team for the
+# prototype only. They are NOT official warning criteria and must be reviewed and
+# approved by Meteo Rwanda / MINEMA before any operational use (SRS FR-018).
+approval_status: placeholder
+approved_by: null
+
+# The model estimates the probability that at least one significant
+# rainfall-related impact (flooding, landslide, infrastructure damage) is
+# reported in a sector during the 72-hour assessment window.
+risk_categories:
+  - name: Low
+    min_probability: 0.0
+  - name: Moderate
+    min_probability: 0.03
+  - name: High
+    min_probability: 0.10
+  - name: Very High
+    min_probability: 0.25
+
+# Data-quality rules (FR-023): missing data is never treated as low risk.
+data_quality:
+  min_obs_days_last_7: 6        # observed days required in the 7 days before issue
+  min_obs_fraction_last_30: 0.8 # observed fraction required in the 30 days before issue
+  require_forecast: true
+  require_terrain: true
+
+# Notifications (FR-037) are created for these categories in operational runs.
+notify_categories: [High, Very High]
