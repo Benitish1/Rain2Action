@@ -1,0 +1,76 @@
+# Recommendation rules (SRS FR-028, FR-029, section 4.2 Module D).
+#
+# Recommendations are produced ONLY from this table: no free-form text generation.
+# STATUS: DRAFT. The wording below was written for the prototype and must be
+# reviewed and approved by MINEMA / Meteo Rwanda before operational use.
+# Every generated recommendation also needs human review (FR-030) before distribution.
+#
+# Conditions (all must hold):
+#   categories:            assessment risk categories the rule applies to
+#   min_forecast_72h_mm:   forecast 72 h rainfall at or above
+#   min_forecast_pct:      forecast percentile vs local climatology at or above (0-100)
+#   min_obs_7d_mm:         observed rainfall over the previous 7 days at or above
+#   min_steep_fraction:    share of sector area with slope >= 15 degrees
+#   min_population_density people per km2
+#   min_health_facilities, min_schools, min_main_roads_km
+#
+# Templates can use: {area}, {district}, {category}, {fc72}, {fc_pct}, {obs7},
+# {steep_pct}, {population}, {health}, {schools}, {roads_km}, {window}
+
+approval_status: draft
+rules:
+  - id: MON-01
+    category: Monitoring
+    priority: 2
+    when: { categories: [Moderate, High, Very High] }
+    text: "Monitor rainfall observations and forecast updates for {area} closely during {window}."
+    rationale: "{area} is assessed {category}: forecast rainfall of {fc72} mm over 72 h ({fc_pct} percentile for this time of year)."
+
+  - id: DRN-01
+    category: Drainage
+    priority: 1
+    when: { categories: [High, Very High], min_population_density: 1000 }
+    text: "Inspect and clear drainage channels and culverts in densely populated parts of {area} before {window}."
+    rationale: "Assessed {category} with a population density of about {population_density} people/km2, where blocked drainage commonly worsens surface flooding."
+
+  - id: SLP-01
+    category: Landslide preparedness
+    priority: 1
+    when: { categories: [High, Very High], min_steep_fraction: 0.35 }
+    text: "Review landslide preparedness for households on steep slopes in {area}; identify safe gathering points in advance."
+    rationale: "{steep_pct}% of {area} has slopes of 15 degrees or more and the assessment is {category}, after {obs7} mm of rain in the past 7 days."
+
+  - id: SAT-01
+    category: Antecedent conditions
+    priority: 2
+    when: { categories: [Moderate, High, Very High], min_obs_7d_mm: 50 }
+    text: "Treat soils in {area} as already wet: lower the attention threshold for reports of runoff, river rise or ground movement."
+    rationale: "{obs7} mm of rain has been observed in the past 7 days, which reduces the ground's capacity to absorb further rain."
+
+  - id: INF-01
+    category: Infrastructure access
+    priority: 2
+    when: { categories: [High, Very High], min_main_roads_km: 5 }
+    text: "Review access along main roads crossing {area} ({roads_km} km) and pre-identify alternative routes."
+    rationale: "Main roads cross a sector assessed {category}; disruption could affect access for response services."
+
+  - id: HLT-01
+    category: Critical facilities
+    priority: 2
+    when: { categories: [High, Very High], min_health_facilities: 1 }
+    text: "Confirm that the {health} health facility(ies) mapped in {area} have continuity arrangements for {window}."
+    rationale: "Health facilities are located inside a sector assessed {category} (OpenStreetMap; facility list may be incomplete)."
+
+  - id: COM-01
+    category: Communication
+    priority: 1
+    when: { categories: [Very High] }
+    text: "Coordinate with Meteo Rwanda and MINEMA on whether an approved advisory should be shared with communities in {area} through official channels."
+    rationale: "Assessed Very High. Public advisories may only be issued through approved institutional procedures."
+
+  - id: COM-02
+    category: Communication
+    priority: 3
+    when: { categories: [High] }
+    text: "Brief the {district} District disaster-management focal point on the assessment for {area}."
+    rationale: "Assessed High for {window}; early awareness supports timely local preparedness."
