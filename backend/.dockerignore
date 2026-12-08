@@ -1,0 +1,6 @@
+.venv
+__pycache__
+.pytest_cache
+*.log
+model_store/*
+data/raw
