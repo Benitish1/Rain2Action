@@ -1,0 +1,8 @@
+{
+  "boundaries": "geoBoundaries gbOpen RWA (CC BY 4.0)",
+  "elevation": "Copernicus GLO-90 DEM (zonal mean)",
+  "slope": "Derived from Copernicus GLO-90 DEM at 90 m",
+  "population_estimate": "WorldPop 2020 UN-adjusted, 100 m (CC BY 4.0)",
+  "health_facilities": "OpenStreetMap contributors (ODbL), completeness varies",
+  "schools": "OpenStreetMap contributors (ODbL), completeness varies"
+}
