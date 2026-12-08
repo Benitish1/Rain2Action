@@ -1,0 +1,37 @@
+# API
+fastapi==0.165.2
+uvicorn==0.56.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+PyJWT==2.15.1
+bcrypt==5.1.0
+PyYAML==6.0.4
+
+# Database (PostgreSQL + PostGIS)
+SQLAlchemy==2.1.10
+GeoAlchemy2==0.21.0
+psycopg[binary]==3.3.10
+
+# Data and modelling
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+
+# Geospatial and gridded rainfall
+shapely==2.2.0
+pyproj==3.8.0
+geopandas==1.2.1
+rasterio==1.5.2
+rasterstats==0.23.0
+xarray==2026.12.0
+netCDF4==1.7.5.1.post1
+
+# Scripts and tests
+requests==2.34.2
+httpx==0.29.0
+pytest==9.2.0
