@@ -1,0 +1,56 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4,
+     -1.7
+    ]
+   },
+   "properties": {
+    "event_time": "2026-12-05T15:00:00+02:00",
+    "impact_category": "landslide",
+    "description": "Demo: slope failure reported near a feeder road",
+    "severity": "medium",
+    "verification_status": "unverified"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.06,
+     -1.95
+    ]
+   },
+   "properties": {
+    "event_time": "2026-12-05T15:00:00+02:00",
+    "impact_category": "urban_flooding",
+    "description": "Demo: water over road after intense shower",
+    "severity": "low",
+    "verification_status": "unverified"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.61,
+     -1.52
+    ]
+   },
+   "properties": {
+    "event_time": "2026-12-05T15:00:00+02:00",
+    "impact_category": "flooding",
+    "description": "Demo: river overflow affecting fields",
+    "severity": "medium",
+    "verification_status": "unverified"
+   }
+  }
+ ]
+}
