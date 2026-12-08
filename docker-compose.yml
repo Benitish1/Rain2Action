@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: rain2action
+      POSTGRES_USER: rain2action
+      POSTGRES_PASSWORD: rain2action
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rain2action -d rain2action"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    profiles: ["full"]
+    environment:
+      R2A_DATABASE_URL: postgresql+psycopg://rain2action:rain2action@db:5432/rain2action
+      R2A_JWT_SECRET: ${R2A_JWT_SECRET:-change-me}
+      R2A_CORS_ORIGINS: '["http://localhost:8080"]'
+    volumes:
+      - ./backend/model_store:/app/model_store
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+
+  web:
+    build: ./frontend
+    profiles: ["full"]
+    depends_on: [api]
+    ports:
+      - "8080:80"
+
+volumes:
+  pgdata:
