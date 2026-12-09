@@ -1,0 +1,19 @@
+# Render Blueprint: the Rain2Action API as a Docker web service.
+# The database is external (Neon or Render Postgres with PostGIS); paste its URL as R2A_DATABASE_URL.
+services:
+  - type: web
+    name: rain2action-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free            # see README "Deployment": assessments and retraining need more than 512 MB
+    healthCheckPath: /api/health
+    envVars:
+      - key: R2A_DATABASE_URL
+        sync: false       # postgresql+psycopg://USER:PASSWORD@HOST/DB?sslmode=require
+      - key: R2A_JWT_SECRET
+        generateValue: true
+      - key: R2A_DEMO_MODE
+        value: "true"
+      - key: R2A_CORS_ORIGINS
+        value: '["https://rain2action-ai.vercel.app"]'
