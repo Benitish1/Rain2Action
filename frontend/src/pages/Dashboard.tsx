@@ -2,7 +2,8 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { Link, useNavigate } from 'react-router-dom'
 import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
-import { RISK_COLOR, d, dt, mm, n0, pct, prob, windowLabel } from '../lib/format'
+import { CATEGORIES, RISK_COLOR, RISK_FILL, d, dt, mm, n0, pct, prob, windowLabel } from '../lib/format'
+import { downloadCsv } from '../lib/csv'
 import { Alert, Card, Disclaimer, ErrorBox, Icon, KindTag, Loading, RiskBadge, Stat } from '../components/ui'
 import { Legend, RiskMap } from '../components/RiskMap'
 import { Chart } from '../components/Chart'
@@ -48,11 +49,18 @@ export default function Dashboard() {
             {r ? `, valid ${windowLabel(r.valid_from, r.valid_to)}` : ''}. Welcome, {user?.full_name}.
           </p>
         </div>
+        <button className="btn no-print" onClick={() => window.print()} title="Print or save as PDF">
+          <Icon name="print" size={16} /> Print briefing
+        </button>
         {can('run_assessment') && (
-          <button className="btn primary" disabled={run.isPending} onClick={() => run.mutate(s.today)}>
+          <button className="btn primary no-print" disabled={run.isPending} onClick={() => run.mutate(s.today)}>
             <Icon name="play" size={16} /> {run.isPending ? 'Running assessment…' : `Run assessment for ${d(s.today)}`}
           </button>
         )}
+      </div>
+      <div className="print-only print-head">
+        <b>Rain2Action AI · Situation briefing</b> · printed {new Date().toLocaleString('en-GB')}
+        {r ? ` · assessment issued ${d(r.issue_date)}, valid ${windowLabel(r.valid_from, r.valid_to)}` : ''}
       </div>
       {r && <RunHeader run={r} />}
       {run.error && <ErrorBox error={run.error} />}
@@ -67,12 +75,18 @@ export default function Dashboard() {
       )}
 
       <div className="grid g4">
-        <Stat label="Very High" value={c['Very High'] ?? 0} foot="sectors" accent={RISK_COLOR['Very High']} />
-        <Stat label="High" value={c.High ?? 0} foot="sectors" accent={RISK_COLOR.High} />
-        <Stat label="Moderate" value={c.Moderate ?? 0} foot="sectors" accent={RISK_COLOR.Moderate} />
+        <Stat label="Very High" value={c['Very High'] ?? 0} foot={`of ${da.sectors} sectors`} accent={RISK_COLOR['Very High']}
+          share={(c['Very High'] ?? 0) / (da.sectors || 1)} />
+        <Stat label="High" value={c.High ?? 0} foot={`of ${da.sectors} sectors`} accent={RISK_COLOR.High}
+          share={(c.High ?? 0) / (da.sectors || 1)} />
+        <Stat label="Moderate" value={c.Moderate ?? 0} foot={`of ${da.sectors} sectors`} accent={RISK_COLOR.Moderate}
+          share={(c.Moderate ?? 0) / (da.sectors || 1)} />
         <Stat label="Insufficient data" value={c['Insufficient Data'] ?? 0}
-          foot="sectors that could not be assessed" accent={RISK_COLOR['Insufficient Data']} />
+          foot="could not be assessed (not low risk)" accent={RISK_COLOR['Insufficient Data']}
+          share={(c['Insufficient Data'] ?? 0) / (da.sectors || 1)} />
       </div>
+
+      {r && <Distribution counts={c} />}
 
       <div className="grid g-main">
         <Card title="Sector risk map" subtitle="Click a sector to open its assessment"
@@ -85,7 +99,18 @@ export default function Dashboard() {
           </div>
         </Card>
         <Card title="Locations requiring attention" subtitle="Sectors assessed High or Very High, highest likelihood first"
-          bodyClass="card-body scroll" className="" >
+          bodyClass="card-body scroll" className=""
+          actions={s.attention.length > 0 && (
+            <button className="btn sm no-print" title="Download this list as CSV"
+              onClick={() => downloadCsv(`rain2action-attention-${r?.issue_date ?? s.today}.csv`, [
+                { key: 'area_name', label: 'Sector' }, { key: 'district', label: 'District' }, { key: 'province', label: 'Province' },
+                { key: 'risk_category', label: 'Assessed risk' }, { key: 'likelihood', label: 'Likelihood of impact' },
+                { key: 'forecast_72h_mm', label: 'Forecast 72h (mm)' },
+              ], s.attention.map((a: any) => ({ ...a, likelihood: prob(a.risk_score) })),
+              `Rain2Action AI prototype. ${da.observation_kinds?.includes('simulated') ? 'SIMULATED demonstration data. ' : ''}Decision-support estimate, not an official warning.`)}>
+              <Icon name="download" size={14} /> CSV
+            </button>
+          )}>
           {s.attention.length === 0 ? (
             <div className="empty">No sector is assessed High or Very High.</div>
           ) : (
@@ -187,5 +212,38 @@ export default function Dashboard() {
       </div>
       <Disclaimer compact />
     </>
+  )
+}
+
+/** Every sector in one segmented bar, so the share of each category reads at a glance. */
+function Distribution({ counts }: { counts: Record<string, number> }) {
+  const total = CATEGORIES.reduce((t, k) => t + (counts[k] ?? 0), 0) || 1
+  return (
+    <section className="card dist" aria-label="National risk distribution">
+      <div className="row between wrap" style={{ marginBottom: 8 }}>
+        <h2>National risk distribution</h2>
+        <span className="subtle">{total} sectors</span>
+      </div>
+      <div className="dist-bar" role="img"
+        aria-label={CATEGORIES.map((k) => `${k}: ${counts[k] ?? 0}`).join(', ')}>
+        {CATEGORIES.map((k) => {
+          const v = counts[k] ?? 0
+          if (!v) return null
+          return (
+            <span key={k} className={k === 'Insufficient Data' ? 'hatch' : ''} title={`${k}: ${v} sectors (${pct(v / total)})`}
+              style={{ flexGrow: v, background: k === 'Low' ? RISK_FILL.Low : RISK_COLOR[k] }} />
+          )
+        })}
+      </div>
+      <div className="row wrap dist-legend">
+        {CATEGORIES.map((k) => (
+          <span key={k} className="row" style={{ gap: 6 }}>
+            <span className={`sw ${k === 'Insufficient Data' ? 'hatch' : ''}`}
+              style={{ background: k === 'Low' ? RISK_FILL.Low : RISK_COLOR[k] }} />
+            {k} <b className="num">{counts[k] ?? 0}</b> <span className="subtle num">{pct((counts[k] ?? 0) / total)}</span>
+          </span>
+        ))}
+      </div>
+    </section>
   )
 }
