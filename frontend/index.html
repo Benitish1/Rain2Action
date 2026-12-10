@@ -5,6 +5,16 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rain2Action AI</title>
+    <meta name="theme-color" content="#0d3b4f" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <script>
+      // Apply the saved theme before first paint so there is no light flash.
+      try {
+        var t = localStorage.getItem('r2a-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+        document.documentElement.dataset.theme = t
+      } catch (e) {}
+    </script>
     <meta name="description" content="Rain2Action AI: rainfall impact decision support for Rwanda (prototype)" />
   </head>
   <body>
