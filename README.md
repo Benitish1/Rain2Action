@@ -2,6 +2,8 @@
 
 **Weather intelligence and climate-impact decision support for Rwanda.**
 
+**Live demo:** https://rain2action-ai.vercel.app (frontend). Sign-in works only once the API is running on Render; see [Deployment](#deployment-vercel--render--postgres).
+
 Rain2Action AI turns rainfall observations and forecasts into sector-level estimates of the likelihood of significant impacts from heavy rain: flooding, landslides and infrastructure damage. It explains each estimate, compares it with history, and drafts preparedness actions for authorised staff to review.
 
 > **Status: prototype for discussion with Meteo Rwanda and MINEMA.**
@@ -14,14 +16,15 @@ Rain2Action AI turns rainfall observations and forecasts into sector-level estim
 1. [What it does](#what-it-does)
 2. [Quick start (local development)](#quick-start-local-development)
 3. [Quick start (Docker)](#quick-start-docker)
-4. [Demo accounts and walkthrough](#demo-accounts-and-walkthrough)
-5. [Architecture](#architecture)
-6. [Data sources and licences](#data-sources-and-licences)
-7. [The impact model](#the-impact-model)
-8. [Moving from demo to real data](#moving-from-demo-to-real-data)
-9. [Testing](#testing)
-10. [Limitations](#limitations)
-11. [Project layout](#project-layout)
+4. [Deployment (Vercel + Render + Postgres)](#deployment-vercel--render--postgres)
+5. [Demo accounts and walkthrough](#demo-accounts-and-walkthrough)
+6. [Architecture](#architecture)
+7. [Data sources and licences](#data-sources-and-licences)
+8. [The impact model](#the-impact-model)
+9. [Moving from demo to real data](#moving-from-demo-to-real-data)
+10. [Testing](#testing)
+11. [Limitations](#limitations)
+12. [Project layout](#project-layout)
 
 ---
 
@@ -37,6 +40,7 @@ Rain2Action AI turns rainfall observations and forecasts into sector-level estim
 | **Historical validation** (FR-036, FR-041) | Daily hits, misses and false alarms for past assessments, plus a map comparing any past issue date with what was later reported. |
 | **Model performance** (FR-040 to FR-043) | Versioned models, chronological train, validation and test splits, a spatial hold-out, calibration, performance at each threshold and by region, candidate comparison, and a check that every input pushes risk in the physically expected direction. Analysts can retrain and activate a model from the UI. |
 | **Data management** (FR-005 to FR-009) | A dataset registry with source and licence, and imports for station observations, area rainfall, forecasts, impact reports (CSV, JSON, GeoJSON) and rainfall grids (NetCDF, GeoTIFF). Every import produces a row-level validation report. Failed imports stay on record. |
+| **Usability** | Light and dark themes (saved per browser; printing always uses light). Quick search with **Ctrl+K** or **/** to jump to any sector, district or page. A printable situation briefing (or save as PDF) and CSV export of the sectors needing attention; both carry the simulated-data label and the not-an-official-warning note. Installable as a web app. |
 | **Access control and audit** (NFR-011 to NFR-016) | Six roles (admin, meteorologist, disaster officer, district authority, researcher, viewer), JWT sign-in, bcrypt passwords, and an audit log of sign-ins, runs, reviews, imports and model changes. |
 
 ## Quick start (local development)
@@ -111,6 +115,8 @@ Open http://localhost:8080. Nginx serves the built frontend and proxies `/api` t
 3. **Seed it from your machine.** Run `R2A_DATABASE_URL=<that url> python scripts/seed.py` inside `backend/`. This takes about 20 minutes, plus upload time. The trained model is stored in the database, so the API container needs no disk.
 4. **Create the API on Render.** Choose *New → Blueprint*, select the repository, and paste the same `R2A_DATABASE_URL` when asked. Render generates `R2A_JWT_SECRET`.
 5. **Check the service URL.** If Render names it anything other than `rain2action-api.onrender.com`, update the `/api` rewrite in `frontend/vercel.json` and redeploy the frontend: run `vercel deploy --prod` inside `frontend/`.
+
+> **Always deploy the frontend from `frontend/`.** Run from the repository root, Vercel finds no `package.json` and the build fails (`npm run build exited with 254`).
 
 **Sizing (the full demo data):**
 
