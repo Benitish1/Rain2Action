@@ -1,0 +1,10 @@
+{
+  "name": "Rain2Action AI",
+  "short_name": "Rain2Action",
+  "description": "Rainfall impact decision support for Rwanda (prototype, not an official warning service)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d3b4f",
+  "theme_color": "#0d3b4f",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
