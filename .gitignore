@@ -19,3 +19,6 @@ backend/data/raw/
 
 # Secrets
 .env
+
+.vercel
+.env*
