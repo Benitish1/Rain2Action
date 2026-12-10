@@ -96,6 +96,28 @@ docker compose --profile full up -d --build
 
 Open http://localhost:8080. Nginx serves the built frontend and proxies `/api` to the API container. Trained models are written to `backend/model_store/`, which is mounted into the container.
 
+## Deployment (Vercel + Render + Postgres)
+
+| Part | Host | Config |
+|---|---|---|
+| Frontend | Vercel, https://rain2action-ai.vercel.app | `frontend/vercel.json`. Vercel forwards `/api/*` to the Render service, so the browser sees a single origin. |
+| API | Render (Docker web service) | `render.yaml` (Blueprint), built from `backend/Dockerfile` |
+| Database | Any Postgres with PostGIS: Neon, Render Postgres or Supabase | Set `R2A_DATABASE_URL` on Render |
+
+**Steps:**
+
+1. **Push this repository to GitHub.**
+2. **Create the database.** For example, create a Neon project and copy its connection string. Change the scheme to `postgresql+psycopg://` and keep `?sslmode=require`.
+3. **Seed it from your machine.** Run `R2A_DATABASE_URL=<that url> python scripts/seed.py` inside `backend/`. This takes about 20 minutes, plus upload time. The trained model is stored in the database, so the API container needs no disk.
+4. **Create the API on Render.** Choose *New → Blueprint*, select the repository, and paste the same `R2A_DATABASE_URL` when asked. Render generates `R2A_JWT_SECRET`.
+5. **Check the service URL.** If Render names it anything other than `rain2action-api.onrender.com`, update the `/api` rewrite in `frontend/vercel.json` and redeploy the frontend: run `vercel deploy --prod` inside `frontend/`.
+
+**Sizing (the full demo data):**
+
+- **Database size.** The database is about 1.1 GB: 13 years of daily rainfall and forecasts for 416 sectors. That is larger than the Neon free tier (0.5 GB) and Render's free Postgres (1 GB), so use a paid tier, or a shorter simulated history.
+- **API memory.** Viewing pages fits in 512 MB. **Running an assessment or retraining** loads the whole rainfall history into memory and needs about 2 GB (Render *Standard*). On a 512 MB instance, use the precomputed demo runs and avoid the *Run assessment* button.
+- **Free-tier sleep.** Render's free instances sleep when idle. The first request afterwards can take about a minute, and Vercel may time out while it waits, so reload the page once.
+
 ## Demo accounts and walkthrough
 
 Every demo account uses the password **`Rain2Action!demo`**. In demo mode, the sign-in page also has one-click buttons.
