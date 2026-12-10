@@ -3,12 +3,15 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
+import { useTheme } from '../lib/theme'
+import { QuickSearch } from './QuickSearch'
 import { Icon, Loading } from './ui'
 
 type Item = { to: string; label: string; icon: string; perm?: string; badge?: number }
 
 export function Layout() {
   const { user, logout, can } = useAuth()
+  const { theme, toggle } = useTheme()
   const nav = useNavigate()
   const health = useQuery({ queryKey: ['health'], queryFn: () => api('/health'), staleTime: 300_000 })
   const notes = useQuery({ queryKey: ['notifications'], queryFn: () => api('/notifications'), refetchInterval: 60_000 })
@@ -84,12 +87,22 @@ export function Layout() {
           </div>
         )}
         <header className="topbar">
+          <button className="search-trigger" onClick={() => window.dispatchEvent(new Event('r2a-search'))}>
+            <Icon name="search" size={16} />
+            <span>Search sectors, districts…</span>
+            <kbd>Ctrl K</kbd>
+          </button>
           <div className="spacer" />
+          <button className="btn ghost" onClick={toggle} aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+            title={theme === 'dark' ? 'Light theme' : 'Dark theme'}>
+            <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
+          </button>
           <button className="btn ghost" onClick={() => nav('/notifications')} aria-label={`Notifications, ${pending} pending`}>
             <Icon name="bell" />
             {pending > 0 && <span className="badge count">{pending}</span>}
           </button>
-          <div className="col" style={{ gap: 0, alignItems: 'flex-end' }}>
+          <span className="avatar" aria-hidden="true">{initials(user?.full_name)}</span>
+          <div className="col who" style={{ gap: 0 }}>
             <b style={{ fontSize: 13 }}>{user?.full_name}</b>
             <span className="subtle">
               {user?.role_label}
@@ -101,6 +114,7 @@ export function Layout() {
           </button>
         </header>
         <main className="content">
+          <QuickSearch />
           <Suspense fallback={<Loading />}>
             <Outlet />
           </Suspense>
@@ -108,4 +122,8 @@ export function Layout() {
       </div>
     </div>
   )
+}
+
+function initials(name?: string) {
+  return (name ?? '?').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('')
 }
