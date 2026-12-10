@@ -94,8 +94,12 @@ def copy_rows(table: str, columns: list[str], df: pd.DataFrame, batch: int = 100
     raw = engine.raw_connection()
     try:
         with raw.cursor() as cur:
-            # bulk load: skip per-row foreign-key triggers (data is generated from the same DB ids)
-            cur.execute("SET session_replication_role = replica")
+            # bulk load: skip per-row foreign-key triggers (data is generated from the same DB ids).
+            # Needs superuser; managed hosts such as Neon refuse it, and the load just runs slower.
+            try:
+                cur.execute("SET session_replication_role = replica")
+            except Exception:
+                raw.rollback()
             with cur.copy(f"COPY {table} ({', '.join(columns)}) FROM STDIN WITH (FORMAT csv, NULL '\\N')") as cp:
                 for start in range(0, len(df), batch):  # stream in batches so memory stays bounded
                     cp.write(df.iloc[start:start + batch].to_csv(index=False, header=False, na_rep="\\N"))
