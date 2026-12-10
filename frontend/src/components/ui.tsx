@@ -20,6 +20,12 @@ const PATHS: Record<string, string> = {
   upload: 'M9 16h6v-6h4l-7-7-7 7h4zm-4 2h14v2H5z',
   arrow: 'M8.6 16.6 13.2 12 8.6 7.4 10 6l6 6-6 6z',
   back: 'M15.4 16.6 10.8 12l4.6-4.6L14 6l-6 6 6 6z',
+  search: 'M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z',
+  sun: 'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zm0 19h2v3h-2zM1 11h3v2H1zm19 0h3v2h-3zM4.2 5.6l1.4-1.4 2.1 2.1-1.4 1.4zm12.1 12.1 1.4-1.4 2.1 2.1-1.4 1.4zM4.2 18.4l2.1-2.1 1.4 1.4-2.1 2.1zM16.3 6.3l2.1-2.1 1.4 1.4-2.1 2.1z',
+  moon: 'M12.3 2a10 10 0 1 0 9.7 12.4A8 8 0 0 1 12.3 2z',
+  print: 'M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3zm-3 11H8v-5h8v5zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM18 3H6v4h12V3z',
+  download: 'M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z',
+  pulse: 'M3 13h4l3-8 4 14 3-6h4v-2h-5.2L14 14.6 10 1 6.3 11H3z',
 }
 
 export function Icon({ name, size = 18, color = 'currentColor' }: { name: string; size?: number; color?: string }) {
@@ -80,12 +86,15 @@ export function Card({ title, actions, children, className = '', bodyClass = 'ca
   )
 }
 
-export function Stat({ label, value, foot, accent }: { label: string; value: ReactNode; foot?: ReactNode; accent?: string }) {
+export function Stat({ label, value, foot, accent, share }: {
+  label: string; value: ReactNode; foot?: ReactNode; accent?: string; share?: number
+}) {
   return (
-    <div className="card stat" style={accent ? { borderTop: `3px solid ${accent}` } : undefined}>
-      <span className="label">{label}</span>
+    <div className="card stat" style={accent ? { ['--stat-accent' as any]: accent } : undefined}>
+      <span className="label">{accent && <span className="stat-dot" />}{label}</span>
       <span className="value">{value}</span>
       {foot && <span className="foot">{foot}</span>}
+      {share != null && <Bar value={share} color={accent} />}
     </div>
   )
 }
