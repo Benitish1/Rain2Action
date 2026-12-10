@@ -97,7 +97,14 @@ def load_active_model(db: Session) -> LoadedModel | None:
     if rec is None:
         return None
     if rec.model_id not in _cache:
-        bundle = joblib.load(artifact_file(rec.artifact_path))
+        path = artifact_file(rec.artifact_path)
+        if not path.exists():  # e.g. a fresh container: restore the file from the database copy
+            blob = db.scalar(select(ModelVersion.artifact_blob).where(ModelVersion.model_id == rec.model_id))
+            if blob is None:
+                raise FileNotFoundError(f"Model artifact {path.name} is missing and has no database copy")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(blob)
+        bundle = joblib.load(path)
         _cache[rec.model_id] = LoadedModel(rec, bundle["estimator"], bundle["algorithm"], bundle["features"], bundle.get("train_median", {}))
     return _cache[rec.model_id]
 
@@ -306,6 +313,7 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
         },
         deployment_status="candidate",
         artifact_path=path.name,  # relative to settings.model_store, so the store can move
+        artifact_blob=path.read_bytes(),
         trained_on_simulated_data=simulated,
         known_limitations=[
             *(["Trained and evaluated on SIMULATED rainfall and impact records: metrics show that the "
