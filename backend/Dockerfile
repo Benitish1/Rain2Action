@@ -13,4 +13,5 @@ RUN useradd --create-home r2a && mkdir -p model_store && chown -R r2a model_stor
 USER r2a
 
 EXPOSE 8000
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]
+# Hosts such as Render set $PORT; default 8000 for docker compose
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
