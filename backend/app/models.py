@@ -16,6 +16,7 @@ from sqlalchemy import (
     ForeignKey,
     Index,
     Integer,
+    LargeBinary,
     String,
     Text,
     UniqueConstraint,
@@ -266,6 +267,8 @@ class ModelVersion(Base):
     evaluation_metrics: Mapped[dict] = mapped_column(JSONB)
     deployment_status: Mapped[str] = mapped_column(String(20), default="candidate")  # active, candidate, archived
     artifact_path: Mapped[str] = mapped_column(String(400))
+    # Copy of the artifact, so hosts without a persistent disk can restore the model file.
+    artifact_blob: Mapped[bytes | None] = mapped_column(LargeBinary, nullable=True, deferred=True)
     trained_on_simulated_data: Mapped[bool] = mapped_column(Boolean, default=True)
     known_limitations: Mapped[list | None] = mapped_column(JSONB, nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
