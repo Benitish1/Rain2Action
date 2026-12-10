@@ -5,6 +5,7 @@ import L, { type Layer, type PathOptions } from 'leaflet'
 import type { Feature, FeatureCollection } from 'geojson'
 import { api } from '../lib/api'
 import { CATEGORIES, RISK_COLOR, RISK_FILL, n0, prob } from '../lib/format'
+import { useTheme } from '../lib/theme'
 
 export type AreaRow = {
   area_id: number
@@ -94,10 +95,13 @@ export function RiskMap({
 }) {
   const geo = useGeo(level)
   const districts = useGeo('district')
+  const dark = useTheme().theme === 'dark'
+  const edge = dark ? '#121e26' : '#ffffff'
+  const selEdge = dark ? '#5cc8d8' : '#0d3b4f'
   const byId = useMemo(() => new Map(rows.map((r) => [r.area_id, r])), [rows])
   const version = useMemo(
-    () => `${level}-${rows.length}-${rows.map((r) => r.risk_category[0]).join('')}-${selectedId}-${focus?.district_id}-${focus?.province_id}-${visibleCategories?.join()}`,
-    [level, rows, selectedId, focus, visibleCategories],
+    () => `${dark}-${level}-${rows.length}-${rows.map((r) => r.risk_category[0]).join('')}-${selectedId}-${focus?.district_id}-${focus?.province_id}-${visibleCategories?.join()}`,
+    [level, rows, selectedId, focus, visibleCategories, dark],
   )
 
   const style = (f?: Feature): PathOptions => {
@@ -111,7 +115,7 @@ export function RiskMap({
     const custom = colorBy?.(r)
     const fill = custom ?? (cat === 'Insufficient Data' ? `url(#${HATCH_ID})` : RISK_FILL[cat] ?? '#f1f3f5')
     return {
-      color: sel ? '#0d3b4f' : '#ffffff',
+      color: sel ? selEdge : edge,
       weight: sel ? 3 : level === 'sector' ? 0.6 : 1.2,
       fillColor: fill,
       fillOpacity: hidden || outOfFocus ? 0.12 : cat === 'Low' ? 0.75 : 0.9,
@@ -122,7 +126,7 @@ export function RiskMap({
   const onEach = (f: Feature, layer: Layer) => {
     const p = f.properties as any
     const r = byId.get(p.area_id)
-    const where = level === 'sector' && r?.district ? `<div style="color:#4f5d69">${r.district} District</div>` : ''
+    const where = level === 'sector' && r?.district ? `<div style="color:var(--ink-2)">${r.district} District</div>` : ''
     const cat = r?.risk_category ?? 'Not assessed'
     const sw = `<span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${RISK_COLOR[cat] ?? '#ccc'};margin-right:5px"></span>`
     const extra =
@@ -130,7 +134,7 @@ export function RiskMap({
         ? `<div>Likelihood of impact: <b>${prob(r.risk_score)}</b></div>` +
           (r.forecast_72h_mm != null ? `<div>Forecast 72 h: <b>${n0(r.forecast_72h_mm)} mm</b></div>` : '') +
           (r.observed_72h_mm != null ? `<div>Observed 72 h: <b>${n0(r.observed_72h_mm)} mm</b></div>` : '') +
-          (r.impacts?.length ? `<div style="color:#b42323"><b>${r.impacts.length} impact report(s)</b></div>` : '') +
+          (r.impacts?.length ? `<div style="color:var(--err-ink)"><b>${r.impacts.length} impact report(s)</b></div>` : '') +
           (r.category_counts ? `<div>${Object.entries(r.category_counts).map(([k, v]) => `${k}: ${v}`).join(' · ')}</div>` : '')
         : ''
     layer.bindTooltip(
@@ -139,7 +143,7 @@ export function RiskMap({
     )
     layer.on({
       click: () => r && onSelect?.(r),
-      mouseover: (e: any) => e.target.setStyle({ weight: 2.5, color: '#0d3b4f' }),
+      mouseover: (e: any) => e.target.setStyle({ weight: 2.5, color: selEdge }),
       mouseout: (e: any) => e.target.setStyle(style(f)),
     })
   }
@@ -156,8 +160,8 @@ export function RiskMap({
         <HatchPattern />
         {geo.data && <GeoJSON key={version} data={geo.data} style={style} onEachFeature={onEach} />}
         {level === 'sector' && districts.data && (
-          <GeoJSON key="district-lines" data={districts.data} interactive={false}
-            style={{ color: '#2b3a46', weight: 1.4, fill: false, opacity: 0.55 }} />
+          <GeoJSON key={`district-lines-${dark}`} data={districts.data} interactive={false}
+            style={{ color: dark ? '#c9d6de' : '#2b3a46', weight: 1.4, fill: false, opacity: 0.55 }} />
         )}
         {markers && markers.length > 0 && (
           <GeoJSON key={`m-${markers.length}-${version}`}
