@@ -29,7 +29,7 @@ export default function Login() {
     try {
       await login(creds?.[0] ?? email, creds?.[1] ?? password)
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Sign-in failed')
+      setError((err instanceof Error && err.message) || 'Sign-in failed. Please try again.')
     } finally {
       setBusy(false)
     }
