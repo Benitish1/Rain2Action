@@ -189,7 +189,8 @@ def simulate(
     outage = sectors.district_code.values == "RW-D-nyamasheke"
     obs[observed_days - 9 :, outage] = np.nan
     # a historical outage
-    gap_start = int(np.where(all_dates == pd.Timestamp("2019-03-10"))[0][0])
+    hit = np.where(all_dates == pd.Timestamp("2019-03-10"))[0]
+    gap_start = int(hit[0]) if len(hit) else min(400, observed_days // 3)  # shorter histories: early in the series
     obs[gap_start : gap_start + 20, sectors.district_code.values == "RW-D-kirehe"] = np.nan
 
     note = (
