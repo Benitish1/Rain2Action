@@ -4,6 +4,7 @@ import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
 import { d, dt, n0, pct } from '../lib/format'
 import { Alert, Card, ErrorBox, Loading, Stat } from '../components/ui'
+import { useConfirm } from '../components/Confirm'
 import { Chart } from '../components/Chart'
 
 const f3 = (v: number | null | undefined) => (v == null ? '–' : v.toFixed(3))
@@ -18,6 +19,7 @@ const bandStart = (label: string) => (label.startsWith('<') ? -1 : label.startsW
 
 export default function ModelPerformance() {
   const { can } = useAuth()
+  const confirm = useConfirm()
   const qc = useQueryClient()
   const list = useQuery({ queryKey: ['models'], queryFn: () => api('/models'), refetchInterval: (q) => (q.state.data?.training?.running ? 5000 : false) })
   const [sel, setSel] = useState<number | null>(null)
@@ -38,7 +40,13 @@ export default function ModelPerformance() {
           <p>Evaluation on held-out data, by version (FR-040 to FR-043). Training and testing are separated in time.</p>
         </div>
         {can('train_models') && (
-          <button className="btn" disabled={list.data.training.running || train.isPending} onClick={() => train.mutate()}>
+          <button className="btn" disabled={list.data.training.running || train.isPending} onClick={async () => {
+            if (await confirm({
+              title: 'Retrain the model?',
+              message: 'A new candidate version is trained on the full history. It is not used for assessments until you activate it. Training takes a few minutes.',
+              confirmLabel: 'Start training',
+            })) train.mutate()
+          }}>
             {list.data.training.running ? 'Training…' : 'Retrain as candidate'}
           </button>
         )}
@@ -57,7 +65,14 @@ export default function ModelPerformance() {
                 <td>{dt(x.created_at)}</td>
                 <td className="r num">{f3(x.headline.roc_auc)}</td><td className="r num">{f3(x.headline.pr_auc)}</td><td className="r num">{pct(x.recall_high)}</td>
                 <td className="r">{can('train_models') && x.deployment_status !== 'active' && (
-                  <button className="btn sm" onClick={(e) => { e.stopPropagation(); activate.mutate(x.model_id) }}>Activate</button>
+                  <button className="btn sm" onClick={async (e) => {
+                    e.stopPropagation()
+                    if (await confirm({
+                      title: `Activate model ${x.version}?`,
+                      message: 'All new assessments will use this version. The current active model is kept and can be reactivated later.',
+                      confirmLabel: 'Activate',
+                    })) activate.mutate(x.model_id)
+                  }}>Activate</button>
                 )}</td>
               </tr>
             ))}
