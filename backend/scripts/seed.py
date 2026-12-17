@@ -218,7 +218,7 @@ def main() -> int:
     cols = ["area_id", "event_time", "impact_category", "description", "severity", "verification_status",
             "data_source", "data_kind", "dataset_id"]
     copy_rows("impact_reports", cols, imp[cols])
-    log(f"  impact_reports: {len(imp):,} rows ({len(imp) / ((ref - SIM_START).days / 365.25):.0f}/year)", t0)
+    log(f"  impact_reports: {len(imp):,} rows ({len(imp) / ((ref - sim_start).days / 365.25):.0f}/year)", t0)
 
     db.commit()
     with engine.begin() as conn:
