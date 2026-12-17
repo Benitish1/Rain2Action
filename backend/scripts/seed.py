@@ -243,7 +243,12 @@ def main() -> int:
     db.commit()
 
     log("Training model (this takes a minute)", t0)
-    rec = risk_model.train_and_register(db, version="0.1.0")
+    split = {}
+    if sim_start > SIM_START:  # short history: train on all but the last two years, validate, then test
+        split = dict(train_end=date(ref.year - 2, 12, 31), val_end=date(ref.year - 1, 12, 31))
+        if split["train_end"] < sim_start:
+            raise SystemExit("--start-year leaves no training years; use at least 3 years of history")
+    rec = risk_model.train_and_register(db, version="0.1.0", **split)
     log(f"  active model {rec.version} ({rec.algorithm}); test metrics: {risk_model.summarize(rec)}", t0)
 
     from app.services.features import load_cube
