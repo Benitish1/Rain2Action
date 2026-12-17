@@ -225,7 +225,7 @@ def main() -> int:
         for tbl in ("area_rainfall_daily", "weather_forecasts", "impact_reports"):
             conn.execute(text(f"ANALYZE {tbl}"))
     for d in db.query(Dataset).filter(Dataset.data_kind == "simulated"):
-        d.temporal_coverage_start, d.temporal_coverage_end = SIM_START, ref
+        d.temporal_coverage_start, d.temporal_coverage_end = sim_start, ref
         d.description = (d.description or "") + " " + sim.scenario_note if d.category == "forecast" else d.description
 
     log("Thresholds and users", t0)
