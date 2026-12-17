@@ -112,7 +112,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--backtest-days", type=int, default=60)
     ap.add_argument("--no-backtest", action="store_true")
+    ap.add_argument("--start-year", type=int, default=SIM_START.year,
+                    help="first year of simulated history (default 2014, ~1.1 GB; 2024 gives ~3 years, ~0.3 GB)")
     args = ap.parse_args()
+    sim_start = date(args.start_year, 1, 1)
     settings = get_settings()
     ref = date.fromisoformat(settings.reference_date)
     t0 = time.time()
@@ -166,7 +169,7 @@ def main() -> int:
     sec["lon"], sec["lat"] = pts.x, pts.y
     sec["district_code"] = sec.parent_code
     sim = simulate(sec[["code", "district_code", "lon", "lat", "elevation", "slope", "steep_area_fraction",
-                        "population_density"]], SIM_START, ref)
+                        "population_density"]], sim_start, ref)
 
     area_idx = np.array([ids[c] for c in sim.codes])
     n_d, n_s = sim.observed.shape
