@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth'
 import { d, mm, n1 } from '../lib/format'
 import { Alert, Card, ErrorBox, KindTag, Loading, Stat } from '../components/ui'
 import { Chart } from '../components/Chart'
+import { useConfirm } from '../components/Confirm'
 
 export default function RainfallAnalysis() {
   const health = useQuery({ queryKey: ['health'], queryFn: () => api('/health') })
@@ -122,6 +123,7 @@ function AnomalyBlock({ data, days }: { data: any; days: number }) {
 
 function Thresholds() {
   const { can } = useAuth()
+  const confirm = useConfirm()
   const qc = useQueryClient()
   const q = useQuery({ queryKey: ['thresholds'], queryFn: () => api('/rainfall/thresholds') })
   const [form, setForm] = useState({ name: '', accumulation_hours: 24, threshold_mm: 50, level: 'advisory' })
@@ -144,10 +146,23 @@ function Thresholds() {
               <td><span className={`badge ${t.approval_status === 'approved' ? 'ok' : t.approval_status === 'retired' ? '' : 'warn'}`}>{t.approval_status}</span></td>
               <td className="r">
                 {can('approve_thresholds') && t.approval_status !== 'approved' && (
-                  <button className="btn sm success" onClick={() => save.mutate({ id: t.threshold_id, body: { approval_status: 'approved' } })}>Approve</button>
+                  <button className="btn sm success" onClick={async () => {
+                    if (await confirm({
+                      title: `Approve “${t.name}”?`,
+                      message: <>{t.threshold_mm} mm over {t.accumulation_hours} h ({t.level}). Approved thresholds are used in assessments. Your approval is recorded in the audit log.</>,
+                      confirmLabel: 'Approve',
+                    })) save.mutate({ id: t.threshold_id, body: { approval_status: 'approved' } })
+                  }}>Approve</button>
                 )}
                 {can('manage_thresholds') && t.approval_status !== 'retired' && (
-                  <button className="btn sm ghost" onClick={() => save.mutate({ id: t.threshold_id, body: { approval_status: 'retired' } })}>Retire</button>
+                  <button className="btn sm ghost" onClick={async () => {
+                    if (await confirm({
+                      title: `Retire “${t.name}”?`,
+                      message: 'It will no longer be applied in assessments. Its history is kept.',
+                      confirmLabel: 'Retire',
+                      danger: true,
+                    })) save.mutate({ id: t.threshold_id, body: { approval_status: 'retired' } })
+                  }}>Retire</button>
                 )}
               </td>
             </tr>
