@@ -333,6 +333,19 @@ kbd {
 .palette-foot { display: flex; gap: 16px; padding: 8px 14px; border-top: 1px solid var(--line); background: var(--surface-2); }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 
+.confirm-backdrop { align-items: center; padding-top: 0; z-index: 4000; }
+.confirm { width: min(440px, 92vw); }
+.confirm-body { display: flex; gap: 14px; padding: 20px 20px 8px; }
+.confirm-body h2 { margin: 2px 0 6px; font-size: 16px; }
+.confirm-msg { color: var(--ink-2); font-size: 14px; line-height: 1.5; }
+.confirm-icon { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); }
+.confirm-icon.danger { background: #fdeaea; color: var(--err-ink); }
+.confirm-actions { display: flex; justify-content: flex-end; gap: 8px; padding: 14px 20px 18px; }
+.btn.danger-solid { background: var(--err-ink); border-color: var(--err-ink); color: #fff; }
+.btn.danger-solid:hover { filter: brightness(1.08); }
+:root[data-theme='dark'] .btn.danger-solid { color: #2a0606; }
+:root[data-theme='dark'] .confirm-icon.danger { background: rgba(255, 140, 140, .14); }
+
 .dist { padding: 14px 16px; }
 .dist-bar { display: flex; gap: 2px; height: 18px; border-radius: 5px; overflow: hidden; background: var(--track); }
 .dist-bar span { min-width: 3px; transition: flex-grow .4s ease; }
