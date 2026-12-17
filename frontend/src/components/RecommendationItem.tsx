@@ -4,12 +4,15 @@ import { Link } from 'react-router-dom'
 import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
 import { dt } from '../lib/format'
+import { useConfirm } from './Confirm'
 import { ErrorBox, RiskBadge } from './ui'
 
 const STATUS_CLS: Record<string, string> = { pending: 'warn', approved: 'ok', rejected: 'err' }
 
 export function RecommendationItem({ rec, showArea = false }: { rec: any; showArea?: boolean }) {
   const { can } = useAuth()
+  const confirm = useConfirm()
+  const [noteError, setNoteError] = useState('')
   const qc = useQueryClient()
   const [editing, setEditing] = useState(false)
   const [text, setText] = useState(rec.recommendation_text)
@@ -59,14 +62,20 @@ export function RecommendationItem({ rec, showArea = false }: { rec: any; showAr
         <div className="row wrap" style={{ marginTop: 8, gap: 6 }}>
           {(editing || rec.review_status !== 'approved') && (
             <input className="input" style={{ flex: 1, minWidth: 200 }} placeholder="Review note (required to reject)"
-              value={note} onChange={(e) => setNote(e.target.value)} aria-label="Review note" />
+              value={note} onChange={(e) => { setNote(e.target.value); setNoteError('') }} aria-label="Review note" aria-invalid={!!noteError} />
           )}
           {editing ? (
             <>
               <button className="btn sm success" disabled={m.isPending}
                 onClick={() => m.mutate({ recommendation_text: text, review_note: note || undefined, review_status: 'approved' })}>Save & approve</button>
               <button className="btn sm" disabled={m.isPending} onClick={() => m.mutate({ recommendation_text: text, review_note: note || undefined })}>Save</button>
-              <button className="btn sm ghost" onClick={() => { setEditing(false); setText(rec.recommendation_text) }}>Cancel</button>
+              <button className="btn sm ghost" onClick={async () => {
+                if (text !== rec.recommendation_text && !(await confirm({
+                  title: 'Discard your changes?', message: 'The edited wording will be lost.', confirmLabel: 'Discard', cancelLabel: 'Keep editing', danger: true,
+                }))) return
+                setEditing(false)
+                setText(rec.recommendation_text)
+              }}>Cancel</button>
             </>
           ) : (
             <>
@@ -75,7 +84,16 @@ export function RecommendationItem({ rec, showArea = false }: { rec: any; showAr
               )}
               <button className="btn sm" onClick={() => setEditing(true)}>Edit</button>
               {rec.review_status !== 'rejected' && (
-                <button className="btn sm danger" disabled={m.isPending} onClick={() => m.mutate({ review_status: 'rejected', review_note: note || undefined })}>Reject</button>
+                <button className="btn sm danger" disabled={m.isPending} onClick={async () => {
+                  if (!note.trim()) return setNoteError('Add a review note explaining why before rejecting.')
+                  setNoteError('')
+                  if (await confirm({
+                    title: 'Reject this recommendation?',
+                    message: <>It will be marked rejected with your note: “{note.trim()}”. You can reopen it later.</>,
+                    confirmLabel: 'Reject',
+                    danger: true,
+                  })) m.mutate({ review_status: 'rejected', review_note: note.trim() })
+                }}>Reject</button>
               )}
               {rec.review_status !== 'pending' && (
                 <button className="btn sm ghost" disabled={m.isPending} onClick={() => m.mutate({ review_status: 'pending' })}>Reopen</button>
@@ -84,6 +102,7 @@ export function RecommendationItem({ rec, showArea = false }: { rec: any; showAr
           )}
         </div>
       )}
+      {noteError && <div className="small" role="alert" style={{ marginTop: 6, color: 'var(--err-ink)' }}>{noteError}</div>}
       {m.error && <div style={{ marginTop: 6 }}><ErrorBox error={m.error} /></div>}
     </div>
   )
