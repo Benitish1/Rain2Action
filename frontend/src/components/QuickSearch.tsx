@@ -63,6 +63,9 @@ export function QuickSearch() {
       ...(can('view_recommendations') ? [{ key: 'p-recs', title: 'Recommendations', sub: 'Page', go: close('/recommendations') }] : []),
       ...(can('view_details') ? [{ key: 'p-hist', title: 'Historical validation', sub: 'Page', go: close('/history') }] : []),
       ...(can('view_models') ? [{ key: 'p-models', title: 'Model performance', sub: 'Page', go: close('/models') }] : []),
+      ...(can('view_data_management') ? [{ key: 'p-data', title: 'Data management', sub: 'Page', go: close('/data') }] : []),
+      ...(can('manage_users') ? [{ key: 'p-users', title: 'Users', sub: 'Page', go: close('/users') }] : []),
+      ...(can('view_audit') ? [{ key: 'p-audit', title: 'Audit log', sub: 'Page', go: close('/audit') }] : []),
     ]
     const rows: any[] = map.data?.areas ?? []
     const districts = new Map<number, { name: string; province: string; worst: string; n: number }>()
