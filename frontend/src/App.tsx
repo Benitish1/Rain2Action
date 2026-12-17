@@ -7,6 +7,7 @@ import Login from './pages/Login'
 
 // Pages load on demand so the sign-in screen and app shell do not wait for the charting library.
 const AssessmentDetail = lazy(() => import('./pages/AssessmentDetail'))
+const AuditLog = lazy(() => import('./pages/AuditLog'))
 const Dashboard = lazy(() => import('./pages/Dashboard'))
 const DataManagement = lazy(() => import('./pages/DataManagement'))
 const History = lazy(() => import('./pages/History'))
@@ -48,6 +49,7 @@ export default function App() {
         <Route path="data" element={<Guard perm="view_data_management"><DataManagement /></Guard>} />
         <Route path="models" element={<Guard perm="view_models"><ModelPerformance /></Guard>} />
         <Route path="users" element={<Guard perm="manage_users"><Users /></Guard>} />
+        <Route path="audit" element={<Guard perm="view_audit"><AuditLog /></Guard>} />
         <Route path="login" element={<Navigate to="/" replace />} />
         <Route path="*" element={<div className="card empty">Page not found.</div>} />
       </Route>
