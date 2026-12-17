@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth'
 import { CATEGORIES, RISK_COLOR, RISK_FILL, d, dt, mm, n0, pct, prob, windowLabel } from '../lib/format'
 import { downloadCsv } from '../lib/csv'
 import { Alert, Card, Disclaimer, ErrorBox, Icon, KindTag, Loading, RiskBadge, Stat } from '../components/ui'
+import { useConfirm } from '../components/Confirm'
 import { Legend, RiskMap } from '../components/RiskMap'
 import { Chart } from '../components/Chart'
 
@@ -25,6 +26,7 @@ export default function Dashboard() {
   const { can, user } = useAuth()
   const nav = useNavigate()
   const qc = useQueryClient()
+  const confirm = useConfirm()
   const q = useQuery({ queryKey: ['dashboard'], queryFn: () => api('/dashboard/summary') })
   const map = useQuery({ queryKey: ['map', 'sector', 'latest'], queryFn: () => api('/assessments/map', { params: { level: 'sector' } }) })
   const run = useMutation({
@@ -53,7 +55,13 @@ export default function Dashboard() {
           <Icon name="print" size={16} /> Print briefing
         </button>
         {can('run_assessment') && (
-          <button className="btn primary no-print" disabled={run.isPending} onClick={() => run.mutate(s.today)}>
+          <button className="btn primary no-print" disabled={run.isPending} onClick={async () => {
+            if (await confirm({
+              title: `Run a new assessment for ${d(s.today)}?`,
+              message: 'This recalculates impact likelihood for every sector and replaces the current situation view. It can take a minute or more.',
+              confirmLabel: 'Run assessment',
+            })) run.mutate(s.today)
+          }}>
             <Icon name="play" size={16} /> {run.isPending ? 'Running assessment…' : `Run assessment for ${d(s.today)}`}
           </button>
         )}
