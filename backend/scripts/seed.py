@@ -2,6 +2,7 @@
 
     python scripts/seed.py            # full rebuild (drops all tables)
     python scripts/seed.py --no-backtest
+    python scripts/seed.py --start-year 2024   # ~3 years of history: fits a 0.5 GB free database
 
 Steps: schema -> dataset registry -> real geography & exposure -> simulated rainfall,
 forecasts and impacts -> placeholder thresholds -> demo users -> train model ->
