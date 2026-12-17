@@ -120,7 +120,7 @@ Open http://localhost:8080. Nginx serves the built frontend and proxies `/api` t
 
 **Sizing (the full demo data):**
 
-- **Database size.** The database is about 1.1 GB: 13 years of daily rainfall and forecasts for 416 sectors. That is larger than the Neon free tier (0.5 GB) and Render's free Postgres (1 GB), so use a paid tier, or a shorter simulated history.
+- **Database size.** The database is about 1.1 GB: 13 years of daily rainfall and forecasts for 416 sectors. That is larger than the Neon free tier (0.5 GB) and Render's free Postgres (1 GB). On a free tier, seed a shorter simulated history with `python scripts/seed.py --start-year 2024` (about 3 years). The model then trains on 2024, validates on 2025 and tests on 2026.
 - **API memory.** Viewing pages fits in 512 MB. **Running an assessment or retraining** loads the whole rainfall history into memory and needs about 2 GB (Render *Standard*). On a 512 MB instance, use the precomputed demo runs and avoid the *Run assessment* button.
 - **Free-tier sleep.** Render's free instances sleep when idle. The first request afterwards can take about a minute, and Vercel may time out while it waits, so reload the page once.
 
