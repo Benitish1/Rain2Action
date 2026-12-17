@@ -4,6 +4,7 @@ import { useQuery } from '@tanstack/react-query'
 import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
 import { useTheme } from '../lib/theme'
+import { useConfirm } from './Confirm'
 import { QuickSearch } from './QuickSearch'
 import { Icon, Loading } from './ui'
 
@@ -13,6 +14,16 @@ export function Layout() {
   const { user, logout, can } = useAuth()
   const { theme, toggle } = useTheme()
   const nav = useNavigate()
+  const confirm = useConfirm()
+  const signOut = async () => {
+    const ok = await confirm({
+      title: 'Sign out of Rain2Action?',
+      message: 'You will need your email and password to sign in again.',
+      confirmLabel: 'Sign out',
+      danger: true,
+    })
+    if (ok) logout()
+  }
   const health = useQuery({ queryKey: ['health'], queryFn: () => api('/health'), staleTime: 300_000 })
   const notes = useQuery({ queryKey: ['notifications'], queryFn: () => api('/notifications'), refetchInterval: 60_000 })
   const pending = notes.data?.counts?.pending ?? 0
@@ -39,7 +50,8 @@ export function Layout() {
       title: 'Administration',
       items: [
         { to: '/data', label: 'Data management', icon: 'data', perm: 'view_data_management' },
-        { to: '/users', label: 'Users & audit', icon: 'users', perm: 'manage_users' },
+        { to: '/users', label: 'Users', icon: 'users', perm: 'manage_users' },
+        { to: '/audit', label: 'Audit log', icon: 'shield', perm: 'view_audit' },
       ],
     },
   ]
@@ -109,7 +121,7 @@ export function Layout() {
               {user?.area_name ? ` · ${user.area_name}` : ''}
             </span>
           </div>
-          <button className="btn sm" onClick={logout}>
+          <button className="btn sm" onClick={signOut}>
             <Icon name="logout" size={16} /> Sign out
           </button>
         </header>
