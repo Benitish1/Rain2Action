@@ -1,0 +1,8777 @@
+{
+"RW-S-nyarugenge-gitega": {
+"main_roads_km": 1.85,
+"road_km_by_class": {
+"secondary": 1.67,
+"tertiary": 3.0,
+"trunk": 0.17
+},
+"road_km": 4.85,
+"steep_road_km": 0.29,
+"at_risk_road_km": 1.55,
+"waterway_km": 1.84,
+"drainage_density": 1.588,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.023,
+"shrub_grass": 0.005,
+"cropland": 0.0,
+"built_up": 0.972,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyarugenge-kanyinya": {
+"main_roads_km": 19.08,
+"road_km_by_class": {
+"secondary": 6.67,
+"trunk": 12.41
+},
+"road_km": 19.08,
+"steep_road_km": 4.03,
+"at_risk_road_km": 5.65,
+"waterway_km": 14.75,
+"drainage_density": 0.613,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.503,
+"shrub_grass": 0.248,
+"cropland": 0.158,
+"built_up": 0.086,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-nyarugenge-kigali": {
+"main_roads_km": 25.77,
+"road_km_by_class": {
+"secondary": 19.83,
+"tertiary": 6.12,
+"trunk": 5.94
+},
+"road_km": 31.9,
+"steep_road_km": 5.54,
+"at_risk_road_km": 10.63,
+"waterway_km": 32.33,
+"drainage_density": 1.1,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.412,
+"shrub_grass": 0.194,
+"cropland": 0.245,
+"built_up": 0.131,
+"bare": 0.001,
+"water_wetland": 0.017
+}
+},
+"RW-S-nyarugenge-kimisagara": {
+"main_roads_km": 5.74,
+"road_km_by_class": {
+"primary": 0.86,
+"secondary": 2.71,
+"tertiary": 4.64,
+"trunk": 2.17
+},
+"road_km": 10.37,
+"steep_road_km": 1.33,
+"at_risk_road_km": 4.76,
+"waterway_km": 4.29,
+"drainage_density": 1.293,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.232,
+"shrub_grass": 0.042,
+"cropland": 0.003,
+"built_up": 0.721,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyarugenge-mageregere": {
+"main_roads_km": 26.88,
+"road_km_by_class": {
+"secondary": 26.35,
+"tertiary": 7.36,
+"trunk": 0.54
+},
+"road_km": 34.24,
+"steep_road_km": 3.54,
+"at_risk_road_km": 5.55,
+"waterway_km": 28.05,
+"drainage_density": 0.514,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.326,
+"shrub_grass": 0.304,
+"cropland": 0.278,
+"built_up": 0.073,
+"bare": 0.001,
+"water_wetland": 0.018
+}
+},
+"RW-S-nyarugenge-muhima": {
+"main_roads_km": 18.35,
+"road_km_by_class": {
+"primary": 6.32,
+"secondary": 4.12,
+"tertiary": 8.68,
+"trunk": 7.91
+},
+"road_km": 27.03,
+"steep_road_km": 0.0,
+"at_risk_road_km": 3.38,
+"waterway_km": 2.11,
+"drainage_density": 0.702,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.14,
+"shrub_grass": 0.031,
+"cropland": 0.029,
+"built_up": 0.789,
+"bare": 0.004,
+"water_wetland": 0.007
+}
+},
+"RW-S-nyarugenge-nyakabanda": {
+"main_roads_km": 1.79,
+"road_km_by_class": {
+"secondary": 1.79,
+"tertiary": 2.04
+},
+"road_km": 3.83,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.15,
+"waterway_km": 1.17,
+"drainage_density": 0.483,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.306,
+"shrub_grass": 0.002,
+"cropland": 0.0,
+"built_up": 0.687,
+"bare": 0.005,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyarugenge-nyamirambo": {
+"main_roads_km": 9.68,
+"road_km_by_class": {
+"secondary": 9.68,
+"tertiary": 1.44
+},
+"road_km": 11.12,
+"steep_road_km": 1.43,
+"at_risk_road_km": 1.97,
+"waterway_km": 2.0,
+"drainage_density": 0.232,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.174,
+"shrub_grass": 0.141,
+"cropland": 0.114,
+"built_up": 0.565,
+"bare": 0.005,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyarugenge-nyarugenge": {
+"main_roads_km": 13.48,
+"road_km_by_class": {
+"secondary": 12.39,
+"tertiary": 5.08,
+"trunk": 1.1
+},
+"road_km": 18.56,
+"steep_road_km": 0.71,
+"at_risk_road_km": 2.38,
+"waterway_km": 3.12,
+"drainage_density": 0.669,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.207,
+"shrub_grass": 0.021,
+"cropland": 0.016,
+"built_up": 0.754,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyarugenge-rwezamenyo": {
+"main_roads_km": 1.19,
+"road_km_by_class": {
+"secondary": 1.19
+},
+"road_km": 1.19,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.48,
+"waterway_km": 1.48,
+"drainage_density": 1.507,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.0,
+"shrub_grass": 0.0,
+"cropland": 0.0,
+"built_up": 1.0,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-bumbogo": {
+"main_roads_km": 23.29,
+"road_km_by_class": {
+"secondary": 23.29,
+"tertiary": 6.18
+},
+"road_km": 29.48,
+"steep_road_km": 2.22,
+"at_risk_road_km": 2.98,
+"waterway_km": 41.67,
+"drainage_density": 0.687,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.163,
+"shrub_grass": 0.444,
+"cropland": 0.23,
+"built_up": 0.159,
+"bare": 0.003,
+"water_wetland": 0.001
+}
+},
+"RW-S-gasabo-gatsata": {
+"main_roads_km": 7.33,
+"road_km_by_class": {
+"secondary": 2.5,
+"trunk": 4.83
+},
+"road_km": 7.33,
+"steep_road_km": 1.05,
+"at_risk_road_km": 2.52,
+"waterway_km": 13.1,
+"drainage_density": 2.151,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.357,
+"shrub_grass": 0.088,
+"cropland": 0.11,
+"built_up": 0.445,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-gikomero": {
+"main_roads_km": 8.82,
+"road_km_by_class": {
+"secondary": 8.82
+},
+"road_km": 8.82,
+"steep_road_km": 0.65,
+"at_risk_road_km": 0.65,
+"waterway_km": 21.48,
+"drainage_density": 0.614,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.295,
+"shrub_grass": 0.508,
+"cropland": 0.165,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.017
+}
+},
+"RW-S-gasabo-gisozi": {
+"main_roads_km": 6.55,
+"road_km_by_class": {
+"secondary": 6.55,
+"tertiary": 3.02
+},
+"road_km": 9.58,
+"steep_road_km": 0.44,
+"at_risk_road_km": 1.2,
+"waterway_km": 5.87,
+"drainage_density": 0.701,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.146,
+"shrub_grass": 0.09,
+"cropland": 0.104,
+"built_up": 0.656,
+"bare": 0.003,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-jabana": {
+"main_roads_km": 19.19,
+"road_km_by_class": {
+"secondary": 7.29,
+"tertiary": 9.96,
+"trunk": 11.9
+},
+"road_km": 29.16,
+"steep_road_km": 2.37,
+"at_risk_road_km": 6.59,
+"waterway_km": 27.84,
+"drainage_density": 0.768,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.355,
+"shrub_grass": 0.296,
+"cropland": 0.156,
+"built_up": 0.188,
+"bare": 0.005,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-jali": {
+"main_roads_km": 11.73,
+"road_km_by_class": {
+"secondary": 11.54,
+"trunk": 0.19
+},
+"road_km": 11.73,
+"steep_road_km": 2.86,
+"at_risk_road_km": 2.96,
+"waterway_km": 50.29,
+"drainage_density": 1.34,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.371,
+"shrub_grass": 0.363,
+"cropland": 0.195,
+"built_up": 0.07,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-kacyiru": {
+"main_roads_km": 11.32,
+"road_km_by_class": {
+"secondary": 11.32,
+"tertiary": 3.8
+},
+"road_km": 15.12,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.87,
+"waterway_km": 4.77,
+"drainage_density": 0.839,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.175,
+"shrub_grass": 0.098,
+"cropland": 0.025,
+"built_up": 0.699,
+"bare": 0.002,
+"water_wetland": 0.001
+}
+},
+"RW-S-gasabo-kimihurura": {
+"main_roads_km": 18.02,
+"road_km_by_class": {
+"primary": 8.82,
+"secondary": 9.2
+},
+"road_km": 18.02,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.69,
+"waterway_km": 4.61,
+"drainage_density": 0.914,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.217,
+"shrub_grass": 0.125,
+"cropland": 0.029,
+"built_up": 0.629,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-kimironko": {
+"main_roads_km": 8.78,
+"road_km_by_class": {
+"secondary": 8.78,
+"tertiary": 10.22
+},
+"road_km": 19.0,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.59,
+"waterway_km": 5.44,
+"drainage_density": 0.48,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.062,
+"shrub_grass": 0.141,
+"cropland": 0.033,
+"built_up": 0.764,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-kinyinya": {
+"main_roads_km": 16.22,
+"road_km_by_class": {
+"secondary": 16.22,
+"tertiary": 5.52
+},
+"road_km": 21.74,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.23,
+"waterway_km": 14.5,
+"drainage_density": 0.603,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.134,
+"shrub_grass": 0.246,
+"cropland": 0.226,
+"built_up": 0.384,
+"bare": 0.01,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-ndera": {
+"main_roads_km": 17.63,
+"road_km_by_class": {
+"secondary": 17.63,
+"tertiary": 13.22
+},
+"road_km": 30.85,
+"steep_road_km": 1.15,
+"at_risk_road_km": 1.89,
+"waterway_km": 20.51,
+"drainage_density": 0.407,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.185,
+"shrub_grass": 0.297,
+"cropland": 0.349,
+"built_up": 0.166,
+"bare": 0.003,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-nduba": {
+"main_roads_km": 21.2,
+"road_km_by_class": {
+"secondary": 21.2,
+"tertiary": 9.29
+},
+"road_km": 30.49,
+"steep_road_km": 3.93,
+"at_risk_road_km": 6.14,
+"waterway_km": 41.32,
+"drainage_density": 0.889,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.319,
+"shrub_grass": 0.324,
+"cropland": 0.225,
+"built_up": 0.13,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-gasabo-remera": {
+"main_roads_km": 16.88,
+"road_km_by_class": {
+"primary": 4.34,
+"secondary": 7.97,
+"tertiary": 14.67,
+"trunk": 4.58
+},
+"road_km": 31.55,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.41,
+"waterway_km": 4.51,
+"drainage_density": 0.618,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.088,
+"shrub_grass": 0.137,
+"cropland": 0.024,
+"built_up": 0.743,
+"bare": 0.003,
+"water_wetland": 0.005
+}
+},
+"RW-S-gasabo-rusororo": {
+"main_roads_km": 22.46,
+"road_km_by_class": {
+"secondary": 4.69,
+"tertiary": 9.8,
+"trunk": 17.77
+},
+"road_km": 32.25,
+"steep_road_km": 0.33,
+"at_risk_road_km": 5.22,
+"waterway_km": 42.32,
+"drainage_density": 0.808,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.178,
+"shrub_grass": 0.259,
+"cropland": 0.453,
+"built_up": 0.106,
+"bare": 0.003,
+"water_wetland": 0.001
+}
+},
+"RW-S-gasabo-rutunga": {
+"main_roads_km": 14.13,
+"road_km_by_class": {
+"primary": 0.47,
+"secondary": 13.67
+},
+"road_km": 14.13,
+"steep_road_km": 2.16,
+"at_risk_road_km": 3.21,
+"waterway_km": 28.12,
+"drainage_density": 0.656,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.269,
+"shrub_grass": 0.454,
+"cropland": 0.226,
+"built_up": 0.024,
+"bare": 0.0,
+"water_wetland": 0.027
+}
+},
+"RW-S-kicukiro-gahanga": {
+"main_roads_km": 27.57,
+"road_km_by_class": {
+"secondary": 10.87,
+"trunk": 16.7
+},
+"road_km": 27.57,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.12,
+"waterway_km": 18.94,
+"drainage_density": 0.513,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.156,
+"shrub_grass": 0.207,
+"cropland": 0.417,
+"built_up": 0.197,
+"bare": 0.004,
+"water_wetland": 0.019
+}
+},
+"RW-S-kicukiro-gatenga": {
+"main_roads_km": 13.19,
+"road_km_by_class": {
+"secondary": 9.79,
+"tertiary": 0.01,
+"trunk": 3.4
+},
+"road_km": 13.2,
+"steep_road_km": 0.62,
+"at_risk_road_km": 1.12,
+"waterway_km": 0.18,
+"drainage_density": 0.015,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.228,
+"shrub_grass": 0.156,
+"cropland": 0.117,
+"built_up": 0.499,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-gikondo": {
+"main_roads_km": 9.8,
+"road_km_by_class": {
+"primary": 0.03,
+"secondary": 5.11,
+"tertiary": 0.09,
+"trunk": 4.67
+},
+"road_km": 9.9,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.42,
+"waterway_km": 1.52,
+"drainage_density": 0.437,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.14,
+"shrub_grass": 0.079,
+"cropland": 0.005,
+"built_up": 0.774,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-kagarama": {
+"main_roads_km": 10.04,
+"road_km_by_class": {
+"secondary": 6.28,
+"tertiary": 2.39,
+"trunk": 3.76
+},
+"road_km": 12.43,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.28,
+"waterway_km": 1.0,
+"drainage_density": 0.125,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.125,
+"shrub_grass": 0.182,
+"cropland": 0.222,
+"built_up": 0.471,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-kanombe": {
+"main_roads_km": 14.97,
+"road_km_by_class": {
+"secondary": 14.78,
+"tertiary": 3.66,
+"trunk": 0.2
+},
+"road_km": 18.63,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.1,
+"waterway_km": 2.21,
+"drainage_density": 0.097,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.211,
+"shrub_grass": 0.11,
+"cropland": 0.34,
+"built_up": 0.31,
+"bare": 0.005,
+"water_wetland": 0.025
+}
+},
+"RW-S-kicukiro-kicukiro": {
+"main_roads_km": 9.52,
+"road_km_by_class": {
+"secondary": 3.33,
+"tertiary": 0.53,
+"trunk": 6.19
+},
+"road_km": 10.05,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.29,
+"waterway_km": 1.0,
+"drainage_density": 0.47,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.049,
+"shrub_grass": 0.013,
+"cropland": 0.005,
+"built_up": 0.928,
+"bare": 0.005,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-kigarama": {
+"main_roads_km": 9.94,
+"road_km_by_class": {
+"secondary": 9.94,
+"tertiary": 3.84
+},
+"road_km": 13.79,
+"steep_road_km": 0.38,
+"at_risk_road_km": 2.1,
+"waterway_km": 3.44,
+"drainage_density": 0.407,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.206,
+"shrub_grass": 0.078,
+"cropland": 0.088,
+"built_up": 0.627,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-masaka": {
+"main_roads_km": 28.89,
+"road_km_by_class": {
+"secondary": 28.89,
+"tertiary": 4.61
+},
+"road_km": 33.51,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.11,
+"waterway_km": 15.11,
+"drainage_density": 0.288,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.285,
+"shrub_grass": 0.091,
+"cropland": 0.469,
+"built_up": 0.121,
+"bare": 0.003,
+"water_wetland": 0.031
+}
+},
+"RW-S-kicukiro-niboye": {
+"main_roads_km": 9.31,
+"road_km_by_class": {
+"secondary": 6.74,
+"tertiary": 2.83,
+"trunk": 2.57
+},
+"road_km": 12.14,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 1.36,
+"drainage_density": 0.27,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.053,
+"shrub_grass": 0.102,
+"cropland": 0.076,
+"built_up": 0.769,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-kicukiro-nyarugunga": {
+"main_roads_km": 19.65,
+"road_km_by_class": {
+"secondary": 11.08,
+"tertiary": 7.09,
+"trunk": 8.57
+},
+"road_km": 26.74,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.09,
+"waterway_km": 0.06,
+"drainage_density": 0.004,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.155,
+"shrub_grass": 0.187,
+"cropland": 0.099,
+"built_up": 0.549,
+"bare": 0.002,
+"water_wetland": 0.009
+}
+},
+"RW-S-nyanza-busasamana": {
+"main_roads_km": 20.57,
+"road_km_by_class": {
+"primary": 6.47,
+"secondary": 7.74,
+"trunk": 6.36
+},
+"road_km": 20.57,
+"steep_road_km": 0.56,
+"at_risk_road_km": 1.0,
+"waterway_km": 34.86,
+"drainage_density": 0.709,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.055,
+"shrub_grass": 0.233,
+"cropland": 0.598,
+"built_up": 0.107,
+"bare": 0.001,
+"water_wetland": 0.006
+}
+},
+"RW-S-nyanza-busoro": {
+"main_roads_km": 24.65,
+"road_km_by_class": {
+"primary": 12.09,
+"secondary": 12.56
+},
+"road_km": 24.65,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.32,
+"waterway_km": 41.29,
+"drainage_density": 0.561,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.105,
+"shrub_grass": 0.208,
+"cropland": 0.641,
+"built_up": 0.016,
+"bare": 0.001,
+"water_wetland": 0.028
+}
+},
+"RW-S-nyanza-cyabakamyi": {
+"main_roads_km": 21.54,
+"road_km_by_class": {
+"primary": 2.36,
+"secondary": 19.17
+},
+"road_km": 21.54,
+"steep_road_km": 4.19,
+"at_risk_road_km": 10.56,
+"waterway_km": 103.83,
+"drainage_density": 1.722,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.045,
+"shrub_grass": 0.584,
+"cropland": 0.364,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyanza-kibilizi": {
+"main_roads_km": 15.48,
+"road_km_by_class": {
+"primary": 9.36,
+"secondary": 6.12
+},
+"road_km": 15.48,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.6,
+"waterway_km": 47.91,
+"drainage_density": 0.572,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.125,
+"shrub_grass": 0.172,
+"cropland": 0.673,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.022
+}
+},
+"RW-S-nyanza-kigoma": {
+"main_roads_km": 26.79,
+"road_km_by_class": {
+"primary": 6.22,
+"secondary": 16.37,
+"trunk": 4.19
+},
+"road_km": 26.79,
+"steep_road_km": 1.77,
+"at_risk_road_km": 2.41,
+"waterway_km": 47.46,
+"drainage_density": 0.718,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.044,
+"shrub_grass": 0.198,
+"cropland": 0.736,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyanza-mukingo": {
+"main_roads_km": 33.85,
+"road_km_by_class": {
+"primary": 10.45,
+"secondary": 18.66,
+"tertiary": 4.75,
+"trunk": 4.73
+},
+"road_km": 38.6,
+"steep_road_km": 1.68,
+"at_risk_road_km": 6.72,
+"waterway_km": 64.25,
+"drainage_density": 0.841,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.056,
+"shrub_grass": 0.377,
+"cropland": 0.54,
+"built_up": 0.026,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-nyanza-muyira": {
+"main_roads_km": 15.76,
+"road_km_by_class": {
+"primary": 15.42,
+"secondary": 0.34
+},
+"road_km": 15.76,
+"steep_road_km": 0.32,
+"at_risk_road_km": 0.69,
+"waterway_km": 62.15,
+"drainage_density": 0.769,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.098,
+"shrub_grass": 0.162,
+"cropland": 0.724,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-nyanza-ntyazo": {
+"main_roads_km": 16.61,
+"road_km_by_class": {
+"primary": 9.87,
+"secondary": 6.75
+},
+"road_km": 16.61,
+"steep_road_km": 2.04,
+"at_risk_road_km": 2.43,
+"waterway_km": 41.07,
+"drainage_density": 0.662,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.089,
+"shrub_grass": 0.197,
+"cropland": 0.693,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-nyanza-nyagisozi": {
+"main_roads_km": 22.78,
+"road_km_by_class": {
+"primary": 10.21,
+"secondary": 12.58,
+"tertiary": 6.4
+},
+"road_km": 29.19,
+"steep_road_km": 7.39,
+"at_risk_road_km": 14.17,
+"waterway_km": 78.76,
+"drainage_density": 1.083,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.172,
+"shrub_grass": 0.48,
+"cropland": 0.339,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyanza-rwabicuma": {
+"main_roads_km": 15.61,
+"road_km_by_class": {
+"secondary": 15.61
+},
+"road_km": 15.61,
+"steep_road_km": 0.85,
+"at_risk_road_km": 1.73,
+"waterway_km": 33.49,
+"drainage_density": 0.713,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.087,
+"shrub_grass": 0.38,
+"cropland": 0.506,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.009
+}
+},
+"RW-S-gisagara-gikonko": {
+"main_roads_km": 14.8,
+"road_km_by_class": {
+"primary": 6.12,
+"secondary": 8.68
+},
+"road_km": 14.8,
+"steep_road_km": 1.67,
+"at_risk_road_km": 2.1,
+"waterway_km": 34.43,
+"drainage_density": 0.695,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.07,
+"shrub_grass": 0.185,
+"cropland": 0.727,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-gisagara-gishubi": {
+"main_roads_km": 8.87,
+"road_km_by_class": {
+"secondary": 8.87
+},
+"road_km": 8.87,
+"steep_road_km": 0.94,
+"at_risk_road_km": 0.94,
+"waterway_km": 59.32,
+"drainage_density": 0.961,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.214,
+"shrub_grass": 0.359,
+"cropland": 0.414,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.006
+}
+},
+"RW-S-gisagara-kansi": {
+"main_roads_km": 8.55,
+"road_km_by_class": {
+"primary": 1.9,
+"secondary": 6.65
+},
+"road_km": 8.55,
+"steep_road_km": 1.99,
+"at_risk_road_km": 3.63,
+"waterway_km": 32.2,
+"drainage_density": 0.771,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.08,
+"shrub_grass": 0.357,
+"cropland": 0.548,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.004
+}
+},
+"RW-S-gisagara-kibirizi": {
+"main_roads_km": 12.19,
+"road_km_by_class": {
+"secondary": 12.19
+},
+"road_km": 12.19,
+"steep_road_km": 1.2,
+"at_risk_road_km": 1.8,
+"waterway_km": 32.27,
+"drainage_density": 0.808,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.072,
+"shrub_grass": 0.182,
+"cropland": 0.722,
+"built_up": 0.014,
+"bare": 0.001,
+"water_wetland": 0.009
+}
+},
+"RW-S-gisagara-kigembe": {
+"main_roads_km": 17.54,
+"road_km_by_class": {
+"primary": 8.69,
+"secondary": 8.86
+},
+"road_km": 17.54,
+"steep_road_km": 3.62,
+"at_risk_road_km": 6.62,
+"waterway_km": 36.08,
+"drainage_density": 0.797,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.12,
+"shrub_grass": 0.409,
+"cropland": 0.455,
+"built_up": 0.006,
+"bare": 0.002,
+"water_wetland": 0.008
+}
+},
+"RW-S-gisagara-mamba": {
+"main_roads_km": 13.23,
+"road_km_by_class": {
+"secondary": 13.23
+},
+"road_km": 13.23,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.15,
+"waterway_km": 53.74,
+"drainage_density": 0.671,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.119,
+"shrub_grass": 0.249,
+"cropland": 0.595,
+"built_up": 0.016,
+"bare": 0.001,
+"water_wetland": 0.02
+}
+},
+"RW-S-gisagara-muganza": {
+"main_roads_km": 18.51,
+"road_km_by_class": {
+"primary": 6.23,
+"secondary": 12.29
+},
+"road_km": 18.51,
+"steep_road_km": 2.48,
+"at_risk_road_km": 2.65,
+"waterway_km": 55.33,
+"drainage_density": 0.791,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.159,
+"shrub_grass": 0.382,
+"cropland": 0.412,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.039
+}
+},
+"RW-S-gisagara-mugombwa": {
+"main_roads_km": 21.61,
+"road_km_by_class": {
+"primary": 14.71,
+"secondary": 6.91
+},
+"road_km": 21.61,
+"steep_road_km": 2.16,
+"at_risk_road_km": 4.6,
+"waterway_km": 41.15,
+"drainage_density": 0.824,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.139,
+"shrub_grass": 0.331,
+"cropland": 0.511,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-gisagara-mukindo": {
+"main_roads_km": 9.45,
+"road_km_by_class": {
+"secondary": 9.45
+},
+"road_km": 9.45,
+"steep_road_km": 1.05,
+"at_risk_road_km": 1.26,
+"waterway_km": 44.15,
+"drainage_density": 0.865,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.384,
+"shrub_grass": 0.233,
+"cropland": 0.344,
+"built_up": 0.008,
+"bare": 0.003,
+"water_wetland": 0.027
+}
+},
+"RW-S-gisagara-musha": {
+"main_roads_km": 13.69,
+"road_km_by_class": {
+"primary": 7.71,
+"secondary": 5.98,
+"tertiary": 3.06
+},
+"road_km": 16.75,
+"steep_road_km": 1.82,
+"at_risk_road_km": 2.24,
+"waterway_km": 39.36,
+"drainage_density": 0.788,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.062,
+"shrub_grass": 0.271,
+"cropland": 0.651,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-gisagara-ndora": {
+"main_roads_km": 17.62,
+"road_km_by_class": {
+"primary": 13.77,
+"secondary": 3.85
+},
+"road_km": 17.62,
+"steep_road_km": 2.13,
+"at_risk_road_km": 3.93,
+"waterway_km": 63.77,
+"drainage_density": 1.046,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.058,
+"shrub_grass": 0.353,
+"cropland": 0.576,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gisagara-nyanza": {
+"main_roads_km": 10.75,
+"road_km_by_class": {
+"primary": 7.71,
+"secondary": 3.04
+},
+"road_km": 10.75,
+"steep_road_km": 2.07,
+"at_risk_road_km": 5.55,
+"waterway_km": 42.2,
+"drainage_density": 1.091,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.094,
+"shrub_grass": 0.488,
+"cropland": 0.402,
+"built_up": 0.011,
+"bare": 0.001,
+"water_wetland": 0.003
+}
+},
+"RW-S-gisagara-save": {
+"main_roads_km": 6.74,
+"road_km_by_class": {
+"secondary": 6.74,
+"tertiary": 4.99
+},
+"road_km": 11.73,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.18,
+"waterway_km": 37.71,
+"drainage_density": 0.922,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.077,
+"shrub_grass": 0.218,
+"cropland": 0.683,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-nyaruguru-busanze": {
+"main_roads_km": 23.77,
+"road_km_by_class": {
+"primary": 16.56,
+"secondary": 7.21,
+"tertiary": 7.32
+},
+"road_km": 31.09,
+"steep_road_km": 10.11,
+"at_risk_road_km": 12.44,
+"waterway_km": 108.51,
+"drainage_density": 1.532,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.234,
+"shrub_grass": 0.485,
+"cropland": 0.275,
+"built_up": 0.006,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-cyahinda": {
+"main_roads_km": 7.62,
+"road_km_by_class": {
+"secondary": 7.62,
+"tertiary": 3.07
+},
+"road_km": 10.69,
+"steep_road_km": 1.4,
+"at_risk_road_km": 2.74,
+"waterway_km": 57.83,
+"drainage_density": 1.088,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.117,
+"shrub_grass": 0.604,
+"cropland": 0.27,
+"built_up": 0.008,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-kibeho": {
+"main_roads_km": 26.54,
+"road_km_by_class": {
+"primary": 16.38,
+"secondary": 10.16
+},
+"road_km": 26.54,
+"steep_road_km": 2.92,
+"at_risk_road_km": 5.14,
+"waterway_km": 86.15,
+"drainage_density": 1.096,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.189,
+"shrub_grass": 0.604,
+"cropland": 0.19,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-kivu": {
+"main_roads_km": 16.5,
+"road_km_by_class": {
+"secondary": 16.5,
+"tertiary": 0.29
+},
+"road_km": 16.79,
+"steep_road_km": 5.53,
+"at_risk_road_km": 7.2,
+"waterway_km": 84.93,
+"drainage_density": 0.685,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.78,
+"shrub_grass": 0.112,
+"cropland": 0.105,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-mata": {
+"main_roads_km": 26.57,
+"road_km_by_class": {
+"secondary": 26.57
+},
+"road_km": 26.57,
+"steep_road_km": 6.25,
+"at_risk_road_km": 8.53,
+"waterway_km": 63.13,
+"drainage_density": 1.017,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.262,
+"shrub_grass": 0.543,
+"cropland": 0.186,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-muganza": {
+"main_roads_km": 22.07,
+"road_km_by_class": {
+"primary": 3.06,
+"secondary": 19.01,
+"tertiary": 3.45
+},
+"road_km": 25.52,
+"steep_road_km": 10.24,
+"at_risk_road_km": 14.16,
+"waterway_km": 96.25,
+"drainage_density": 1.053,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.645,
+"shrub_grass": 0.21,
+"cropland": 0.141,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-munini": {
+"main_roads_km": 18.66,
+"road_km_by_class": {
+"primary": 7.55,
+"secondary": 11.11,
+"tertiary": 5.79
+},
+"road_km": 24.45,
+"steep_road_km": 6.88,
+"at_risk_road_km": 9.04,
+"waterway_km": 66.96,
+"drainage_density": 1.424,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.14,
+"shrub_grass": 0.608,
+"cropland": 0.24,
+"built_up": 0.011,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-ngera": {
+"main_roads_km": 13.86,
+"road_km_by_class": {
+"secondary": 2.88,
+"trunk": 10.99
+},
+"road_km": 13.86,
+"steep_road_km": 5.44,
+"at_risk_road_km": 6.6,
+"waterway_km": 48.42,
+"drainage_density": 0.818,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.066,
+"shrub_grass": 0.552,
+"cropland": 0.374,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-ngoma": {
+"main_roads_km": 20.87,
+"road_km_by_class": {
+"secondary": 10.79,
+"tertiary": 0.45,
+"trunk": 10.09
+},
+"road_km": 21.32,
+"steep_road_km": 7.1,
+"at_risk_road_km": 9.56,
+"waterway_km": 49.97,
+"drainage_density": 1.054,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.101,
+"shrub_grass": 0.538,
+"cropland": 0.351,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-nyabimata": {
+"main_roads_km": 13.71,
+"road_km_by_class": {
+"primary": 1.9,
+"secondary": 11.81,
+"tertiary": 4.39
+},
+"road_km": 18.1,
+"steep_road_km": 4.77,
+"at_risk_road_km": 8.43,
+"waterway_km": 96.76,
+"drainage_density": 0.761,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.732,
+"shrub_grass": 0.177,
+"cropland": 0.089,
+"built_up": 0.002,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-nyagisozi": {
+"main_roads_km": 9.82,
+"road_km_by_class": {
+"secondary": 9.82
+},
+"road_km": 9.82,
+"steep_road_km": 4.81,
+"at_risk_road_km": 6.7,
+"waterway_km": 44.34,
+"drainage_density": 1.269,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.139,
+"shrub_grass": 0.579,
+"cropland": 0.272,
+"built_up": 0.009,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-ruheru": {
+"main_roads_km": 20.88,
+"road_km_by_class": {
+"primary": 11.78,
+"secondary": 9.1,
+"tertiary": 4.02
+},
+"road_km": 24.9,
+"steep_road_km": 7.47,
+"at_risk_road_km": 10.93,
+"waterway_km": 96.09,
+"drainage_density": 0.907,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.586,
+"shrub_grass": 0.215,
+"cropland": 0.195,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-ruramba": {
+"main_roads_km": 21.01,
+"road_km_by_class": {
+"secondary": 21.01
+},
+"road_km": 21.01,
+"steep_road_km": 8.05,
+"at_risk_road_km": 9.61,
+"waterway_km": 75.34,
+"drainage_density": 1.532,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.435,
+"shrub_grass": 0.293,
+"cropland": 0.263,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyaruguru-rusenge": {
+"main_roads_km": 22.62,
+"road_km_by_class": {
+"primary": 4.57,
+"secondary": 18.05,
+"tertiary": 6.46
+},
+"road_km": 29.08,
+"steep_road_km": 8.25,
+"at_risk_road_km": 10.9,
+"waterway_km": 54.54,
+"drainage_density": 0.91,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.079,
+"shrub_grass": 0.616,
+"cropland": 0.297,
+"built_up": 0.007,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-gishamvu": {
+"main_roads_km": 7.81,
+"road_km_by_class": {
+"secondary": 7.81,
+"tertiary": 1.81
+},
+"road_km": 9.63,
+"steep_road_km": 2.75,
+"at_risk_road_km": 4.77,
+"waterway_km": 20.09,
+"drainage_density": 0.89,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.122,
+"shrub_grass": 0.426,
+"cropland": 0.439,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-huye": {
+"main_roads_km": 13.03,
+"road_km_by_class": {
+"primary": 13.01,
+"secondary": 0.02
+},
+"road_km": 13.03,
+"steep_road_km": 1.4,
+"at_risk_road_km": 4.31,
+"waterway_km": 28.34,
+"drainage_density": 0.801,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.112,
+"shrub_grass": 0.377,
+"cropland": 0.469,
+"built_up": 0.041,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-karama": {
+"main_roads_km": 11.49,
+"road_km_by_class": {
+"primary": 4.9,
+"secondary": 6.59
+},
+"road_km": 11.49,
+"steep_road_km": 3.2,
+"at_risk_road_km": 6.94,
+"waterway_km": 51.85,
+"drainage_density": 0.974,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.122,
+"shrub_grass": 0.633,
+"cropland": 0.236,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-kigoma": {
+"main_roads_km": 20.5,
+"road_km_by_class": {
+"primary": 4.8,
+"secondary": 15.71
+},
+"road_km": 20.5,
+"steep_road_km": 5.56,
+"at_risk_road_km": 9.23,
+"waterway_km": 65.92,
+"drainage_density": 1.289,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.166,
+"shrub_grass": 0.389,
+"cropland": 0.423,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-kinazi": {
+"main_roads_km": 14.69,
+"road_km_by_class": {
+"secondary": 6.71,
+"trunk": 7.98
+},
+"road_km": 14.69,
+"steep_road_km": 0.43,
+"at_risk_road_km": 0.43,
+"waterway_km": 49.57,
+"drainage_density": 0.821,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.062,
+"shrub_grass": 0.314,
+"cropland": 0.597,
+"built_up": 0.026,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-huye-maraba": {
+"main_roads_km": 13.51,
+"road_km_by_class": {
+"primary": 4.21,
+"secondary": 9.3
+},
+"road_km": 13.51,
+"steep_road_km": 3.13,
+"at_risk_road_km": 9.0,
+"waterway_km": 62.75,
+"drainage_density": 1.203,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.206,
+"shrub_grass": 0.438,
+"cropland": 0.33,
+"built_up": 0.026,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-huye-mbazi": {
+"main_roads_km": 23.15,
+"road_km_by_class": {
+"primary": 3.46,
+"secondary": 14.1,
+"trunk": 5.59
+},
+"road_km": 23.15,
+"steep_road_km": 1.4,
+"at_risk_road_km": 2.34,
+"waterway_km": 28.83,
+"drainage_density": 0.699,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.125,
+"shrub_grass": 0.185,
+"cropland": 0.656,
+"built_up": 0.032,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-huye-mukura": {
+"main_roads_km": 14.3,
+"road_km_by_class": {
+"secondary": 8.83,
+"tertiary": 2.56,
+"trunk": 5.47
+},
+"road_km": 16.87,
+"steep_road_km": 0.8,
+"at_risk_road_km": 1.53,
+"waterway_km": 19.79,
+"drainage_density": 0.699,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.101,
+"shrub_grass": 0.198,
+"cropland": 0.657,
+"built_up": 0.037,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-huye-ngoma": {
+"main_roads_km": 16.6,
+"road_km_by_class": {
+"primary": 5.93,
+"secondary": 4.77,
+"trunk": 5.91
+},
+"road_km": 16.6,
+"steep_road_km": 0.45,
+"at_risk_road_km": 0.72,
+"waterway_km": 8.78,
+"drainage_density": 0.427,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.292,
+"shrub_grass": 0.195,
+"cropland": 0.266,
+"built_up": 0.235,
+"bare": 0.0,
+"water_wetland": 0.011
+}
+},
+"RW-S-huye-ruhashya": {
+"main_roads_km": 20.79,
+"road_km_by_class": {
+"secondary": 15.45,
+"trunk": 5.34
+},
+"road_km": 20.79,
+"steep_road_km": 1.78,
+"at_risk_road_km": 2.39,
+"waterway_km": 47.01,
+"drainage_density": 0.949,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.092,
+"shrub_grass": 0.241,
+"cropland": 0.647,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-huye-rusatira": {
+"main_roads_km": 15.95,
+"road_km_by_class": {
+"secondary": 5.51,
+"trunk": 10.44
+},
+"road_km": 15.95,
+"steep_road_km": 0.18,
+"at_risk_road_km": 0.72,
+"waterway_km": 43.68,
+"drainage_density": 0.848,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.121,
+"shrub_grass": 0.221,
+"cropland": 0.626,
+"built_up": 0.029,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-huye-rwaniro": {
+"main_roads_km": 14.75,
+"road_km_by_class": {
+"secondary": 14.75
+},
+"road_km": 14.75,
+"steep_road_km": 0.06,
+"at_risk_road_km": 1.75,
+"waterway_km": 60.93,
+"drainage_density": 1.124,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.115,
+"shrub_grass": 0.296,
+"cropland": 0.573,
+"built_up": 0.014,
+"bare": 0.001,
+"water_wetland": 0.001
+}
+},
+"RW-S-huye-simbi": {
+"main_roads_km": 10.82,
+"road_km_by_class": {
+"primary": 0.15,
+"secondary": 10.67
+},
+"road_km": 10.82,
+"steep_road_km": 1.37,
+"at_risk_road_km": 1.76,
+"waterway_km": 40.33,
+"drainage_density": 0.937,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.119,
+"shrub_grass": 0.234,
+"cropland": 0.629,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-huye-tumba": {
+"main_roads_km": 12.52,
+"road_km_by_class": {
+"secondary": 8.57,
+"trunk": 3.95
+},
+"road_km": 12.52,
+"steep_road_km": 0.94,
+"at_risk_road_km": 2.53,
+"waterway_km": 12.75,
+"drainage_density": 0.712,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.098,
+"shrub_grass": 0.175,
+"cropland": 0.535,
+"built_up": 0.176,
+"bare": 0.0,
+"water_wetland": 0.015
+}
+},
+"RW-S-nyamagabe-buruhukiro": {
+"main_roads_km": 18.32,
+"road_km_by_class": {
+"primary": 8.28,
+"secondary": 10.04
+},
+"road_km": 18.32,
+"steep_road_km": 5.32,
+"at_risk_road_km": 6.27,
+"waterway_km": 96.72,
+"drainage_density": 0.617,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.681,
+"shrub_grass": 0.187,
+"cropland": 0.129,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-cyanika": {
+"main_roads_km": 21.64,
+"road_km_by_class": {
+"primary": 8.86,
+"secondary": 12.78
+},
+"road_km": 21.64,
+"steep_road_km": 6.88,
+"at_risk_road_km": 8.5,
+"waterway_km": 66.86,
+"drainage_density": 1.243,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.094,
+"shrub_grass": 0.546,
+"cropland": 0.331,
+"built_up": 0.025,
+"bare": 0.004,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-gasaka": {
+"main_roads_km": 18.57,
+"road_km_by_class": {
+"primary": 15.27,
+"secondary": 3.29
+},
+"road_km": 18.57,
+"steep_road_km": 6.32,
+"at_risk_road_km": 7.71,
+"waterway_km": 43.3,
+"drainage_density": 1.066,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.236,
+"shrub_grass": 0.373,
+"cropland": 0.302,
+"built_up": 0.088,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-gatare": {
+"main_roads_km": 9.46,
+"road_km_by_class": {
+"secondary": 9.46
+},
+"road_km": 9.46,
+"steep_road_km": 1.35,
+"at_risk_road_km": 1.35,
+"waterway_km": 66.99,
+"drainage_density": 1.043,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.596,
+"shrub_grass": 0.161,
+"cropland": 0.238,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-kaduha": {
+"main_roads_km": 37.18,
+"road_km_by_class": {
+"primary": 22.75,
+"secondary": 14.43
+},
+"road_km": 37.18,
+"steep_road_km": 14.87,
+"at_risk_road_km": 20.75,
+"waterway_km": 93.6,
+"drainage_density": 1.254,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.227,
+"shrub_grass": 0.472,
+"cropland": 0.29,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-kamegeri": {
+"main_roads_km": 13.33,
+"road_km_by_class": {
+"primary": 0.79,
+"secondary": 12.55
+},
+"road_km": 13.33,
+"steep_road_km": 6.25,
+"at_risk_road_km": 8.45,
+"waterway_km": 52.72,
+"drainage_density": 1.61,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.285,
+"shrub_grass": 0.399,
+"cropland": 0.293,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-kibirizi": {
+"main_roads_km": 20.83,
+"road_km_by_class": {
+"primary": 0.93,
+"secondary": 19.9
+},
+"road_km": 20.83,
+"steep_road_km": 8.66,
+"at_risk_road_km": 10.35,
+"waterway_km": 57.58,
+"drainage_density": 1.171,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.237,
+"shrub_grass": 0.456,
+"cropland": 0.291,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-kibumbwe": {
+"main_roads_km": 22.36,
+"road_km_by_class": {
+"primary": 2.87,
+"secondary": 19.49
+},
+"road_km": 22.36,
+"steep_road_km": 10.62,
+"at_risk_road_km": 13.56,
+"waterway_km": 60.41,
+"drainage_density": 1.23,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.195,
+"shrub_grass": 0.559,
+"cropland": 0.239,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-kitabi": {
+"main_roads_km": 50.06,
+"road_km_by_class": {
+"primary": 19.32,
+"secondary": 30.74,
+"tertiary": 5.03
+},
+"road_km": 55.09,
+"steep_road_km": 18.21,
+"at_risk_road_km": 22.27,
+"waterway_km": 43.78,
+"drainage_density": 0.456,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.617,
+"shrub_grass": 0.231,
+"cropland": 0.142,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-mbazi": {
+"main_roads_km": 16.33,
+"road_km_by_class": {
+"primary": 5.51,
+"secondary": 10.82
+},
+"road_km": 16.33,
+"steep_road_km": 8.2,
+"at_risk_road_km": 9.86,
+"waterway_km": 25.86,
+"drainage_density": 0.77,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.096,
+"shrub_grass": 0.69,
+"cropland": 0.201,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-mugano": {
+"main_roads_km": 12.24,
+"road_km_by_class": {
+"primary": 0.17,
+"secondary": 12.07
+},
+"road_km": 12.24,
+"steep_road_km": 3.23,
+"at_risk_road_km": 9.06,
+"waterway_km": 103.02,
+"drainage_density": 1.384,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.126,
+"shrub_grass": 0.561,
+"cropland": 0.311,
+"built_up": 0.002,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-musange": {
+"main_roads_km": 24.17,
+"road_km_by_class": {
+"primary": 24.17
+},
+"road_km": 24.17,
+"steep_road_km": 3.55,
+"at_risk_road_km": 14.77,
+"waterway_km": 114.3,
+"drainage_density": 1.818,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.143,
+"shrub_grass": 0.523,
+"cropland": 0.325,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-musebeya": {
+"main_roads_km": 21.13,
+"road_km_by_class": {
+"primary": 19.6,
+"secondary": 1.53
+},
+"road_km": 21.13,
+"steep_road_km": 15.46,
+"at_risk_road_km": 15.86,
+"waterway_km": 42.4,
+"drainage_density": 0.798,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.325,
+"shrub_grass": 0.343,
+"cropland": 0.325,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-mushubi": {
+"main_roads_km": 5.8,
+"road_km_by_class": {
+"primary": 5.8
+},
+"road_km": 5.8,
+"steep_road_km": 2.18,
+"at_risk_road_km": 4.12,
+"waterway_km": 49.84,
+"drainage_density": 1.374,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.296,
+"shrub_grass": 0.364,
+"cropland": 0.335,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-nkomane": {
+"main_roads_km": 19.23,
+"road_km_by_class": {
+"primary": 12.32,
+"secondary": 6.91
+},
+"road_km": 19.23,
+"steep_road_km": 8.35,
+"at_risk_road_km": 10.61,
+"waterway_km": 72.94,
+"drainage_density": 0.924,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.636,
+"shrub_grass": 0.175,
+"cropland": 0.188,
+"built_up": 0.002,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-tare": {
+"main_roads_km": 18.15,
+"road_km_by_class": {
+"primary": 8.32,
+"secondary": 9.83
+},
+"road_km": 18.15,
+"steep_road_km": 5.53,
+"at_risk_road_km": 6.5,
+"waterway_km": 58.44,
+"drainage_density": 1.315,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.402,
+"shrub_grass": 0.283,
+"cropland": 0.291,
+"built_up": 0.025,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamagabe-uwinkingi": {
+"main_roads_km": 36.84,
+"road_km_by_class": {
+"primary": 29.02,
+"secondary": 7.82
+},
+"road_km": 36.84,
+"steep_road_km": 12.07,
+"at_risk_road_km": 14.46,
+"waterway_km": 81.77,
+"drainage_density": 0.904,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.663,
+"shrub_grass": 0.178,
+"cropland": 0.153,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-bweramana": {
+"main_roads_km": 29.15,
+"road_km_by_class": {
+"primary": 22.11,
+"secondary": 7.03,
+"tertiary": 1.33
+},
+"road_km": 30.47,
+"steep_road_km": 1.57,
+"at_risk_road_km": 7.27,
+"waterway_km": 49.51,
+"drainage_density": 0.897,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.046,
+"shrub_grass": 0.368,
+"cropland": 0.554,
+"built_up": 0.033,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-byimana": {
+"main_roads_km": 23.71,
+"road_km_by_class": {
+"primary": 5.07,
+"secondary": 9.92,
+"tertiary": 6.12,
+"trunk": 8.72
+},
+"road_km": 29.83,
+"steep_road_km": 2.76,
+"at_risk_road_km": 5.17,
+"waterway_km": 47.21,
+"drainage_density": 0.768,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.097,
+"shrub_grass": 0.362,
+"cropland": 0.5,
+"built_up": 0.04,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-ruhango-kabagali": {
+"main_roads_km": 21.33,
+"road_km_by_class": {
+"primary": 21.33
+},
+"road_km": 21.33,
+"steep_road_km": 1.34,
+"at_risk_road_km": 9.41,
+"waterway_km": 80.58,
+"drainage_density": 1.334,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.063,
+"shrub_grass": 0.493,
+"cropland": 0.431,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-kinazi": {
+"main_roads_km": 12.83,
+"road_km_by_class": {
+"primary": 10.42,
+"secondary": 2.41,
+"tertiary": 5.58
+},
+"road_km": 18.41,
+"steep_road_km": 0.1,
+"at_risk_road_km": 1.13,
+"waterway_km": 37.77,
+"drainage_density": 0.434,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.049,
+"shrub_grass": 0.302,
+"cropland": 0.613,
+"built_up": 0.031,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-ruhango-kinihira": {
+"main_roads_km": 16.44,
+"road_km_by_class": {
+"primary": 8.57,
+"secondary": 7.88,
+"tertiary": 20.49
+},
+"road_km": 36.93,
+"steep_road_km": 8.04,
+"at_risk_road_km": 14.62,
+"waterway_km": 61.17,
+"drainage_density": 1.017,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.07,
+"shrub_grass": 0.446,
+"cropland": 0.472,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-mbuye": {
+"main_roads_km": 10.83,
+"road_km_by_class": {
+"secondary": 10.83
+},
+"road_km": 10.83,
+"steep_road_km": 0.21,
+"at_risk_road_km": 1.06,
+"waterway_km": 50.89,
+"drainage_density": 0.658,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.065,
+"shrub_grass": 0.329,
+"cropland": 0.583,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-mwendo": {
+"main_roads_km": 18.9,
+"road_km_by_class": {
+"primary": 3.42,
+"secondary": 15.48,
+"tertiary": 6.31
+},
+"road_km": 25.21,
+"steep_road_km": 5.83,
+"at_risk_road_km": 9.2,
+"waterway_km": 46.57,
+"drainage_density": 0.831,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.075,
+"shrub_grass": 0.504,
+"cropland": 0.412,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-ntongwe": {
+"main_roads_km": 11.35,
+"road_km_by_class": {
+"primary": 8.1,
+"secondary": 3.25
+},
+"road_km": 11.35,
+"steep_road_km": 0.29,
+"at_risk_road_km": 1.37,
+"waterway_km": 33.98,
+"drainage_density": 0.462,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.012,
+"shrub_grass": 0.213,
+"cropland": 0.759,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ruhango-ruhango": {
+"main_roads_km": 25.15,
+"road_km_by_class": {
+"primary": 10.46,
+"tertiary": 8.86,
+"trunk": 14.69
+},
+"road_km": 34.02,
+"steep_road_km": 0.17,
+"at_risk_road_km": 1.16,
+"waterway_km": 66.78,
+"drainage_density": 0.708,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.04,
+"shrub_grass": 0.149,
+"cropland": 0.756,
+"built_up": 0.055,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-muhanga-cyeza": {
+"main_roads_km": 21.58,
+"road_km_by_class": {
+"primary": 17.97,
+"trunk": 3.61
+},
+"road_km": 21.58,
+"steep_road_km": 4.25,
+"at_risk_road_km": 8.07,
+"waterway_km": 74.8,
+"drainage_density": 1.316,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.083,
+"shrub_grass": 0.498,
+"cropland": 0.382,
+"built_up": 0.037,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-muhanga-kabacuzi": {
+"main_roads_km": 31.69,
+"road_km_by_class": {
+"primary": 12.54,
+"secondary": 19.15,
+"tertiary": 4.16
+},
+"road_km": 35.86,
+"steep_road_km": 10.13,
+"at_risk_road_km": 23.34,
+"waterway_km": 121.22,
+"drainage_density": 1.6,
+"at_risk_facilities": 4,
+"land_cover": {
+"tree_cover": 0.164,
+"shrub_grass": 0.644,
+"cropland": 0.176,
+"built_up": 0.015,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-muhanga-kibangu": {
+"main_roads_km": 32.56,
+"road_km_by_class": {
+"secondary": 32.56,
+"tertiary": 1.23
+},
+"road_km": 33.79,
+"steep_road_km": 15.84,
+"at_risk_road_km": 20.3,
+"waterway_km": 66.45,
+"drainage_density": 1.389,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.219,
+"shrub_grass": 0.503,
+"cropland": 0.263,
+"built_up": 0.011,
+"bare": 0.001,
+"water_wetland": 0.004
+}
+},
+"RW-S-muhanga-kiyumba": {
+"main_roads_km": 34.73,
+"road_km_by_class": {
+"primary": 7.54,
+"secondary": 27.19,
+"tertiary": 2.68
+},
+"road_km": 37.41,
+"steep_road_km": 14.31,
+"at_risk_road_km": 22.32,
+"waterway_km": 87.22,
+"drainage_density": 1.469,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.231,
+"shrub_grass": 0.526,
+"cropland": 0.226,
+"built_up": 0.012,
+"bare": 0.002,
+"water_wetland": 0.003
+}
+},
+"RW-S-muhanga-muhanga": {
+"main_roads_km": 23.8,
+"road_km_by_class": {
+"primary": 14.44,
+"trunk": 9.37
+},
+"road_km": 23.8,
+"steep_road_km": 13.37,
+"at_risk_road_km": 15.53,
+"waterway_km": 83.22,
+"drainage_density": 1.34,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.215,
+"shrub_grass": 0.52,
+"cropland": 0.242,
+"built_up": 0.022,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-muhanga-mushishiro": {
+"main_roads_km": 10.28,
+"road_km_by_class": {
+"primary": 1.6,
+"secondary": 8.68,
+"tertiary": 11.83
+},
+"road_km": 22.11,
+"steep_road_km": 10.01,
+"at_risk_road_km": 11.51,
+"waterway_km": 69.18,
+"drainage_density": 1.302,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.081,
+"shrub_grass": 0.641,
+"cropland": 0.246,
+"built_up": 0.016,
+"bare": 0.002,
+"water_wetland": 0.014
+}
+},
+"RW-S-muhanga-nyabinoni": {
+"main_roads_km": 29.08,
+"road_km_by_class": {
+"primary": 3.91,
+"secondary": 25.17
+},
+"road_km": 29.08,
+"steep_road_km": 21.96,
+"at_risk_road_km": 24.05,
+"waterway_km": 33.6,
+"drainage_density": 0.856,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.292,
+"shrub_grass": 0.518,
+"cropland": 0.161,
+"built_up": 0.007,
+"bare": 0.002,
+"water_wetland": 0.021
+}
+},
+"RW-S-muhanga-nyamabuye": {
+"main_roads_km": 10.77,
+"road_km_by_class": {
+"tertiary": 3.79,
+"trunk": 10.77
+},
+"road_km": 14.55,
+"steep_road_km": 0.31,
+"at_risk_road_km": 1.17,
+"waterway_km": 32.1,
+"drainage_density": 1.081,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.219,
+"shrub_grass": 0.198,
+"cropland": 0.369,
+"built_up": 0.21,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-muhanga-nyarusange": {
+"main_roads_km": 35.29,
+"road_km_by_class": {
+"secondary": 25.7,
+"trunk": 9.59
+},
+"road_km": 35.29,
+"steep_road_km": 8.34,
+"at_risk_road_km": 11.49,
+"waterway_km": 69.16,
+"drainage_density": 1.121,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.217,
+"shrub_grass": 0.388,
+"cropland": 0.37,
+"built_up": 0.013,
+"bare": 0.002,
+"water_wetland": 0.01
+}
+},
+"RW-S-muhanga-rongi": {
+"main_roads_km": 32.55,
+"road_km_by_class": {
+"primary": 21.62,
+"secondary": 10.92,
+"tertiary": 15.03
+},
+"road_km": 47.58,
+"steep_road_km": 21.45,
+"at_risk_road_km": 27.32,
+"waterway_km": 93.5,
+"drainage_density": 1.142,
+"at_risk_facilities": 4,
+"land_cover": {
+"tree_cover": 0.203,
+"shrub_grass": 0.474,
+"cropland": 0.301,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.013
+}
+},
+"RW-S-muhanga-rugendabari": {
+"main_roads_km": 22.34,
+"road_km_by_class": {
+"primary": 13.15,
+"secondary": 9.19,
+"tertiary": 6.07
+},
+"road_km": 28.41,
+"steep_road_km": 19.25,
+"at_risk_road_km": 22.18,
+"waterway_km": 62.49,
+"drainage_density": 1.463,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.133,
+"shrub_grass": 0.674,
+"cropland": 0.169,
+"built_up": 0.018,
+"bare": 0.004,
+"water_wetland": 0.002
+}
+},
+"RW-S-muhanga-shyogwe": {
+"main_roads_km": 7.9,
+"road_km_by_class": {
+"primary": 0.04,
+"secondary": 3.45,
+"tertiary": 6.49,
+"trunk": 4.42
+},
+"road_km": 14.39,
+"steep_road_km": 0.33,
+"at_risk_road_km": 1.08,
+"waterway_km": 29.55,
+"drainage_density": 0.818,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.123,
+"shrub_grass": 0.298,
+"cropland": 0.473,
+"built_up": 0.102,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-kamonyi-gacurabwenge": {
+"main_roads_km": 18.39,
+"road_km_by_class": {
+"primary": 3.2,
+"secondary": 5.72,
+"tertiary": 4.36,
+"trunk": 9.47
+},
+"road_km": 22.74,
+"steep_road_km": 1.34,
+"at_risk_road_km": 2.35,
+"waterway_km": 57.09,
+"drainage_density": 1.122,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.064,
+"shrub_grass": 0.362,
+"cropland": 0.513,
+"built_up": 0.061,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-karama": {
+"main_roads_km": 7.59,
+"road_km_by_class": {
+"secondary": 7.59
+},
+"road_km": 7.59,
+"steep_road_km": 2.31,
+"at_risk_road_km": 2.31,
+"waterway_km": 44.26,
+"drainage_density": 1.174,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.076,
+"shrub_grass": 0.498,
+"cropland": 0.407,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-kayenzi": {
+"main_roads_km": 11.26,
+"road_km_by_class": {
+"secondary": 11.26
+},
+"road_km": 11.26,
+"steep_road_km": 4.81,
+"at_risk_road_km": 6.0,
+"waterway_km": 78.11,
+"drainage_density": 1.512,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.181,
+"shrub_grass": 0.578,
+"cropland": 0.215,
+"built_up": 0.014,
+"bare": 0.003,
+"water_wetland": 0.008
+}
+},
+"RW-S-kamonyi-kayumbu": {
+"main_roads_km": 1.4,
+"road_km_by_class": {
+"primary": 1.4
+},
+"road_km": 1.4,
+"steep_road_km": 0.38,
+"at_risk_road_km": 0.38,
+"waterway_km": 40.43,
+"drainage_density": 1.215,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.095,
+"shrub_grass": 0.636,
+"cropland": 0.254,
+"built_up": 0.015,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-mugina": {
+"main_roads_km": 11.45,
+"road_km_by_class": {
+"primary": 1.21,
+"secondary": 10.24
+},
+"road_km": 11.45,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.26,
+"waterway_km": 62.47,
+"drainage_density": 0.694,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.23,
+"shrub_grass": 0.236,
+"cropland": 0.493,
+"built_up": 0.025,
+"bare": 0.0,
+"water_wetland": 0.015
+}
+},
+"RW-S-kamonyi-musambira": {
+"main_roads_km": 10.34,
+"road_km_by_class": {
+"tertiary": 3.19,
+"trunk": 10.34
+},
+"road_km": 13.52,
+"steep_road_km": 0.4,
+"at_risk_road_km": 3.07,
+"waterway_km": 65.46,
+"drainage_density": 1.038,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.068,
+"shrub_grass": 0.431,
+"cropland": 0.465,
+"built_up": 0.036,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-ngamba": {
+"main_roads_km": 10.72,
+"road_km_by_class": {
+"secondary": 10.72
+},
+"road_km": 10.72,
+"steep_road_km": 0.35,
+"at_risk_road_km": 0.77,
+"waterway_km": 24.78,
+"drainage_density": 0.789,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.159,
+"shrub_grass": 0.494,
+"cropland": 0.306,
+"built_up": 0.025,
+"bare": 0.001,
+"water_wetland": 0.015
+}
+},
+"RW-S-kamonyi-nyamiyaga": {
+"main_roads_km": 19.77,
+"road_km_by_class": {
+"primary": 14.41,
+"secondary": 5.36
+},
+"road_km": 19.77,
+"steep_road_km": 0.18,
+"at_risk_road_km": 1.42,
+"waterway_km": 80.39,
+"drainage_density": 1.034,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.053,
+"shrub_grass": 0.367,
+"cropland": 0.549,
+"built_up": 0.03,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-nyarubaka": {
+"main_roads_km": 4.51,
+"road_km_by_class": {
+"secondary": 4.51,
+"tertiary": 5.28
+},
+"road_km": 9.79,
+"steep_road_km": 0.77,
+"at_risk_road_km": 1.82,
+"waterway_km": 59.57,
+"drainage_density": 1.267,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.083,
+"shrub_grass": 0.389,
+"cropland": 0.497,
+"built_up": 0.03,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-rugarika": {
+"main_roads_km": 22.52,
+"road_km_by_class": {
+"secondary": 17.57,
+"trunk": 4.95
+},
+"road_km": 22.52,
+"steep_road_km": 0.44,
+"at_risk_road_km": 3.62,
+"waterway_km": 84.33,
+"drainage_density": 1.13,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.185,
+"shrub_grass": 0.316,
+"cropland": 0.44,
+"built_up": 0.052,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-kamonyi-rukoma": {
+"main_roads_km": 9.04,
+"road_km_by_class": {
+"secondary": 9.04
+},
+"road_km": 9.04,
+"steep_road_km": 0.92,
+"at_risk_road_km": 1.18,
+"waterway_km": 44.06,
+"drainage_density": 0.855,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.08,
+"shrub_grass": 0.343,
+"cropland": 0.54,
+"built_up": 0.037,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-kamonyi-runda": {
+"main_roads_km": 27.36,
+"road_km_by_class": {
+"secondary": 21.06,
+"trunk": 6.3
+},
+"road_km": 27.36,
+"steep_road_km": 2.72,
+"at_risk_road_km": 6.72,
+"waterway_km": 57.37,
+"drainage_density": 1.12,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.268,
+"shrub_grass": 0.272,
+"cropland": 0.296,
+"built_up": 0.152,
+"bare": 0.0,
+"water_wetland": 0.011
+}
+},
+"RW-S-karongi-bwishyura": {
+"main_roads_km": 31.7,
+"road_km_by_class": {
+"primary": 10.75,
+"secondary": 1.08,
+"tertiary": 5.16,
+"trunk": 19.88
+},
+"road_km": 36.86,
+"steep_road_km": 12.98,
+"at_risk_road_km": 22.55,
+"waterway_km": 48.74,
+"drainage_density": 1.054,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.176,
+"shrub_grass": 0.661,
+"cropland": 0.091,
+"built_up": 0.063,
+"bare": 0.0,
+"water_wetland": 0.009
+}
+},
+"RW-S-karongi-gashari": {
+"main_roads_km": 17.29,
+"road_km_by_class": {
+"primary": 8.78,
+"secondary": 8.5,
+"tertiary": 0.03
+},
+"road_km": 17.32,
+"steep_road_km": 6.23,
+"at_risk_road_km": 9.6,
+"waterway_km": 82.49,
+"drainage_density": 1.521,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.161,
+"shrub_grass": 0.395,
+"cropland": 0.435,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-gishyita": {
+"main_roads_km": 36.66,
+"road_km_by_class": {
+"primary": 4.6,
+"secondary": 19.36,
+"trunk": 12.71
+},
+"road_km": 36.66,
+"steep_road_km": 11.12,
+"at_risk_road_km": 16.22,
+"waterway_km": 52.78,
+"drainage_density": 1.196,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.133,
+"shrub_grass": 0.731,
+"cropland": 0.091,
+"built_up": 0.037,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-karongi-gitesi": {
+"main_roads_km": 28.31,
+"road_km_by_class": {
+"primary": 10.97,
+"secondary": 17.34,
+"tertiary": 5.75
+},
+"road_km": 34.06,
+"steep_road_km": 14.21,
+"at_risk_road_km": 22.18,
+"waterway_km": 115.72,
+"drainage_density": 1.531,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.176,
+"shrub_grass": 0.501,
+"cropland": 0.317,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-mubuga": {
+"main_roads_km": 17.29,
+"road_km_by_class": {
+"secondary": 9.87,
+"trunk": 7.42
+},
+"road_km": 17.29,
+"steep_road_km": 4.28,
+"at_risk_road_km": 6.39,
+"waterway_km": 39.76,
+"drainage_density": 1.07,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.093,
+"shrub_grass": 0.783,
+"cropland": 0.087,
+"built_up": 0.029,
+"bare": 0.001,
+"water_wetland": 0.006
+}
+},
+"RW-S-karongi-murambi": {
+"main_roads_km": 23.24,
+"road_km_by_class": {
+"primary": 14.84,
+"secondary": 8.4
+},
+"road_km": 23.24,
+"steep_road_km": 2.53,
+"at_risk_road_km": 14.69,
+"waterway_km": 60.84,
+"drainage_density": 1.199,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.153,
+"shrub_grass": 0.412,
+"cropland": 0.42,
+"built_up": 0.013,
+"bare": 0.001,
+"water_wetland": 0.001
+}
+},
+"RW-S-karongi-murundi": {
+"main_roads_km": 15.14,
+"road_km_by_class": {
+"primary": 0.59,
+"secondary": 14.56
+},
+"road_km": 15.14,
+"steep_road_km": 5.94,
+"at_risk_road_km": 8.82,
+"waterway_km": 76.34,
+"drainage_density": 1.16,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.148,
+"shrub_grass": 0.377,
+"cropland": 0.467,
+"built_up": 0.006,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-karongi-mutuntu": {
+"main_roads_km": 25.98,
+"road_km_by_class": {
+"primary": 25.97,
+"secondary": 0.02
+},
+"road_km": 25.98,
+"steep_road_km": 11.09,
+"at_risk_road_km": 14.08,
+"waterway_km": 92.86,
+"drainage_density": 1.456,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.228,
+"shrub_grass": 0.397,
+"cropland": 0.372,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-rubengera": {
+"main_roads_km": 27.13,
+"road_km_by_class": {
+"primary": 8.33,
+"secondary": 0.99,
+"tertiary": 2.95,
+"trunk": 17.81
+},
+"road_km": 30.07,
+"steep_road_km": 6.33,
+"at_risk_road_km": 11.69,
+"waterway_km": 62.75,
+"drainage_density": 1.325,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.207,
+"shrub_grass": 0.409,
+"cropland": 0.319,
+"built_up": 0.064,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-karongi-rugabano": {
+"main_roads_km": 35.65,
+"road_km_by_class": {
+"primary": 9.62,
+"secondary": 19.7,
+"tertiary": 10.41,
+"trunk": 6.33
+},
+"road_km": 46.06,
+"steep_road_km": 17.71,
+"at_risk_road_km": 29.06,
+"waterway_km": 115.18,
+"drainage_density": 1.522,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.248,
+"shrub_grass": 0.282,
+"cropland": 0.458,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-ruganda": {
+"main_roads_km": 21.06,
+"road_km_by_class": {
+"primary": 11.95,
+"secondary": 9.11
+},
+"road_km": 21.06,
+"steep_road_km": 8.74,
+"at_risk_road_km": 16.56,
+"waterway_km": 109.42,
+"drainage_density": 1.83,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.13,
+"shrub_grass": 0.483,
+"cropland": 0.381,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-rwankuba": {
+"main_roads_km": 23.65,
+"road_km_by_class": {
+"primary": 12.11,
+"secondary": 11.55
+},
+"road_km": 23.65,
+"steep_road_km": 7.64,
+"at_risk_road_km": 9.42,
+"waterway_km": 114.69,
+"drainage_density": 1.652,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.22,
+"shrub_grass": 0.4,
+"cropland": 0.369,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-karongi-twumba": {
+"main_roads_km": 31.99,
+"road_km_by_class": {
+"primary": 12.89,
+"secondary": 19.09
+},
+"road_km": 31.99,
+"steep_road_km": 7.6,
+"at_risk_road_km": 15.79,
+"waterway_km": 111.78,
+"drainage_density": 1.13,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.411,
+"shrub_grass": 0.318,
+"cropland": 0.267,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-boneza": {
+"main_roads_km": 9.03,
+"road_km_by_class": {
+"secondary": 9.03
+},
+"road_km": 9.03,
+"steep_road_km": 2.56,
+"at_risk_road_km": 4.18,
+"waterway_km": 32.61,
+"drainage_density": 0.989,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.347,
+"shrub_grass": 0.539,
+"cropland": 0.084,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.012
+}
+},
+"RW-S-rutsiro-gihango": {
+"main_roads_km": 28.12,
+"road_km_by_class": {
+"secondary": 17.78,
+"tertiary": 0.67,
+"trunk": 10.34
+},
+"road_km": 28.79,
+"steep_road_km": 15.43,
+"at_risk_road_km": 18.55,
+"waterway_km": 45.76,
+"drainage_density": 0.992,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.247,
+"shrub_grass": 0.425,
+"cropland": 0.304,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rutsiro-kigeyo": {
+"main_roads_km": 19.33,
+"road_km_by_class": {
+"secondary": 8.62,
+"trunk": 10.71
+},
+"road_km": 19.33,
+"steep_road_km": 8.72,
+"at_risk_road_km": 9.61,
+"waterway_km": 46.17,
+"drainage_density": 1.131,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.6,
+"shrub_grass": 0.207,
+"cropland": 0.176,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-rutsiro-kivumu": {
+"main_roads_km": 22.23,
+"road_km_by_class": {
+"secondary": 13.88,
+"trunk": 8.35
+},
+"road_km": 22.23,
+"steep_road_km": 3.84,
+"at_risk_road_km": 5.79,
+"waterway_km": 32.78,
+"drainage_density": 1.121,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.464,
+"shrub_grass": 0.102,
+"cropland": 0.383,
+"built_up": 0.044,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-rutsiro-manihira": {
+"main_roads_km": 12.99,
+"road_km_by_class": {
+"secondary": 12.99
+},
+"road_km": 12.99,
+"steep_road_km": 3.66,
+"at_risk_road_km": 6.74,
+"waterway_km": 44.08,
+"drainage_density": 1.196,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.288,
+"shrub_grass": 0.212,
+"cropland": 0.492,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-mukura": {
+"main_roads_km": 25.9,
+"road_km_by_class": {
+"secondary": 16.03,
+"tertiary": 12.8,
+"trunk": 9.87
+},
+"road_km": 38.7,
+"steep_road_km": 19.06,
+"at_risk_road_km": 22.84,
+"waterway_km": 127.95,
+"drainage_density": 1.241,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.387,
+"shrub_grass": 0.192,
+"cropland": 0.413,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-murunda": {
+"main_roads_km": 22.68,
+"road_km_by_class": {
+"secondary": 22.68,
+"tertiary": 2.83
+},
+"road_km": 25.51,
+"steep_road_km": 12.27,
+"at_risk_road_km": 14.34,
+"waterway_km": 66.71,
+"drainage_density": 1.469,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.284,
+"shrub_grass": 0.284,
+"cropland": 0.423,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-musasa": {
+"main_roads_km": 24.06,
+"road_km_by_class": {
+"secondary": 15.29,
+"tertiary": 0.05,
+"trunk": 8.77
+},
+"road_km": 24.1,
+"steep_road_km": 11.43,
+"at_risk_road_km": 12.52,
+"waterway_km": 39.32,
+"drainage_density": 0.906,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.436,
+"shrub_grass": 0.384,
+"cropland": 0.16,
+"built_up": 0.015,
+"bare": 0.002,
+"water_wetland": 0.003
+}
+},
+"RW-S-rutsiro-mushonyi": {
+"main_roads_km": 8.72,
+"road_km_by_class": {
+"secondary": 4.79,
+"trunk": 3.92
+},
+"road_km": 8.72,
+"steep_road_km": 3.24,
+"at_risk_road_km": 3.78,
+"waterway_km": 39.48,
+"drainage_density": 1.228,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.547,
+"shrub_grass": 0.179,
+"cropland": 0.259,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rutsiro-mushubati": {
+"main_roads_km": 20.97,
+"road_km_by_class": {
+"secondary": 9.15,
+"trunk": 11.82
+},
+"road_km": 20.97,
+"steep_road_km": 8.22,
+"at_risk_road_km": 11.41,
+"waterway_km": 72.85,
+"drainage_density": 1.399,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.267,
+"shrub_grass": 0.432,
+"cropland": 0.278,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rutsiro-nyabirasi": {
+"main_roads_km": 8.08,
+"road_km_by_class": {
+"secondary": 8.08
+},
+"road_km": 8.08,
+"steep_road_km": 1.93,
+"at_risk_road_km": 2.83,
+"waterway_km": 97.82,
+"drainage_density": 1.076,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.408,
+"shrub_grass": 0.403,
+"cropland": 0.186,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-ruhango": {
+"main_roads_km": 12.95,
+"road_km_by_class": {
+"secondary": 7.89,
+"trunk": 5.06
+},
+"road_km": 12.95,
+"steep_road_km": 6.45,
+"at_risk_road_km": 7.2,
+"waterway_km": 65.88,
+"drainage_density": 1.172,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.428,
+"shrub_grass": 0.242,
+"cropland": 0.318,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rutsiro-rusebeya": {
+"main_roads_km": 13.35,
+"road_km_by_class": {
+"secondary": 13.35,
+"tertiary": 0.79
+},
+"road_km": 14.14,
+"steep_road_km": 5.69,
+"at_risk_road_km": 7.45,
+"waterway_km": 81.31,
+"drainage_density": 1.543,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.241,
+"shrub_grass": 0.246,
+"cropland": 0.5,
+"built_up": 0.012,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-bugeshi": {
+"main_roads_km": 13.18,
+"road_km_by_class": {
+"primary": 8.8,
+"secondary": 4.38
+},
+"road_km": 13.18,
+"steep_road_km": 0.16,
+"at_risk_road_km": 0.16,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.135,
+"shrub_grass": 0.028,
+"cropland": 0.798,
+"built_up": 0.039,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-busasamana": {
+"main_roads_km": 13.91,
+"road_km_by_class": {
+"primary": 9.25,
+"secondary": 4.66
+},
+"road_km": 13.91,
+"steep_road_km": 0.24,
+"at_risk_road_km": 0.24,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.098,
+"shrub_grass": 0.042,
+"cropland": 0.805,
+"built_up": 0.055,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-cyanzarwe": {
+"main_roads_km": 15.21,
+"road_km_by_class": {
+"primary": 10.43,
+"secondary": 4.77
+},
+"road_km": 15.21,
+"steep_road_km": 0.31,
+"at_risk_road_km": 0.31,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.253,
+"shrub_grass": 0.05,
+"cropland": 0.644,
+"built_up": 0.052,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-gisenyi": {
+"main_roads_km": 9.42,
+"road_km_by_class": {
+"primary": 3.71,
+"secondary": 2.18,
+"tertiary": 11.91,
+"trunk": 3.52
+},
+"road_km": 21.33,
+"steep_road_km": 1.13,
+"at_risk_road_km": 1.81,
+"waterway_km": 4.18,
+"drainage_density": 0.372,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.2,
+"shrub_grass": 0.162,
+"cropland": 0.04,
+"built_up": 0.595,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-rubavu-kanama": {
+"main_roads_km": 19.0,
+"road_km_by_class": {
+"secondary": 18.29,
+"trunk": 0.71
+},
+"road_km": 19.0,
+"steep_road_km": 9.44,
+"at_risk_road_km": 12.7,
+"waterway_km": 36.11,
+"drainage_density": 0.843,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.358,
+"shrub_grass": 0.236,
+"cropland": 0.375,
+"built_up": 0.031,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-kanzenze": {
+"main_roads_km": 9.79,
+"road_km_by_class": {
+"secondary": 5.22,
+"trunk": 4.56
+},
+"road_km": 9.79,
+"steep_road_km": 1.49,
+"at_risk_road_km": 1.6,
+"waterway_km": 0.59,
+"drainage_density": 0.026,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.347,
+"shrub_grass": 0.117,
+"cropland": 0.484,
+"built_up": 0.052,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-mudende": {
+"main_roads_km": 8.16,
+"road_km_by_class": {
+"secondary": 8.16
+},
+"road_km": 8.16,
+"steep_road_km": 0.54,
+"at_risk_road_km": 0.54,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.112,
+"shrub_grass": 0.021,
+"cropland": 0.847,
+"built_up": 0.02,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-nyakiriba": {
+"main_roads_km": 9.73,
+"road_km_by_class": {
+"primary": 1.55,
+"secondary": 1.63,
+"trunk": 6.55
+},
+"road_km": 9.73,
+"steep_road_km": 0.05,
+"at_risk_road_km": 0.19,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.312,
+"shrub_grass": 0.022,
+"cropland": 0.546,
+"built_up": 0.121,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-nyamyumba": {
+"main_roads_km": 21.98,
+"road_km_by_class": {
+"secondary": 15.09,
+"tertiary": 5.7,
+"trunk": 6.89
+},
+"road_km": 27.69,
+"steep_road_km": 9.68,
+"at_risk_road_km": 11.46,
+"waterway_km": 17.93,
+"drainage_density": 0.768,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.62,
+"shrub_grass": 0.094,
+"cropland": 0.159,
+"built_up": 0.114,
+"bare": 0.002,
+"water_wetland": 0.011
+}
+},
+"RW-S-rubavu-nyundo": {
+"main_roads_km": 12.36,
+"road_km_by_class": {
+"secondary": 7.39,
+"trunk": 4.96
+},
+"road_km": 12.36,
+"steep_road_km": 1.37,
+"at_risk_road_km": 4.17,
+"waterway_km": 35.79,
+"drainage_density": 1.132,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.658,
+"shrub_grass": 0.094,
+"cropland": 0.188,
+"built_up": 0.056,
+"bare": 0.002,
+"water_wetland": 0.001
+}
+},
+"RW-S-rubavu-rubavu": {
+"main_roads_km": 16.25,
+"road_km_by_class": {
+"primary": 7.98,
+"secondary": 8.27,
+"tertiary": 0.02
+},
+"road_km": 16.27,
+"steep_road_km": 0.44,
+"at_risk_road_km": 0.44,
+"waterway_km": 0.89,
+"drainage_density": 0.034,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.473,
+"shrub_grass": 0.08,
+"cropland": 0.227,
+"built_up": 0.22,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rubavu-rugerero": {
+"main_roads_km": 12.99,
+"road_km_by_class": {
+"primary": 3.06,
+"secondary": 2.83,
+"tertiary": 1.06,
+"trunk": 7.09
+},
+"road_km": 14.05,
+"steep_road_km": 0.03,
+"at_risk_road_km": 2.07,
+"waterway_km": 21.41,
+"drainage_density": 0.844,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.562,
+"shrub_grass": 0.098,
+"cropland": 0.171,
+"built_up": 0.169,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-bigogwe": {
+"main_roads_km": 16.46,
+"road_km_by_class": {
+"primary": 1.5,
+"secondary": 8.68,
+"tertiary": 3.75,
+"trunk": 6.28
+},
+"road_km": 20.21,
+"steep_road_km": 5.28,
+"at_risk_road_km": 6.45,
+"waterway_km": 17.59,
+"drainage_density": 0.337,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.282,
+"shrub_grass": 0.323,
+"cropland": 0.364,
+"built_up": 0.031,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-jenda": {
+"main_roads_km": 15.73,
+"road_km_by_class": {
+"primary": 8.79,
+"secondary": 1.08,
+"trunk": 5.87
+},
+"road_km": 15.73,
+"steep_road_km": 0.46,
+"at_risk_road_km": 1.08,
+"waterway_km": 13.57,
+"drainage_density": 0.283,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.385,
+"shrub_grass": 0.146,
+"cropland": 0.418,
+"built_up": 0.047,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-nyabihu-jomba": {
+"main_roads_km": 8.78,
+"road_km_by_class": {
+"primary": 5.54,
+"secondary": 3.24
+},
+"road_km": 8.78,
+"steep_road_km": 5.17,
+"at_risk_road_km": 8.53,
+"waterway_km": 43.61,
+"drainage_density": 1.24,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.261,
+"shrub_grass": 0.219,
+"cropland": 0.51,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-kabatwa": {
+"main_roads_km": 7.08,
+"road_km_by_class": {
+"primary": 7.08,
+"tertiary": 2.12
+},
+"road_km": 9.2,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.433,
+"shrub_grass": 0.178,
+"cropland": 0.371,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-karago": {
+"main_roads_km": 11.2,
+"road_km_by_class": {
+"primary": 7.51,
+"secondary": 3.69
+},
+"road_km": 11.2,
+"steep_road_km": 5.03,
+"at_risk_road_km": 7.49,
+"waterway_km": 36.35,
+"drainage_density": 0.959,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.425,
+"shrub_grass": 0.146,
+"cropland": 0.374,
+"built_up": 0.008,
+"bare": 0.001,
+"water_wetland": 0.045
+}
+},
+"RW-S-nyabihu-kintobo": {
+"main_roads_km": 11.55,
+"road_km_by_class": {
+"secondary": 11.54,
+"trunk": 0.01
+},
+"road_km": 11.55,
+"steep_road_km": 8.43,
+"at_risk_road_km": 9.18,
+"waterway_km": 21.61,
+"drainage_density": 0.788,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.411,
+"shrub_grass": 0.046,
+"cropland": 0.527,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.01
+}
+},
+"RW-S-nyabihu-mukamira": {
+"main_roads_km": 18.72,
+"road_km_by_class": {
+"primary": 2.55,
+"secondary": 8.43,
+"trunk": 7.74
+},
+"road_km": 18.72,
+"steep_road_km": 3.37,
+"at_risk_road_km": 4.31,
+"waterway_km": 5.38,
+"drainage_density": 0.139,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.448,
+"shrub_grass": 0.121,
+"cropland": 0.353,
+"built_up": 0.045,
+"bare": 0.0,
+"water_wetland": 0.033
+}
+},
+"RW-S-nyabihu-muringa": {
+"main_roads_km": 9.48,
+"road_km_by_class": {
+"primary": 0.06,
+"secondary": 9.43
+},
+"road_km": 9.48,
+"steep_road_km": 5.09,
+"at_risk_road_km": 5.28,
+"waterway_km": 67.74,
+"drainage_density": 0.994,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.297,
+"shrub_grass": 0.428,
+"cropland": 0.272,
+"built_up": 0.002,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-rambura": {
+"main_roads_km": 38.26,
+"road_km_by_class": {
+"primary": 10.86,
+"secondary": 27.4
+},
+"road_km": 38.26,
+"steep_road_km": 20.23,
+"at_risk_road_km": 26.76,
+"waterway_km": 74.04,
+"drainage_density": 1.158,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.328,
+"shrub_grass": 0.344,
+"cropland": 0.317,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-rugera": {
+"main_roads_km": 7.76,
+"road_km_by_class": {
+"primary": 5.63,
+"secondary": 2.14
+},
+"road_km": 7.76,
+"steep_road_km": 0.12,
+"at_risk_road_km": 2.02,
+"waterway_km": 51.46,
+"drainage_density": 1.25,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.489,
+"shrub_grass": 0.107,
+"cropland": 0.389,
+"built_up": 0.009,
+"bare": 0.006,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-rurembo": {
+"main_roads_km": 12.67,
+"road_km_by_class": {
+"secondary": 12.67
+},
+"road_km": 12.67,
+"steep_road_km": 9.92,
+"at_risk_road_km": 10.52,
+"waterway_km": 56.17,
+"drainage_density": 1.418,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.302,
+"shrub_grass": 0.11,
+"cropland": 0.583,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyabihu-shyira": {
+"main_roads_km": 23.92,
+"road_km_by_class": {
+"secondary": 23.92
+},
+"road_km": 23.92,
+"steep_road_km": 14.47,
+"at_risk_road_km": 17.56,
+"waterway_km": 42.64,
+"drainage_density": 1.268,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.35,
+"shrub_grass": 0.331,
+"cropland": 0.293,
+"built_up": 0.017,
+"bare": 0.007,
+"water_wetland": 0.002
+}
+},
+"RW-S-ngororero-bwira": {
+"main_roads_km": 16.72,
+"road_km_by_class": {
+"secondary": 16.72
+},
+"road_km": 16.72,
+"steep_road_km": 8.82,
+"at_risk_road_km": 10.23,
+"waterway_km": 55.16,
+"drainage_density": 1.447,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.127,
+"shrub_grass": 0.399,
+"cropland": 0.463,
+"built_up": 0.007,
+"bare": 0.004,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-gatumba": {
+"main_roads_km": 18.35,
+"road_km_by_class": {
+"primary": 7.0,
+"secondary": 11.35
+},
+"road_km": 18.35,
+"steep_road_km": 7.92,
+"at_risk_road_km": 15.11,
+"waterway_km": 54.44,
+"drainage_density": 1.25,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.109,
+"shrub_grass": 0.658,
+"cropland": 0.206,
+"built_up": 0.022,
+"bare": 0.002,
+"water_wetland": 0.003
+}
+},
+"RW-S-ngororero-hindiro": {
+"main_roads_km": 18.21,
+"road_km_by_class": {
+"primary": 13.16,
+"secondary": 5.05
+},
+"road_km": 18.21,
+"steep_road_km": 9.97,
+"at_risk_road_km": 11.47,
+"waterway_km": 50.1,
+"drainage_density": 1.426,
+"at_risk_facilities": 5,
+"land_cover": {
+"tree_cover": 0.184,
+"shrub_grass": 0.351,
+"cropland": 0.443,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-kabaya": {
+"main_roads_km": 16.33,
+"road_km_by_class": {
+"primary": 9.86,
+"secondary": 6.46
+},
+"road_km": 16.33,
+"steep_road_km": 10.51,
+"at_risk_road_km": 13.22,
+"waterway_km": 58.92,
+"drainage_density": 1.208,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.203,
+"shrub_grass": 0.213,
+"cropland": 0.56,
+"built_up": 0.024,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-kageyo": {
+"main_roads_km": 17.33,
+"road_km_by_class": {
+"primary": 0.4,
+"secondary": 16.94
+},
+"road_km": 17.33,
+"steep_road_km": 9.5,
+"at_risk_road_km": 10.19,
+"waterway_km": 70.37,
+"drainage_density": 1.52,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.24,
+"shrub_grass": 0.405,
+"cropland": 0.34,
+"built_up": 0.011,
+"bare": 0.004,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-kavumu": {
+"main_roads_km": 15.8,
+"road_km_by_class": {
+"secondary": 15.8
+},
+"road_km": 15.8,
+"steep_road_km": 11.0,
+"at_risk_road_km": 12.04,
+"waterway_km": 84.11,
+"drainage_density": 1.477,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.233,
+"shrub_grass": 0.321,
+"cropland": 0.438,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-matyazo": {
+"main_roads_km": 18.45,
+"road_km_by_class": {
+"secondary": 18.45
+},
+"road_km": 18.45,
+"steep_road_km": 11.02,
+"at_risk_road_km": 12.8,
+"waterway_km": 43.28,
+"drainage_density": 1.053,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.339,
+"shrub_grass": 0.481,
+"cropland": 0.155,
+"built_up": 0.009,
+"bare": 0.006,
+"water_wetland": 0.01
+}
+},
+"RW-S-ngororero-muhanda": {
+"main_roads_km": 31.8,
+"road_km_by_class": {
+"secondary": 31.8
+},
+"road_km": 31.8,
+"steep_road_km": 14.94,
+"at_risk_road_km": 20.59,
+"waterway_km": 135.76,
+"drainage_density": 1.277,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.259,
+"shrub_grass": 0.547,
+"cropland": 0.189,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngororero-muhororo": {
+"main_roads_km": 5.24,
+"road_km_by_class": {
+"primary": 5.24
+},
+"road_km": 5.24,
+"steep_road_km": 1.23,
+"at_risk_road_km": 3.52,
+"waterway_km": 58.09,
+"drainage_density": 1.552,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.116,
+"shrub_grass": 0.573,
+"cropland": 0.291,
+"built_up": 0.012,
+"bare": 0.005,
+"water_wetland": 0.003
+}
+},
+"RW-S-ngororero-ndaro": {
+"main_roads_km": 23.04,
+"road_km_by_class": {
+"secondary": 23.04
+},
+"road_km": 23.04,
+"steep_road_km": 15.14,
+"at_risk_road_km": 19.44,
+"waterway_km": 74.54,
+"drainage_density": 1.347,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.117,
+"shrub_grass": 0.507,
+"cropland": 0.365,
+"built_up": 0.005,
+"bare": 0.003,
+"water_wetland": 0.004
+}
+},
+"RW-S-ngororero-ngororero": {
+"main_roads_km": 29.92,
+"road_km_by_class": {
+"primary": 9.18,
+"secondary": 20.74
+},
+"road_km": 29.92,
+"steep_road_km": 8.74,
+"at_risk_road_km": 18.9,
+"waterway_km": 48.07,
+"drainage_density": 0.824,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.216,
+"shrub_grass": 0.486,
+"cropland": 0.259,
+"built_up": 0.027,
+"bare": 0.004,
+"water_wetland": 0.008
+}
+},
+"RW-S-ngororero-nyange": {
+"main_roads_km": 22.73,
+"road_km_by_class": {
+"secondary": 9.78,
+"trunk": 12.95
+},
+"road_km": 22.73,
+"steep_road_km": 8.8,
+"at_risk_road_km": 14.12,
+"waterway_km": 54.37,
+"drainage_density": 1.001,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.137,
+"shrub_grass": 0.39,
+"cropland": 0.437,
+"built_up": 0.016,
+"bare": 0.001,
+"water_wetland": 0.02
+}
+},
+"RW-S-ngororero-sovu": {
+"main_roads_km": 18.5,
+"road_km_by_class": {
+"secondary": 18.5
+},
+"road_km": 18.5,
+"steep_road_km": 12.83,
+"at_risk_road_km": 13.73,
+"waterway_km": 88.37,
+"drainage_density": 1.621,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.173,
+"shrub_grass": 0.304,
+"cropland": 0.509,
+"built_up": 0.011,
+"bare": 0.003,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-bugarama": {
+"main_roads_km": 16.43,
+"road_km_by_class": {
+"primary": 0.08,
+"secondary": 6.63,
+"trunk": 9.72
+},
+"road_km": 16.43,
+"steep_road_km": 0.59,
+"at_risk_road_km": 1.81,
+"waterway_km": 20.15,
+"drainage_density": 0.83,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.181,
+"shrub_grass": 0.218,
+"cropland": 0.493,
+"built_up": 0.103,
+"bare": 0.001,
+"water_wetland": 0.003
+}
+},
+"RW-S-rusizi-butare": {
+"main_roads_km": 53.29,
+"road_km_by_class": {
+"primary": 16.47,
+"secondary": 36.82
+},
+"road_km": 53.29,
+"steep_road_km": 33.3,
+"at_risk_road_km": 38.01,
+"waterway_km": 185.45,
+"drainage_density": 0.898,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.842,
+"shrub_grass": 0.154,
+"cropland": 0.002,
+"built_up": 0.001,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-bweyeye": {
+"main_roads_km": 35.32,
+"road_km_by_class": {
+"primary": 2.96,
+"secondary": 32.36
+},
+"road_km": 35.32,
+"steep_road_km": 23.43,
+"at_risk_road_km": 27.45,
+"waterway_km": 95.27,
+"drainage_density": 0.422,
+"at_risk_facilities": 8,
+"land_cover": {
+"tree_cover": 0.863,
+"shrub_grass": 0.125,
+"cropland": 0.008,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-gashonga": {
+"main_roads_km": 20.26,
+"road_km_by_class": {
+"secondary": 13.54,
+"tertiary": 8.51,
+"trunk": 6.71
+},
+"road_km": 28.77,
+"steep_road_km": 5.28,
+"at_risk_road_km": 7.23,
+"waterway_km": 35.83,
+"drainage_density": 0.792,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.274,
+"shrub_grass": 0.238,
+"cropland": 0.463,
+"built_up": 0.02,
+"bare": 0.0,
+"water_wetland": 0.004
+}
+},
+"RW-S-rusizi-giheke": {
+"main_roads_km": 9.26,
+"road_km_by_class": {
+"secondary": 2.83,
+"trunk": 6.43
+},
+"road_km": 9.26,
+"steep_road_km": 1.64,
+"at_risk_road_km": 1.79,
+"waterway_km": 21.66,
+"drainage_density": 0.608,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.392,
+"shrub_grass": 0.195,
+"cropland": 0.401,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-gihundwe": {
+"main_roads_km": 16.0,
+"road_km_by_class": {
+"secondary": 12.98,
+"trunk": 3.02
+},
+"road_km": 16.0,
+"steep_road_km": 0.5,
+"at_risk_road_km": 1.96,
+"waterway_km": 22.32,
+"drainage_density": 0.913,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.466,
+"shrub_grass": 0.118,
+"cropland": 0.321,
+"built_up": 0.086,
+"bare": 0.0,
+"water_wetland": 0.009
+}
+},
+"RW-S-rusizi-gikundamvura": {
+"main_roads_km": 19.09,
+"road_km_by_class": {
+"secondary": 19.09
+},
+"road_km": 19.09,
+"steep_road_km": 7.82,
+"at_risk_road_km": 8.46,
+"waterway_km": 37.54,
+"drainage_density": 1.011,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.495,
+"shrub_grass": 0.311,
+"cropland": 0.18,
+"built_up": 0.012,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-gitambi": {
+"main_roads_km": 12.55,
+"road_km_by_class": {
+"secondary": 12.55
+},
+"road_km": 12.55,
+"steep_road_km": 5.3,
+"at_risk_road_km": 6.7,
+"waterway_km": 50.7,
+"drainage_density": 1.631,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.417,
+"shrub_grass": 0.472,
+"cropland": 0.096,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-kamembe": {
+"main_roads_km": 7.67,
+"road_km_by_class": {
+"primary": 0.41,
+"secondary": 0.72,
+"tertiary": 2.46,
+"trunk": 6.54
+},
+"road_km": 10.13,
+"steep_road_km": 1.76,
+"at_risk_road_km": 4.6,
+"waterway_km": 10.24,
+"drainage_density": 0.714,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.398,
+"shrub_grass": 0.122,
+"cropland": 0.257,
+"built_up": 0.218,
+"bare": 0.001,
+"water_wetland": 0.003
+}
+},
+"RW-S-rusizi-muganza": {
+"main_roads_km": 8.78,
+"road_km_by_class": {
+"secondary": 8.78,
+"tertiary": 1.16
+},
+"road_km": 9.93,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.14,
+"waterway_km": 25.91,
+"drainage_density": 1.38,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.112,
+"shrub_grass": 0.032,
+"cropland": 0.73,
+"built_up": 0.125,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-rusizi-mururu": {
+"main_roads_km": 15.71,
+"road_km_by_class": {
+"primary": 0.31,
+"secondary": 3.21,
+"trunk": 12.19
+},
+"road_km": 15.71,
+"steep_road_km": 2.18,
+"at_risk_road_km": 5.19,
+"waterway_km": 24.93,
+"drainage_density": 0.753,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.379,
+"shrub_grass": 0.162,
+"cropland": 0.394,
+"built_up": 0.054,
+"bare": 0.001,
+"water_wetland": 0.01
+}
+},
+"RW-S-rusizi-nkanka": {
+"main_roads_km": 8.84,
+"road_km_by_class": {
+"secondary": 8.84
+},
+"road_km": 8.84,
+"steep_road_km": 2.21,
+"at_risk_road_km": 2.34,
+"waterway_km": 10.21,
+"drainage_density": 0.499,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.377,
+"shrub_grass": 0.25,
+"cropland": 0.337,
+"built_up": 0.025,
+"bare": 0.0,
+"water_wetland": 0.012
+}
+},
+"RW-S-rusizi-nkombo": {
+"main_roads_km": 0.0,
+"road_km_by_class": {},
+"road_km": 0.0,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 0.0,
+"drainage_density": 0.0,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.314,
+"shrub_grass": 0.272,
+"cropland": 0.28,
+"built_up": 0.071,
+"bare": 0.0,
+"water_wetland": 0.063
+}
+},
+"RW-S-rusizi-nkungu": {
+"main_roads_km": 11.65,
+"road_km_by_class": {
+"secondary": 11.65,
+"tertiary": 5.5
+},
+"road_km": 17.15,
+"steep_road_km": 3.81,
+"at_risk_road_km": 4.28,
+"waterway_km": 34.88,
+"drainage_density": 0.912,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.482,
+"shrub_grass": 0.27,
+"cropland": 0.237,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-nyakabuye": {
+"main_roads_km": 19.76,
+"road_km_by_class": {
+"secondary": 19.76,
+"tertiary": 6.14
+},
+"road_km": 25.9,
+"steep_road_km": 6.55,
+"at_risk_road_km": 10.14,
+"waterway_km": 64.07,
+"drainage_density": 1.718,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.475,
+"shrub_grass": 0.4,
+"cropland": 0.105,
+"built_up": 0.017,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-nyakarenzo": {
+"main_roads_km": 18.52,
+"road_km_by_class": {
+"secondary": 12.52,
+"trunk": 6.0
+},
+"road_km": 18.52,
+"steep_road_km": 2.18,
+"at_risk_road_km": 2.29,
+"waterway_km": 18.5,
+"drainage_density": 0.587,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.348,
+"shrub_grass": 0.223,
+"cropland": 0.406,
+"built_up": 0.02,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-rusizi-nzahaha": {
+"main_roads_km": 11.37,
+"road_km_by_class": {
+"secondary": 0.33,
+"tertiary": 0.81,
+"trunk": 11.04
+},
+"road_km": 12.17,
+"steep_road_km": 4.32,
+"at_risk_road_km": 6.09,
+"waterway_km": 108.69,
+"drainage_density": 1.824,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.235,
+"shrub_grass": 0.461,
+"cropland": 0.289,
+"built_up": 0.012,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-rusizi-rwimbogo": {
+"main_roads_km": 4.21,
+"road_km_by_class": {
+"tertiary": 9.68,
+"trunk": 4.21
+},
+"road_km": 13.89,
+"steep_road_km": 3.7,
+"at_risk_road_km": 5.22,
+"waterway_km": 43.3,
+"drainage_density": 1.642,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.251,
+"shrub_grass": 0.473,
+"cropland": 0.243,
+"built_up": 0.033,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-bushekeri": {
+"main_roads_km": 21.65,
+"road_km_by_class": {
+"primary": 14.09,
+"trunk": 7.56
+},
+"road_km": 21.65,
+"steep_road_km": 4.95,
+"at_risk_road_km": 5.06,
+"waterway_km": 24.87,
+"drainage_density": 0.236,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.731,
+"shrub_grass": 0.233,
+"cropland": 0.029,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-nyamasheke-bushenge": {
+"main_roads_km": 15.88,
+"road_km_by_class": {
+"secondary": 13.42,
+"trunk": 2.46
+},
+"road_km": 15.88,
+"steep_road_km": 2.49,
+"at_risk_road_km": 2.89,
+"waterway_km": 16.33,
+"drainage_density": 0.512,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.475,
+"shrub_grass": 0.151,
+"cropland": 0.349,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-nyamasheke-cyato": {
+"main_roads_km": 33.8,
+"road_km_by_class": {
+"primary": 1.65,
+"secondary": 32.15,
+"tertiary": 4.47
+},
+"road_km": 38.26,
+"steep_road_km": 19.06,
+"at_risk_road_km": 23.67,
+"waterway_km": 63.79,
+"drainage_density": 0.411,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.711,
+"shrub_grass": 0.262,
+"cropland": 0.02,
+"built_up": 0.007,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-gihombo": {
+"main_roads_km": 13.28,
+"road_km_by_class": {
+"trunk": 13.28
+},
+"road_km": 13.28,
+"steep_road_km": 9.71,
+"at_risk_road_km": 10.24,
+"waterway_km": 38.93,
+"drainage_density": 0.681,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.084,
+"shrub_grass": 0.866,
+"cropland": 0.035,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-nyamasheke-kagano": {
+"main_roads_km": 17.66,
+"road_km_by_class": {
+"secondary": 6.88,
+"trunk": 10.78
+},
+"road_km": 17.66,
+"steep_road_km": 2.95,
+"at_risk_road_km": 3.73,
+"waterway_km": 14.33,
+"drainage_density": 0.321,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.372,
+"shrub_grass": 0.357,
+"cropland": 0.219,
+"built_up": 0.038,
+"bare": 0.0,
+"water_wetland": 0.014
+}
+},
+"RW-S-nyamasheke-kanjongo": {
+"main_roads_km": 23.59,
+"road_km_by_class": {
+"secondary": 13.93,
+"tertiary": 3.77,
+"trunk": 9.66
+},
+"road_km": 27.36,
+"steep_road_km": 5.93,
+"at_risk_road_km": 6.37,
+"waterway_km": 24.44,
+"drainage_density": 0.496,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.25,
+"shrub_grass": 0.576,
+"cropland": 0.121,
+"built_up": 0.048,
+"bare": 0.0,
+"water_wetland": 0.004
+}
+},
+"RW-S-nyamasheke-karambi": {
+"main_roads_km": 15.78,
+"road_km_by_class": {
+"secondary": 15.78,
+"tertiary": 9.71
+},
+"road_km": 25.48,
+"steep_road_km": 10.24,
+"at_risk_road_km": 13.0,
+"waterway_km": 40.3,
+"drainage_density": 0.463,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.576,
+"shrub_grass": 0.369,
+"cropland": 0.045,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-karengera": {
+"main_roads_km": 11.9,
+"road_km_by_class": {
+"primary": 0.41,
+"secondary": 11.49
+},
+"road_km": 11.9,
+"steep_road_km": 3.96,
+"at_risk_road_km": 7.77,
+"waterway_km": 61.81,
+"drainage_density": 1.099,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.721,
+"shrub_grass": 0.2,
+"cropland": 0.071,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-kirimbi": {
+"main_roads_km": 14.41,
+"road_km_by_class": {
+"secondary": 4.06,
+"trunk": 10.34
+},
+"road_km": 14.41,
+"steep_road_km": 6.89,
+"at_risk_road_km": 7.33,
+"waterway_km": 27.12,
+"drainage_density": 0.627,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.235,
+"shrub_grass": 0.697,
+"cropland": 0.049,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-nyamasheke-macuba": {
+"main_roads_km": 14.28,
+"road_km_by_class": {
+"secondary": 8.56,
+"tertiary": 17.27,
+"trunk": 5.72
+},
+"road_km": 31.55,
+"steep_road_km": 9.16,
+"at_risk_road_km": 13.19,
+"waterway_km": 28.79,
+"drainage_density": 0.557,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.22,
+"shrub_grass": 0.684,
+"cropland": 0.068,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-nyamasheke-mahembe": {
+"main_roads_km": 16.71,
+"road_km_by_class": {
+"secondary": 14.96,
+"trunk": 1.76
+},
+"road_km": 16.71,
+"steep_road_km": 7.03,
+"at_risk_road_km": 8.65,
+"waterway_km": 52.16,
+"drainage_density": 1.029,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.308,
+"shrub_grass": 0.559,
+"cropland": 0.119,
+"built_up": 0.012,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-nyabitekeri": {
+"main_roads_km": 15.54,
+"road_km_by_class": {
+"secondary": 15.54
+},
+"road_km": 15.54,
+"steep_road_km": 2.27,
+"at_risk_road_km": 2.79,
+"waterway_km": 6.63,
+"drainage_density": 0.209,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.464,
+"shrub_grass": 0.212,
+"cropland": 0.292,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.012
+}
+},
+"RW-S-nyamasheke-rangiro": {
+"main_roads_km": 16.19,
+"road_km_by_class": {
+"primary": 4.74,
+"secondary": 11.45,
+"tertiary": 19.64
+},
+"road_km": 35.83,
+"steep_road_km": 20.96,
+"at_risk_road_km": 22.12,
+"waterway_km": 25.92,
+"drainage_density": 0.295,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.825,
+"shrub_grass": 0.147,
+"cropland": 0.024,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-ruharambuga": {
+"main_roads_km": 20.32,
+"road_km_by_class": {
+"secondary": 9.86,
+"trunk": 10.47
+},
+"road_km": 20.32,
+"steep_road_km": 1.18,
+"at_risk_road_km": 6.58,
+"waterway_km": 59.95,
+"drainage_density": 0.973,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.608,
+"shrub_grass": 0.212,
+"cropland": 0.171,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyamasheke-shangi": {
+"main_roads_km": 7.32,
+"road_km_by_class": {
+"secondary": 7.32
+},
+"road_km": 7.32,
+"steep_road_km": 1.78,
+"at_risk_road_km": 1.9,
+"waterway_km": 16.74,
+"drainage_density": 0.481,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.549,
+"shrub_grass": 0.227,
+"cropland": 0.197,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-rulindo-base": {
+"main_roads_km": 27.32,
+"road_km_by_class": {
+"primary": 14.04,
+"secondary": 12.75,
+"trunk": 0.54
+},
+"road_km": 27.32,
+"steep_road_km": 9.52,
+"at_risk_road_km": 21.76,
+"waterway_km": 41.57,
+"drainage_density": 1.447,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.431,
+"shrub_grass": 0.125,
+"cropland": 0.412,
+"built_up": 0.032,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-burega": {
+"main_roads_km": 7.05,
+"road_km_by_class": {
+"secondary": 7.05
+},
+"road_km": 7.05,
+"steep_road_km": 2.07,
+"at_risk_road_km": 2.07,
+"waterway_km": 43.48,
+"drainage_density": 1.347,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.166,
+"shrub_grass": 0.439,
+"cropland": 0.383,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rulindo-bushoki": {
+"main_roads_km": 24.0,
+"road_km_by_class": {
+"secondary": 11.91,
+"trunk": 12.08
+},
+"road_km": 24.0,
+"steep_road_km": 9.01,
+"at_risk_road_km": 15.86,
+"waterway_km": 35.72,
+"drainage_density": 1.021,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.353,
+"shrub_grass": 0.162,
+"cropland": 0.449,
+"built_up": 0.035,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-buyoga": {
+"main_roads_km": 13.55,
+"road_km_by_class": {
+"secondary": 13.55,
+"tertiary": 1.37
+},
+"road_km": 14.92,
+"steep_road_km": 6.03,
+"at_risk_road_km": 6.28,
+"waterway_km": 70.99,
+"drainage_density": 1.33,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.293,
+"shrub_grass": 0.326,
+"cropland": 0.365,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rulindo-cyinzuzi": {
+"main_roads_km": 9.49,
+"road_km_by_class": {
+"secondary": 9.49
+},
+"road_km": 9.49,
+"steep_road_km": 6.36,
+"at_risk_road_km": 6.41,
+"waterway_km": 52.57,
+"drainage_density": 1.568,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.266,
+"shrub_grass": 0.463,
+"cropland": 0.257,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-cyungo": {
+"main_roads_km": 15.31,
+"road_km_by_class": {
+"primary": 6.57,
+"secondary": 8.74
+},
+"road_km": 15.31,
+"steep_road_km": 9.44,
+"at_risk_road_km": 12.73,
+"waterway_km": 25.9,
+"drainage_density": 1.301,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.371,
+"shrub_grass": 0.107,
+"cropland": 0.499,
+"built_up": 0.023,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-kinihira": {
+"main_roads_km": 13.4,
+"road_km_by_class": {
+"secondary": 13.4
+},
+"road_km": 13.4,
+"steep_road_km": 8.18,
+"at_risk_road_km": 8.37,
+"waterway_km": 26.8,
+"drainage_density": 0.979,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.356,
+"shrub_grass": 0.241,
+"cropland": 0.38,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-kisaro": {
+"main_roads_km": 19.41,
+"road_km_by_class": {
+"primary": 7.96,
+"secondary": 11.45
+},
+"road_km": 19.41,
+"steep_road_km": 12.85,
+"at_risk_road_km": 12.95,
+"waterway_km": 37.05,
+"drainage_density": 0.966,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.294,
+"shrub_grass": 0.137,
+"cropland": 0.552,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-masoro": {
+"main_roads_km": 6.72,
+"road_km_by_class": {
+"secondary": 4.2,
+"trunk": 2.52
+},
+"road_km": 6.72,
+"steep_road_km": 0.46,
+"at_risk_road_km": 0.92,
+"waterway_km": 31.32,
+"drainage_density": 1.052,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.402,
+"shrub_grass": 0.364,
+"cropland": 0.189,
+"built_up": 0.044,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-mbogo": {
+"main_roads_km": 18.79,
+"road_km_by_class": {
+"secondary": 18.79
+},
+"road_km": 18.79,
+"steep_road_km": 11.81,
+"at_risk_road_km": 15.16,
+"waterway_km": 45.89,
+"drainage_density": 1.123,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.225,
+"shrub_grass": 0.332,
+"cropland": 0.429,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-murambi": {
+"main_roads_km": 7.32,
+"road_km_by_class": {
+"secondary": 7.32,
+"tertiary": 10.1
+},
+"road_km": 17.42,
+"steep_road_km": 10.17,
+"at_risk_road_km": 10.48,
+"waterway_km": 31.34,
+"drainage_density": 1.062,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.245,
+"shrub_grass": 0.509,
+"cropland": 0.192,
+"built_up": 0.054,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-ngoma": {
+"main_roads_km": 14.25,
+"road_km_by_class": {
+"secondary": 14.25
+},
+"road_km": 14.25,
+"steep_road_km": 5.09,
+"at_risk_road_km": 6.67,
+"waterway_km": 48.97,
+"drainage_density": 1.552,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.205,
+"shrub_grass": 0.513,
+"cropland": 0.267,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-ntarabana": {
+"main_roads_km": 21.8,
+"road_km_by_class": {
+"primary": 0.11,
+"secondary": 12.85,
+"trunk": 8.84
+},
+"road_km": 21.8,
+"steep_road_km": 3.76,
+"at_risk_road_km": 4.77,
+"waterway_km": 31.36,
+"drainage_density": 0.896,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.2,
+"shrub_grass": 0.42,
+"cropland": 0.34,
+"built_up": 0.04,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-rukozo": {
+"main_roads_km": 13.32,
+"road_km_by_class": {
+"primary": 0.4,
+"secondary": 12.92
+},
+"road_km": 13.32,
+"steep_road_km": 3.93,
+"at_risk_road_km": 7.88,
+"waterway_km": 15.44,
+"drainage_density": 0.763,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.25,
+"shrub_grass": 0.24,
+"cropland": 0.49,
+"built_up": 0.02,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-rusiga": {
+"main_roads_km": 14.4,
+"road_km_by_class": {
+"secondary": 0.02,
+"trunk": 14.38
+},
+"road_km": 14.4,
+"steep_road_km": 5.58,
+"at_risk_road_km": 7.12,
+"waterway_km": 38.12,
+"drainage_density": 1.21,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.196,
+"shrub_grass": 0.474,
+"cropland": 0.309,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rulindo-shyrongi": {
+"main_roads_km": 22.45,
+"road_km_by_class": {
+"secondary": 18.4,
+"trunk": 4.05
+},
+"road_km": 22.45,
+"steep_road_km": 1.67,
+"at_risk_road_km": 5.45,
+"waterway_km": 38.05,
+"drainage_density": 0.813,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.15,
+"shrub_grass": 0.481,
+"cropland": 0.276,
+"built_up": 0.08,
+"bare": 0.001,
+"water_wetland": 0.012
+}
+},
+"RW-S-rulindo-tumba": {
+"main_roads_km": 16.84,
+"road_km_by_class": {
+"secondary": 16.84
+},
+"road_km": 16.84,
+"steep_road_km": 3.88,
+"at_risk_road_km": 4.68,
+"waterway_km": 32.8,
+"drainage_density": 0.958,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.27,
+"shrub_grass": 0.268,
+"cropland": 0.445,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-busengo": {
+"main_roads_km": 4.19,
+"road_km_by_class": {
+"secondary": 4.19
+},
+"road_km": 4.19,
+"steep_road_km": 1.68,
+"at_risk_road_km": 3.63,
+"waterway_km": 58.81,
+"drainage_density": 1.544,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.334,
+"shrub_grass": 0.432,
+"cropland": 0.23,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-coko": {
+"main_roads_km": 15.54,
+"road_km_by_class": {
+"secondary": 15.54,
+"tertiary": 3.26
+},
+"road_km": 18.8,
+"steep_road_km": 11.34,
+"at_risk_road_km": 12.62,
+"waterway_km": 53.34,
+"drainage_density": 0.961,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.204,
+"shrub_grass": 0.579,
+"cropland": 0.203,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.006
+}
+},
+"RW-S-gakenke-cyabingo": {
+"main_roads_km": 11.75,
+"road_km_by_class": {
+"secondary": 6.55,
+"trunk": 5.2
+},
+"road_km": 11.75,
+"steep_road_km": 3.96,
+"at_risk_road_km": 9.93,
+"waterway_km": 41.53,
+"drainage_density": 1.711,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.265,
+"shrub_grass": 0.239,
+"cropland": 0.482,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-gakenke": {
+"main_roads_km": 26.31,
+"road_km_by_class": {
+"secondary": 18.41,
+"trunk": 7.91
+},
+"road_km": 26.31,
+"steep_road_km": 8.05,
+"at_risk_road_km": 18.77,
+"waterway_km": 59.26,
+"drainage_density": 1.414,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.411,
+"shrub_grass": 0.29,
+"cropland": 0.273,
+"built_up": 0.025,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-gashenyi": {
+"main_roads_km": 19.65,
+"road_km_by_class": {
+"primary": 0.42,
+"secondary": 11.32,
+"trunk": 7.91
+},
+"road_km": 19.65,
+"steep_road_km": 6.25,
+"at_risk_road_km": 16.53,
+"waterway_km": 49.57,
+"drainage_density": 1.193,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.497,
+"shrub_grass": 0.175,
+"cropland": 0.314,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-janja": {
+"main_roads_km": 13.85,
+"road_km_by_class": {
+"secondary": 13.85
+},
+"road_km": 13.85,
+"steep_road_km": 8.39,
+"at_risk_road_km": 11.09,
+"waterway_km": 57.27,
+"drainage_density": 1.872,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.365,
+"shrub_grass": 0.404,
+"cropland": 0.22,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-kamubuga": {
+"main_roads_km": 20.84,
+"road_km_by_class": {
+"secondary": 20.84
+},
+"road_km": 20.84,
+"steep_road_km": 10.35,
+"at_risk_road_km": 14.09,
+"waterway_km": 43.94,
+"drainage_density": 1.273,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.303,
+"shrub_grass": 0.138,
+"cropland": 0.539,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.016
+}
+},
+"RW-S-gakenke-karambo": {
+"main_roads_km": 0.03,
+"road_km_by_class": {
+"trunk": 0.03
+},
+"road_km": 0.03,
+"steep_road_km": 0.03,
+"at_risk_road_km": 0.03,
+"waterway_km": 32.2,
+"drainage_density": 1.491,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.52,
+"shrub_grass": 0.203,
+"cropland": 0.262,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-kivuruga": {
+"main_roads_km": 19.21,
+"road_km_by_class": {
+"secondary": 9.73,
+"trunk": 9.48
+},
+"road_km": 19.21,
+"steep_road_km": 11.46,
+"at_risk_road_km": 15.21,
+"waterway_km": 63.16,
+"drainage_density": 2.009,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.339,
+"shrub_grass": 0.207,
+"cropland": 0.444,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-mataba": {
+"main_roads_km": 11.22,
+"road_km_by_class": {
+"secondary": 11.22
+},
+"road_km": 11.22,
+"steep_road_km": 10.31,
+"at_risk_road_km": 10.41,
+"waterway_km": 45.9,
+"drainage_density": 1.398,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.335,
+"shrub_grass": 0.541,
+"cropland": 0.108,
+"built_up": 0.007,
+"bare": 0.001,
+"water_wetland": 0.009
+}
+},
+"RW-S-gakenke-minazi": {
+"main_roads_km": 2.48,
+"road_km_by_class": {
+"secondary": 2.48,
+"tertiary": 11.8
+},
+"road_km": 14.28,
+"steep_road_km": 8.87,
+"at_risk_road_km": 10.86,
+"waterway_km": 50.93,
+"drainage_density": 1.081,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.238,
+"shrub_grass": 0.608,
+"cropland": 0.14,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-gakenke-mugunga": {
+"main_roads_km": 22.61,
+"road_km_by_class": {
+"primary": 12.11,
+"secondary": 10.49
+},
+"road_km": 22.61,
+"steep_road_km": 7.04,
+"at_risk_road_km": 11.33,
+"waterway_km": 30.79,
+"drainage_density": 1.048,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.324,
+"shrub_grass": 0.538,
+"cropland": 0.113,
+"built_up": 0.01,
+"bare": 0.001,
+"water_wetland": 0.014
+}
+},
+"RW-S-gakenke-muhondo": {
+"main_roads_km": 15.99,
+"road_km_by_class": {
+"secondary": 15.71,
+"trunk": 0.28
+},
+"road_km": 15.99,
+"steep_road_km": 6.15,
+"at_risk_road_km": 12.23,
+"waterway_km": 62.2,
+"drainage_density": 1.139,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.117,
+"shrub_grass": 0.565,
+"cropland": 0.306,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-gakenke-muyongwe": {
+"main_roads_km": 6.95,
+"road_km_by_class": {
+"secondary": 6.95
+},
+"road_km": 6.95,
+"steep_road_km": 3.62,
+"at_risk_road_km": 5.12,
+"waterway_km": 26.79,
+"drainage_density": 0.784,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.166,
+"shrub_grass": 0.399,
+"cropland": 0.422,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-muzo": {
+"main_roads_km": 11.84,
+"road_km_by_class": {
+"primary": 3.55,
+"secondary": 8.29
+},
+"road_km": 11.84,
+"steep_road_km": 6.12,
+"at_risk_road_km": 8.2,
+"waterway_km": 53.44,
+"drainage_density": 1.157,
+"at_risk_facilities": 4,
+"land_cover": {
+"tree_cover": 0.326,
+"shrub_grass": 0.532,
+"cropland": 0.131,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-gakenke-nemba": {
+"main_roads_km": 5.17,
+"road_km_by_class": {
+"secondary": 0.72,
+"trunk": 4.46
+},
+"road_km": 5.17,
+"steep_road_km": 4.47,
+"at_risk_road_km": 4.76,
+"waterway_km": 38.43,
+"drainage_density": 1.713,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.491,
+"shrub_grass": 0.208,
+"cropland": 0.282,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-ruli": {
+"main_roads_km": 27.12,
+"road_km_by_class": {
+"secondary": 27.12
+},
+"road_km": 27.12,
+"steep_road_km": 10.79,
+"at_risk_road_km": 12.79,
+"waterway_km": 48.47,
+"drainage_density": 1.025,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.158,
+"shrub_grass": 0.563,
+"cropland": 0.231,
+"built_up": 0.033,
+"bare": 0.0,
+"water_wetland": 0.015
+}
+},
+"RW-S-gakenke-rusasa": {
+"main_roads_km": 4.73,
+"road_km_by_class": {
+"primary": 2.15,
+"secondary": 2.58
+},
+"road_km": 4.73,
+"steep_road_km": 0.71,
+"at_risk_road_km": 3.72,
+"waterway_km": 59.18,
+"drainage_density": 1.949,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.531,
+"shrub_grass": 0.316,
+"cropland": 0.149,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gakenke-rushashi": {
+"main_roads_km": 16.53,
+"road_km_by_class": {
+"secondary": 16.53,
+"tertiary": 0.09
+},
+"road_km": 16.62,
+"steep_road_km": 3.25,
+"at_risk_road_km": 11.14,
+"waterway_km": 57.39,
+"drainage_density": 1.424,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.232,
+"shrub_grass": 0.353,
+"cropland": 0.398,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-busogo": {
+"main_roads_km": 6.22,
+"road_km_by_class": {
+"secondary": 0.49,
+"trunk": 5.72
+},
+"road_km": 6.22,
+"steep_road_km": 0.89,
+"at_risk_road_km": 2.22,
+"waterway_km": 13.9,
+"drainage_density": 0.69,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.483,
+"shrub_grass": 0.036,
+"cropland": 0.384,
+"built_up": 0.091,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-musanze-cyuve": {
+"main_roads_km": 15.3,
+"road_km_by_class": {
+"primary": 8.96,
+"secondary": 5.35,
+"trunk": 0.99
+},
+"road_km": 15.3,
+"steep_road_km": 0.0,
+"at_risk_road_km": 3.0,
+"waterway_km": 18.3,
+"drainage_density": 0.553,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.322,
+"shrub_grass": 0.034,
+"cropland": 0.516,
+"built_up": 0.128,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-gacaca": {
+"main_roads_km": 7.72,
+"road_km_by_class": {
+"primary": 3.64,
+"secondary": 4.08
+},
+"road_km": 7.72,
+"steep_road_km": 0.39,
+"at_risk_road_km": 3.62,
+"waterway_km": 25.41,
+"drainage_density": 0.739,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.24,
+"shrub_grass": 0.056,
+"cropland": 0.574,
+"built_up": 0.025,
+"bare": 0.001,
+"water_wetland": 0.105
+}
+},
+"RW-S-musanze-gashaki": {
+"main_roads_km": 4.04,
+"road_km_by_class": {
+"secondary": 4.04
+},
+"road_km": 4.04,
+"steep_road_km": 2.15,
+"at_risk_road_km": 2.91,
+"waterway_km": 23.28,
+"drainage_density": 0.798,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.276,
+"shrub_grass": 0.092,
+"cropland": 0.218,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.398
+}
+},
+"RW-S-musanze-gataraga": {
+"main_roads_km": 13.03,
+"road_km_by_class": {
+"primary": 9.91,
+"secondary": 0.31,
+"trunk": 2.81
+},
+"road_km": 13.03,
+"steep_road_km": 0.21,
+"at_risk_road_km": 2.35,
+"waterway_km": 22.89,
+"drainage_density": 0.472,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.611,
+"shrub_grass": 0.149,
+"cropland": 0.218,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-kimonyi": {
+"main_roads_km": 8.04,
+"road_km_by_class": {
+"secondary": 4.3,
+"trunk": 3.73
+},
+"road_km": 8.04,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.76,
+"waterway_km": 8.86,
+"drainage_density": 0.416,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.669,
+"shrub_grass": 0.058,
+"cropland": 0.23,
+"built_up": 0.039,
+"bare": 0.005,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-kinigi": {
+"main_roads_km": 18.74,
+"road_km_by_class": {
+"primary": 12.08,
+"secondary": 6.66
+},
+"road_km": 18.74,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.64,
+"waterway_km": 29.38,
+"drainage_density": 0.363,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.66,
+"shrub_grass": 0.088,
+"cropland": 0.236,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-musanze-muhoza": {
+"main_roads_km": 11.34,
+"road_km_by_class": {
+"primary": 4.07,
+"secondary": 0.45,
+"trunk": 6.81
+},
+"road_km": 11.34,
+"steep_road_km": 0.71,
+"at_risk_road_km": 2.4,
+"waterway_km": 26.26,
+"drainage_density": 1.246,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.321,
+"shrub_grass": 0.069,
+"cropland": 0.281,
+"built_up": 0.32,
+"bare": 0.001,
+"water_wetland": 0.009
+}
+},
+"RW-S-musanze-muko": {
+"main_roads_km": 11.06,
+"road_km_by_class": {
+"primary": 4.46,
+"secondary": 6.6
+},
+"road_km": 11.06,
+"steep_road_km": 0.43,
+"at_risk_road_km": 2.56,
+"waterway_km": 18.76,
+"drainage_density": 0.93,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.551,
+"shrub_grass": 0.049,
+"cropland": 0.332,
+"built_up": 0.066,
+"bare": 0.001,
+"water_wetland": 0.001
+}
+},
+"RW-S-musanze-musanze": {
+"main_roads_km": 8.29,
+"road_km_by_class": {
+"secondary": 7.35,
+"trunk": 0.95
+},
+"road_km": 8.29,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.15,
+"waterway_km": 19.78,
+"drainage_density": 0.601,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.474,
+"shrub_grass": 0.018,
+"cropland": 0.425,
+"built_up": 0.083,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-nkotsi": {
+"main_roads_km": 19.16,
+"road_km_by_class": {
+"primary": 3.45,
+"secondary": 15.7
+},
+"road_km": 19.16,
+"steep_road_km": 9.67,
+"at_risk_road_km": 10.7,
+"waterway_km": 26.52,
+"drainage_density": 1.099,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.55,
+"shrub_grass": 0.127,
+"cropland": 0.301,
+"built_up": 0.02,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-nyange": {
+"main_roads_km": 14.33,
+"road_km_by_class": {
+"primary": 4.55,
+"secondary": 9.77
+},
+"road_km": 14.33,
+"steep_road_km": 0.0,
+"at_risk_road_km": 3.33,
+"waterway_km": 44.13,
+"drainage_density": 0.802,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.659,
+"shrub_grass": 0.062,
+"cropland": 0.254,
+"built_up": 0.024,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-musanze-remera": {
+"main_roads_km": 11.88,
+"road_km_by_class": {
+"secondary": 11.7,
+"trunk": 0.18
+},
+"road_km": 11.88,
+"steep_road_km": 6.63,
+"at_risk_road_km": 8.27,
+"waterway_km": 37.5,
+"drainage_density": 1.459,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.471,
+"shrub_grass": 0.115,
+"cropland": 0.288,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.108
+}
+},
+"RW-S-musanze-rwaza": {
+"main_roads_km": 6.39,
+"road_km_by_class": {
+"secondary": 1.9,
+"trunk": 4.49
+},
+"road_km": 6.39,
+"steep_road_km": 0.43,
+"at_risk_road_km": 5.52,
+"waterway_km": 48.65,
+"drainage_density": 1.773,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.5,
+"shrub_grass": 0.141,
+"cropland": 0.343,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-musanze-shingiro": {
+"main_roads_km": 15.57,
+"road_km_by_class": {
+"primary": 6.24,
+"secondary": 8.24,
+"trunk": 1.09
+},
+"road_km": 15.57,
+"steep_road_km": 1.91,
+"at_risk_road_km": 4.62,
+"waterway_km": 13.03,
+"drainage_density": 0.245,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.689,
+"shrub_grass": 0.169,
+"cropland": 0.132,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-burera-bungwe": {
+"main_roads_km": 4.79,
+"road_km_by_class": {
+"primary": 0.43,
+"secondary": 4.36
+},
+"road_km": 4.79,
+"steep_road_km": 3.13,
+"at_risk_road_km": 3.13,
+"waterway_km": 24.5,
+"drainage_density": 0.961,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.312,
+"shrub_grass": 0.115,
+"cropland": 0.55,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-burera-butaro": {
+"main_roads_km": 19.4,
+"road_km_by_class": {
+"primary": 13.96,
+"secondary": 5.44
+},
+"road_km": 19.4,
+"steep_road_km": 7.49,
+"at_risk_road_km": 10.86,
+"waterway_km": 60.7,
+"drainage_density": 1.036,
+"at_risk_facilities": 2,
+"land_cover": {
+"tree_cover": 0.254,
+"shrub_grass": 0.164,
+"cropland": 0.552,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.011
+}
+},
+"RW-S-burera-cyanika": {
+"main_roads_km": 4.61,
+"road_km_by_class": {
+"primary": 4.61
+},
+"road_km": 4.61,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 15.94,
+"drainage_density": 0.4,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.414,
+"shrub_grass": 0.038,
+"cropland": 0.526,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-burera-cyeru": {
+"main_roads_km": 12.25,
+"road_km_by_class": {
+"primary": 6.33,
+"secondary": 5.92
+},
+"road_km": 12.25,
+"steep_road_km": 5.39,
+"at_risk_road_km": 6.54,
+"waterway_km": 24.61,
+"drainage_density": 1.067,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.373,
+"shrub_grass": 0.148,
+"cropland": 0.44,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.025
+}
+},
+"RW-S-burera-gahunga": {
+"main_roads_km": 9.64,
+"road_km_by_class": {
+"primary": 2.87,
+"secondary": 6.77
+},
+"road_km": 9.64,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.2,
+"waterway_km": 33.22,
+"drainage_density": 0.878,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.526,
+"shrub_grass": 0.042,
+"cropland": 0.413,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-burera-gatebe": {
+"main_roads_km": 13.19,
+"road_km_by_class": {
+"primary": 5.38,
+"secondary": 7.8
+},
+"road_km": 13.19,
+"steep_road_km": 7.9,
+"at_risk_road_km": 8.18,
+"waterway_km": 25.62,
+"drainage_density": 0.635,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.229,
+"shrub_grass": 0.217,
+"cropland": 0.452,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.088
+}
+},
+"RW-S-burera-gitovu": {
+"main_roads_km": 16.83,
+"road_km_by_class": {
+"secondary": 16.83
+},
+"road_km": 16.83,
+"steep_road_km": 11.17,
+"at_risk_road_km": 12.01,
+"waterway_km": 7.97,
+"drainage_density": 0.207,
+"at_risk_facilities": 3,
+"land_cover": {
+"tree_cover": 0.315,
+"shrub_grass": 0.073,
+"cropland": 0.145,
+"built_up": 0.003,
+"bare": 0.0,
+"water_wetland": 0.464
+}
+},
+"RW-S-burera-kagogo": {
+"main_roads_km": 14.92,
+"road_km_by_class": {
+"primary": 14.92
+},
+"road_km": 14.92,
+"steep_road_km": 4.31,
+"at_risk_road_km": 5.3,
+"waterway_km": 2.83,
+"drainage_density": 0.106,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.479,
+"shrub_grass": 0.049,
+"cropland": 0.251,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.204
+}
+},
+"RW-S-burera-kinoni": {
+"main_roads_km": 6.55,
+"road_km_by_class": {
+"secondary": 6.55
+},
+"road_km": 6.55,
+"steep_road_km": 1.35,
+"at_risk_road_km": 1.35,
+"waterway_km": 2.1,
+"drainage_density": 0.068,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.249,
+"shrub_grass": 0.028,
+"cropland": 0.417,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.29
+}
+},
+"RW-S-burera-kinyababa": {
+"main_roads_km": 19.92,
+"road_km_by_class": {
+"primary": 6.82,
+"secondary": 13.1
+},
+"road_km": 19.92,
+"steep_road_km": 9.31,
+"at_risk_road_km": 13.73,
+"waterway_km": 45.92,
+"drainage_density": 0.861,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.391,
+"shrub_grass": 0.154,
+"cropland": 0.253,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.198
+}
+},
+"RW-S-burera-kivuye": {
+"main_roads_km": 29.18,
+"road_km_by_class": {
+"primary": 16.17,
+"secondary": 13.01
+},
+"road_km": 29.18,
+"steep_road_km": 16.64,
+"at_risk_road_km": 19.05,
+"waterway_km": 24.51,
+"drainage_density": 0.67,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.259,
+"shrub_grass": 0.242,
+"cropland": 0.454,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.03
+}
+},
+"RW-S-burera-nemba": {
+"main_roads_km": 12.96,
+"road_km_by_class": {
+"primary": 10.52,
+"secondary": 2.44
+},
+"road_km": 12.96,
+"steep_road_km": 8.96,
+"at_risk_road_km": 11.97,
+"waterway_km": 45.23,
+"drainage_density": 1.195,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.382,
+"shrub_grass": 0.144,
+"cropland": 0.459,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-burera-rugarama": {
+"main_roads_km": 5.46,
+"road_km_by_class": {
+"primary": 5.46
+},
+"road_km": 5.46,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 3.65,
+"drainage_density": 0.111,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.211,
+"shrub_grass": 0.016,
+"cropland": 0.5,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.257
+}
+},
+"RW-S-burera-rugengabari": {
+"main_roads_km": 9.19,
+"road_km_by_class": {
+"secondary": 9.19
+},
+"road_km": 9.19,
+"steep_road_km": 4.17,
+"at_risk_road_km": 4.96,
+"waterway_km": 28.71,
+"drainage_density": 0.969,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.45,
+"shrub_grass": 0.119,
+"cropland": 0.353,
+"built_up": 0.01,
+"bare": 0.0,
+"water_wetland": 0.069
+}
+},
+"RW-S-burera-ruhunde": {
+"main_roads_km": 9.89,
+"road_km_by_class": {
+"primary": 1.06,
+"secondary": 8.83
+},
+"road_km": 9.89,
+"steep_road_km": 6.72,
+"at_risk_road_km": 7.19,
+"waterway_km": 11.59,
+"drainage_density": 0.268,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.147,
+"shrub_grass": 0.276,
+"cropland": 0.439,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.129
+}
+},
+"RW-S-burera-rusarabuye": {
+"main_roads_km": 15.12,
+"road_km_by_class": {
+"primary": 8.79,
+"secondary": 6.34
+},
+"road_km": 15.12,
+"steep_road_km": 8.92,
+"at_risk_road_km": 9.25,
+"waterway_km": 27.49,
+"drainage_density": 0.654,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.358,
+"shrub_grass": 0.218,
+"cropland": 0.252,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.159
+}
+},
+"RW-S-burera-rwerere": {
+"main_roads_km": 15.41,
+"road_km_by_class": {
+"primary": 6.2,
+"secondary": 9.21
+},
+"road_km": 15.41,
+"steep_road_km": 11.33,
+"at_risk_road_km": 11.84,
+"waterway_km": 30.59,
+"drainage_density": 0.633,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.248,
+"shrub_grass": 0.269,
+"cropland": 0.454,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.018
+}
+},
+"RW-S-gicumbi-bukure": {
+"main_roads_km": 21.55,
+"road_km_by_class": {
+"primary": 13.11,
+"secondary": 8.44
+},
+"road_km": 21.55,
+"steep_road_km": 1.97,
+"at_risk_road_km": 3.45,
+"waterway_km": 20.51,
+"drainage_density": 0.492,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.221,
+"shrub_grass": 0.516,
+"cropland": 0.191,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.053
+}
+},
+"RW-S-gicumbi-bwisige": {
+"main_roads_km": 28.31,
+"road_km_by_class": {
+"secondary": 28.31
+},
+"road_km": 28.31,
+"steep_road_km": 13.91,
+"at_risk_road_km": 17.9,
+"waterway_km": 59.36,
+"drainage_density": 1.266,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.481,
+"shrub_grass": 0.382,
+"cropland": 0.133,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-byumba": {
+"main_roads_km": 29.84,
+"road_km_by_class": {
+"primary": 18.83,
+"secondary": 0.18,
+"trunk": 10.83
+},
+"road_km": 29.84,
+"steep_road_km": 17.21,
+"at_risk_road_km": 21.08,
+"waterway_km": 43.4,
+"drainage_density": 0.904,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.371,
+"shrub_grass": 0.244,
+"cropland": 0.316,
+"built_up": 0.069,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-cyumba": {
+"main_roads_km": 11.39,
+"road_km_by_class": {
+"primary": 0.27,
+"secondary": 0.84,
+"trunk": 10.28
+},
+"road_km": 11.39,
+"steep_road_km": 3.92,
+"at_risk_road_km": 4.78,
+"waterway_km": 13.72,
+"drainage_density": 0.635,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.369,
+"shrub_grass": 0.153,
+"cropland": 0.438,
+"built_up": 0.04,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-giti": {
+"main_roads_km": 4.47,
+"road_km_by_class": {
+"primary": 4.47
+},
+"road_km": 4.47,
+"steep_road_km": 0.52,
+"at_risk_road_km": 0.83,
+"waterway_km": 26.55,
+"drainage_density": 0.735,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.15,
+"shrub_grass": 0.543,
+"cropland": 0.284,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.01
+}
+},
+"RW-S-gicumbi-kageyo": {
+"main_roads_km": 19.2,
+"road_km_by_class": {
+"primary": 5.96,
+"trunk": 13.23
+},
+"road_km": 19.2,
+"steep_road_km": 14.74,
+"at_risk_road_km": 15.69,
+"waterway_km": 26.93,
+"drainage_density": 0.859,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.28,
+"shrub_grass": 0.291,
+"cropland": 0.39,
+"built_up": 0.039,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-kaniga": {
+"main_roads_km": 19.71,
+"road_km_by_class": {
+"primary": 5.49,
+"secondary": 14.22
+},
+"road_km": 19.71,
+"steep_road_km": 6.42,
+"at_risk_road_km": 9.21,
+"waterway_km": 36.72,
+"drainage_density": 0.947,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.462,
+"shrub_grass": 0.249,
+"cropland": 0.276,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-gicumbi-manyagiro": {
+"main_roads_km": 13.82,
+"road_km_by_class": {
+"primary": 9.38,
+"secondary": 2.3,
+"trunk": 2.15
+},
+"road_km": 13.82,
+"steep_road_km": 5.6,
+"at_risk_road_km": 6.35,
+"waterway_km": 34.55,
+"drainage_density": 1.156,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.311,
+"shrub_grass": 0.147,
+"cropland": 0.523,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-miyove": {
+"main_roads_km": 10.6,
+"road_km_by_class": {
+"primary": 7.89,
+"secondary": 2.71
+},
+"road_km": 10.6,
+"steep_road_km": 4.7,
+"at_risk_road_km": 4.74,
+"waterway_km": 25.1,
+"drainage_density": 0.929,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.299,
+"shrub_grass": 0.199,
+"cropland": 0.444,
+"built_up": 0.026,
+"bare": 0.0,
+"water_wetland": 0.031
+}
+},
+"RW-S-gicumbi-mukarange": {
+"main_roads_km": 18.1,
+"road_km_by_class": {
+"primary": 10.02,
+"secondary": 8.08
+},
+"road_km": 18.1,
+"steep_road_km": 6.07,
+"at_risk_road_km": 7.54,
+"waterway_km": 43.99,
+"drainage_density": 1.087,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.408,
+"shrub_grass": 0.301,
+"cropland": 0.278,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-muko": {
+"main_roads_km": 5.61,
+"road_km_by_class": {
+"secondary": 5.61
+},
+"road_km": 5.61,
+"steep_road_km": 4.16,
+"at_risk_road_km": 4.16,
+"waterway_km": 39.07,
+"drainage_density": 0.802,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.24,
+"shrub_grass": 0.476,
+"cropland": 0.27,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-mutete": {
+"main_roads_km": 31.72,
+"road_km_by_class": {
+"secondary": 21.55,
+"trunk": 10.16
+},
+"road_km": 31.72,
+"steep_road_km": 10.78,
+"at_risk_road_km": 17.79,
+"waterway_km": 76.29,
+"drainage_density": 1.349,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.32,
+"shrub_grass": 0.301,
+"cropland": 0.354,
+"built_up": 0.023,
+"bare": 0.002,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-nyamiyaga": {
+"main_roads_km": 15.68,
+"road_km_by_class": {
+"primary": 10.31,
+"secondary": 5.02,
+"trunk": 0.34
+},
+"road_km": 15.68,
+"steep_road_km": 10.61,
+"at_risk_road_km": 11.01,
+"waterway_km": 38.55,
+"drainage_density": 0.969,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.336,
+"shrub_grass": 0.311,
+"cropland": 0.338,
+"built_up": 0.014,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-nyankenke": {
+"main_roads_km": 10.64,
+"road_km_by_class": {
+"primary": 4.26,
+"secondary": 6.38
+},
+"road_km": 10.64,
+"steep_road_km": 6.57,
+"at_risk_road_km": 6.57,
+"waterway_km": 22.0,
+"drainage_density": 0.688,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.297,
+"shrub_grass": 0.147,
+"cropland": 0.501,
+"built_up": 0.024,
+"bare": 0.0,
+"water_wetland": 0.031
+}
+},
+"RW-S-gicumbi-rubaya": {
+"main_roads_km": 11.4,
+"road_km_by_class": {
+"secondary": 11.4
+},
+"road_km": 11.4,
+"steep_road_km": 7.94,
+"at_risk_road_km": 9.15,
+"waterway_km": 17.41,
+"drainage_density": 1.027,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.427,
+"shrub_grass": 0.203,
+"cropland": 0.355,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-rukomo": {
+"main_roads_km": 12.47,
+"road_km_by_class": {
+"primary": 6.42,
+"secondary": 5.88,
+"trunk": 0.17
+},
+"road_km": 12.47,
+"steep_road_km": 5.85,
+"at_risk_road_km": 6.94,
+"waterway_km": 53.19,
+"drainage_density": 1.031,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.378,
+"shrub_grass": 0.377,
+"cropland": 0.232,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-rushaki": {
+"main_roads_km": 21.6,
+"road_km_by_class": {
+"primary": 6.95,
+"secondary": 14.65
+},
+"road_km": 21.6,
+"steep_road_km": 8.79,
+"at_risk_road_km": 10.37,
+"waterway_km": 42.35,
+"drainage_density": 0.898,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.501,
+"shrub_grass": 0.319,
+"cropland": 0.17,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-rutare": {
+"main_roads_km": 15.19,
+"road_km_by_class": {
+"primary": 4.03,
+"secondary": 7.85,
+"trunk": 3.31
+},
+"road_km": 15.19,
+"steep_road_km": 2.52,
+"at_risk_road_km": 5.28,
+"waterway_km": 56.59,
+"drainage_density": 1.055,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.235,
+"shrub_grass": 0.327,
+"cropland": 0.415,
+"built_up": 0.022,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-ruvune": {
+"main_roads_km": 21.78,
+"road_km_by_class": {
+"primary": 5.81,
+"secondary": 15.97
+},
+"road_km": 21.78,
+"steep_road_km": 7.59,
+"at_risk_road_km": 13.44,
+"waterway_km": 67.12,
+"drainage_density": 1.146,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.457,
+"shrub_grass": 0.293,
+"cropland": 0.239,
+"built_up": 0.01,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-gicumbi-rwamiko": {
+"main_roads_km": 10.4,
+"road_km_by_class": {
+"primary": 3.03,
+"secondary": 7.38
+},
+"road_km": 10.4,
+"steep_road_km": 1.19,
+"at_risk_road_km": 1.41,
+"waterway_km": 25.01,
+"drainage_density": 0.88,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.205,
+"shrub_grass": 0.532,
+"cropland": 0.238,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.006
+}
+},
+"RW-S-gicumbi-shangasha": {
+"main_roads_km": 7.12,
+"road_km_by_class": {
+"secondary": 7.04,
+"trunk": 0.08
+},
+"road_km": 7.12,
+"steep_road_km": 3.98,
+"at_risk_road_km": 4.0,
+"waterway_km": 26.18,
+"drainage_density": 0.792,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.445,
+"shrub_grass": 0.303,
+"cropland": 0.238,
+"built_up": 0.014,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-rwamagana-fumbwe": {
+"main_roads_km": 11.91,
+"road_km_by_class": {
+"secondary": 8.89,
+"trunk": 3.02
+},
+"road_km": 11.91,
+"steep_road_km": 0.11,
+"at_risk_road_km": 2.19,
+"waterway_km": 20.54,
+"drainage_density": 0.467,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.23,
+"shrub_grass": 0.279,
+"cropland": 0.385,
+"built_up": 0.049,
+"bare": 0.0,
+"water_wetland": 0.057
+}
+},
+"RW-S-rwamagana-gahengeri": {
+"main_roads_km": 15.89,
+"road_km_by_class": {
+"secondary": 11.07,
+"trunk": 4.81
+},
+"road_km": 15.89,
+"steep_road_km": 1.16,
+"at_risk_road_km": 3.58,
+"waterway_km": 35.54,
+"drainage_density": 0.567,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.248,
+"shrub_grass": 0.25,
+"cropland": 0.476,
+"built_up": 0.023,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-rwamagana-gishali": {
+"main_roads_km": 1.49,
+"road_km_by_class": {
+"trunk": 1.49
+},
+"road_km": 1.49,
+"steep_road_km": 0.19,
+"at_risk_road_km": 0.19,
+"waterway_km": 15.79,
+"drainage_density": 0.351,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.17,
+"shrub_grass": 0.16,
+"cropland": 0.522,
+"built_up": 0.054,
+"bare": 0.0,
+"water_wetland": 0.093
+}
+},
+"RW-S-rwamagana-karenge": {
+"main_roads_km": 0.0,
+"road_km_by_class": {
+"tertiary": 8.09
+},
+"road_km": 8.09,
+"steep_road_km": 0.27,
+"at_risk_road_km": 0.43,
+"waterway_km": 26.24,
+"drainage_density": 0.415,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.353,
+"shrub_grass": 0.238,
+"cropland": 0.263,
+"built_up": 0.029,
+"bare": 0.0,
+"water_wetland": 0.117
+}
+},
+"RW-S-rwamagana-kigabiro": {
+"main_roads_km": 16.29,
+"road_km_by_class": {
+"secondary": 10.38,
+"tertiary": 10.45,
+"trunk": 5.91
+},
+"road_km": 26.74,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.57,
+"waterway_km": 22.28,
+"drainage_density": 0.595,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.302,
+"shrub_grass": 0.176,
+"cropland": 0.395,
+"built_up": 0.119,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-rwamagana-muhazi": {
+"main_roads_km": 9.78,
+"road_km_by_class": {
+"secondary": 0.01,
+"trunk": 9.77
+},
+"road_km": 9.78,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 22.53,
+"drainage_density": 0.391,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.16,
+"shrub_grass": 0.23,
+"cropland": 0.46,
+"built_up": 0.048,
+"bare": 0.001,
+"water_wetland": 0.102
+}
+},
+"RW-S-rwamagana-munyaga": {
+"main_roads_km": 8.0,
+"road_km_by_class": {
+"secondary": 8.0,
+"tertiary": 6.21
+},
+"road_km": 14.21,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.52,
+"waterway_km": 28.91,
+"drainage_density": 0.694,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.291,
+"shrub_grass": 0.179,
+"cropland": 0.5,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.013
+}
+},
+"RW-S-rwamagana-munyiginya": {
+"main_roads_km": 2.98,
+"road_km_by_class": {
+"trunk": 2.98
+},
+"road_km": 2.98,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 10.57,
+"drainage_density": 0.33,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.126,
+"shrub_grass": 0.151,
+"cropland": 0.618,
+"built_up": 0.038,
+"bare": 0.0,
+"water_wetland": 0.067
+}
+},
+"RW-S-rwamagana-musha": {
+"main_roads_km": 21.02,
+"road_km_by_class": {
+"secondary": 17.2,
+"trunk": 3.83
+},
+"road_km": 21.02,
+"steep_road_km": 0.63,
+"at_risk_road_km": 2.06,
+"waterway_km": 24.71,
+"drainage_density": 0.55,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.213,
+"shrub_grass": 0.151,
+"cropland": 0.557,
+"built_up": 0.029,
+"bare": 0.0,
+"water_wetland": 0.05
+}
+},
+"RW-S-rwamagana-muyumbu": {
+"main_roads_km": 12.58,
+"road_km_by_class": {
+"secondary": 12.58,
+"tertiary": 0.03
+},
+"road_km": 12.61,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.32,
+"waterway_km": 29.0,
+"drainage_density": 0.574,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.192,
+"shrub_grass": 0.16,
+"cropland": 0.565,
+"built_up": 0.081,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-rwamagana-mwulire": {
+"main_roads_km": 5.99,
+"road_km_by_class": {
+"secondary": 0.01,
+"tertiary": 7.09,
+"trunk": 5.97
+},
+"road_km": 13.07,
+"steep_road_km": 1.41,
+"at_risk_road_km": 1.6,
+"waterway_km": 36.88,
+"drainage_density": 0.664,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.177,
+"shrub_grass": 0.298,
+"cropland": 0.486,
+"built_up": 0.035,
+"bare": 0.002,
+"water_wetland": 0.003
+}
+},
+"RW-S-rwamagana-nyakaliro": {
+"main_roads_km": 9.03,
+"road_km_by_class": {
+"secondary": 9.03
+},
+"road_km": 9.03,
+"steep_road_km": 0.47,
+"at_risk_road_km": 1.12,
+"waterway_km": 26.17,
+"drainage_density": 0.524,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.34,
+"shrub_grass": 0.231,
+"cropland": 0.364,
+"built_up": 0.053,
+"bare": 0.0,
+"water_wetland": 0.012
+}
+},
+"RW-S-rwamagana-nzige": {
+"main_roads_km": 9.76,
+"road_km_by_class": {
+"secondary": 9.76,
+"tertiary": 2.02
+},
+"road_km": 11.78,
+"steep_road_km": 0.39,
+"at_risk_road_km": 0.69,
+"waterway_km": 34.53,
+"drainage_density": 0.861,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.232,
+"shrub_grass": 0.243,
+"cropland": 0.503,
+"built_up": 0.019,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-rwamagana-rubona": {
+"main_roads_km": 7.05,
+"road_km_by_class": {
+"secondary": 7.05,
+"tertiary": 3.0
+},
+"road_km": 10.05,
+"steep_road_km": 0.04,
+"at_risk_road_km": 0.17,
+"waterway_km": 26.71,
+"drainage_density": 0.478,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.278,
+"shrub_grass": 0.111,
+"cropland": 0.534,
+"built_up": 0.021,
+"bare": 0.001,
+"water_wetland": 0.056
+}
+},
+"RW-S-nyagatare-gatunda": {
+"main_roads_km": 13.85,
+"road_km_by_class": {
+"primary": 1.19,
+"secondary": 12.66
+},
+"road_km": 13.85,
+"steep_road_km": 0.05,
+"at_risk_road_km": 3.29,
+"waterway_km": 47.73,
+"drainage_density": 0.914,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.172,
+"shrub_grass": 0.197,
+"cropland": 0.58,
+"built_up": 0.051,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-karama": {
+"main_roads_km": 8.99,
+"road_km_by_class": {
+"primary": 8.99,
+"tertiary": 4.27
+},
+"road_km": 13.26,
+"steep_road_km": 0.72,
+"at_risk_road_km": 1.87,
+"waterway_km": 43.71,
+"drainage_density": 0.813,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.238,
+"shrub_grass": 0.229,
+"cropland": 0.494,
+"built_up": 0.039,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-karangazi": {
+"main_roads_km": 61.28,
+"road_km_by_class": {
+"primary": 0.63,
+"secondary": 44.79,
+"tertiary": 88.86,
+"trunk": 15.86
+},
+"road_km": 150.13,
+"steep_road_km": 0.2,
+"at_risk_road_km": 2.82,
+"waterway_km": 117.2,
+"drainage_density": 0.213,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.087,
+"shrub_grass": 0.544,
+"cropland": 0.294,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.065
+}
+},
+"RW-S-nyagatare-katabagemu": {
+"main_roads_km": 16.67,
+"road_km_by_class": {
+"secondary": 16.67
+},
+"road_km": 16.67,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.09,
+"waterway_km": 11.75,
+"drainage_density": 0.12,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.055,
+"shrub_grass": 0.278,
+"cropland": 0.646,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-nyagatare-kiyombe": {
+"main_roads_km": 13.49,
+"road_km_by_class": {
+"primary": 13.49
+},
+"road_km": 13.49,
+"steep_road_km": 5.62,
+"at_risk_road_km": 9.74,
+"waterway_km": 78.13,
+"drainage_density": 1.132,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.579,
+"shrub_grass": 0.282,
+"cropland": 0.131,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-matimba": {
+"main_roads_km": 23.66,
+"road_km_by_class": {
+"primary": 6.78,
+"secondary": 0.36,
+"trunk": 16.51
+},
+"road_km": 23.66,
+"steep_road_km": 0.47,
+"at_risk_road_km": 0.47,
+"waterway_km": 0.67,
+"drainage_density": 0.008,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.059,
+"shrub_grass": 0.443,
+"cropland": 0.456,
+"built_up": 0.037,
+"bare": 0.0,
+"water_wetland": 0.004
+}
+},
+"RW-S-nyagatare-mimuri": {
+"main_roads_km": 18.69,
+"road_km_by_class": {
+"primary": 9.98,
+"secondary": 8.71
+},
+"road_km": 18.69,
+"steep_road_km": 0.53,
+"at_risk_road_km": 2.07,
+"waterway_km": 31.39,
+"drainage_density": 0.66,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.135,
+"shrub_grass": 0.09,
+"cropland": 0.734,
+"built_up": 0.039,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-mukama": {
+"main_roads_km": 3.63,
+"road_km_by_class": {
+"secondary": 3.63
+},
+"road_km": 3.63,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.64,
+"waterway_km": 49.1,
+"drainage_density": 0.763,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.364,
+"shrub_grass": 0.253,
+"cropland": 0.362,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-musheri": {
+"main_roads_km": 25.01,
+"road_km_by_class": {
+"primary": 23.12,
+"secondary": 1.9
+},
+"road_km": 25.01,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 2.22,
+"drainage_density": 0.023,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.028,
+"shrub_grass": 0.419,
+"cropland": 0.529,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-nyagatare": {
+"main_roads_km": 46.64,
+"road_km_by_class": {
+"primary": 34.33,
+"secondary": 2.54,
+"trunk": 9.77
+},
+"road_km": 46.64,
+"steep_road_km": 0.0,
+"at_risk_road_km": 5.05,
+"waterway_km": 49.29,
+"drainage_density": 0.299,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.026,
+"shrub_grass": 0.291,
+"cropland": 0.639,
+"built_up": 0.042,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-nyagatare-rukomo": {
+"main_roads_km": 12.38,
+"road_km_by_class": {
+"secondary": 12.38
+},
+"road_km": 12.38,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.14,
+"waterway_km": 36.12,
+"drainage_density": 0.62,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.092,
+"shrub_grass": 0.093,
+"cropland": 0.764,
+"built_up": 0.051,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-nyagatare-rwempasha": {
+"main_roads_km": 38.73,
+"road_km_by_class": {
+"primary": 25.8,
+"secondary": 11.07,
+"tertiary": 0.08,
+"trunk": 1.86
+},
+"road_km": 38.81,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.13,
+"waterway_km": 70.42,
+"drainage_density": 0.418,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.039,
+"shrub_grass": 0.536,
+"cropland": 0.4,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.011
+}
+},
+"RW-S-nyagatare-rwimiyaga": {
+"main_roads_km": 28.81,
+"road_km_by_class": {
+"secondary": 14.07,
+"trunk": 14.74
+},
+"road_km": 28.81,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.63,
+"waterway_km": 61.53,
+"drainage_density": 0.199,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.027,
+"shrub_grass": 0.528,
+"cropland": 0.426,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-nyagatare-tabagwe": {
+"main_roads_km": 19.0,
+"road_km_by_class": {
+"primary": 18.83,
+"secondary": 0.17,
+"tertiary": 6.22
+},
+"road_km": 25.23,
+"steep_road_km": 0.0,
+"at_risk_road_km": 3.7,
+"waterway_km": 77.21,
+"drainage_density": 0.725,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.095,
+"shrub_grass": 0.264,
+"cropland": 0.61,
+"built_up": 0.029,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gatsibo-gasange": {
+"main_roads_km": 10.12,
+"road_km_by_class": {
+"primary": 10.12
+},
+"road_km": 10.12,
+"steep_road_km": 0.51,
+"at_risk_road_km": 1.91,
+"waterway_km": 26.0,
+"drainage_density": 0.678,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.097,
+"shrub_grass": 0.315,
+"cropland": 0.508,
+"built_up": 0.026,
+"bare": 0.0,
+"water_wetland": 0.054
+}
+},
+"RW-S-gatsibo-gatsibo": {
+"main_roads_km": 26.63,
+"road_km_by_class": {
+"primary": 12.76,
+"secondary": 13.88
+},
+"road_km": 26.63,
+"steep_road_km": 2.97,
+"at_risk_road_km": 6.95,
+"waterway_km": 50.05,
+"drainage_density": 0.817,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.235,
+"shrub_grass": 0.374,
+"cropland": 0.349,
+"built_up": 0.036,
+"bare": 0.001,
+"water_wetland": 0.005
+}
+},
+"RW-S-gatsibo-gitoki": {
+"main_roads_km": 12.97,
+"road_km_by_class": {
+"secondary": 11.51,
+"tertiary": 0.3,
+"trunk": 1.46
+},
+"road_km": 13.27,
+"steep_road_km": 0.02,
+"at_risk_road_km": 0.64,
+"waterway_km": 29.46,
+"drainage_density": 0.392,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.167,
+"shrub_grass": 0.357,
+"cropland": 0.438,
+"built_up": 0.034,
+"bare": 0.0,
+"water_wetland": 0.004
+}
+},
+"RW-S-gatsibo-kabarore": {
+"main_roads_km": 25.12,
+"road_km_by_class": {
+"secondary": 8.89,
+"trunk": 16.23
+},
+"road_km": 25.12,
+"steep_road_km": 0.36,
+"at_risk_road_km": 0.58,
+"waterway_km": 56.29,
+"drainage_density": 0.268,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.062,
+"shrub_grass": 0.495,
+"cropland": 0.42,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-gatsibo-kageyo": {
+"main_roads_km": 10.26,
+"road_km_by_class": {
+"secondary": 10.26
+},
+"road_km": 10.26,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.98,
+"waterway_km": 41.93,
+"drainage_density": 0.747,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.173,
+"shrub_grass": 0.561,
+"cropland": 0.243,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gatsibo-kiramuruzi": {
+"main_roads_km": 13.22,
+"road_km_by_class": {
+"primary": 9.35,
+"trunk": 3.87
+},
+"road_km": 13.22,
+"steep_road_km": 0.12,
+"at_risk_road_km": 0.17,
+"waterway_km": 18.76,
+"drainage_density": 0.31,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.077,
+"shrub_grass": 0.129,
+"cropland": 0.646,
+"built_up": 0.053,
+"bare": 0.0,
+"water_wetland": 0.095
+}
+},
+"RW-S-gatsibo-kiziguro": {
+"main_roads_km": 17.08,
+"road_km_by_class": {
+"primary": 0.12,
+"secondary": 6.14,
+"trunk": 10.81
+},
+"road_km": 17.08,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.4,
+"waterway_km": 37.14,
+"drainage_density": 0.607,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.168,
+"shrub_grass": 0.238,
+"cropland": 0.542,
+"built_up": 0.05,
+"bare": 0.001,
+"water_wetland": 0.002
+}
+},
+"RW-S-gatsibo-muhura": {
+"main_roads_km": 12.98,
+"road_km_by_class": {
+"secondary": 12.98
+},
+"road_km": 12.98,
+"steep_road_km": 1.98,
+"at_risk_road_km": 1.98,
+"waterway_km": 45.19,
+"drainage_density": 0.809,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.233,
+"shrub_grass": 0.389,
+"cropland": 0.352,
+"built_up": 0.025,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gatsibo-murambi": {
+"main_roads_km": 6.62,
+"road_km_by_class": {
+"primary": 6.56,
+"secondary": 0.06
+},
+"road_km": 6.62,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.54,
+"waterway_km": 32.31,
+"drainage_density": 0.541,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.141,
+"shrub_grass": 0.118,
+"cropland": 0.67,
+"built_up": 0.032,
+"bare": 0.0,
+"water_wetland": 0.039
+}
+},
+"RW-S-gatsibo-ngarama": {
+"main_roads_km": 20.02,
+"road_km_by_class": {
+"primary": 8.84,
+"secondary": 11.19,
+"tertiary": 0.26
+},
+"road_km": 20.29,
+"steep_road_km": 0.0,
+"at_risk_road_km": 2.8,
+"waterway_km": 39.6,
+"drainage_density": 0.675,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.115,
+"shrub_grass": 0.148,
+"cropland": 0.703,
+"built_up": 0.033,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-gatsibo-nyagihanga": {
+"main_roads_km": 7.74,
+"road_km_by_class": {
+"primary": 3.81,
+"secondary": 3.93
+},
+"road_km": 7.74,
+"steep_road_km": 0.44,
+"at_risk_road_km": 1.97,
+"waterway_km": 72.87,
+"drainage_density": 1.012,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.297,
+"shrub_grass": 0.415,
+"cropland": 0.272,
+"built_up": 0.016,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-gatsibo-remera": {
+"main_roads_km": 13.82,
+"road_km_by_class": {
+"secondary": 13.82
+},
+"road_km": 13.82,
+"steep_road_km": 0.77,
+"at_risk_road_km": 0.97,
+"waterway_km": 32.6,
+"drainage_density": 0.628,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.185,
+"shrub_grass": 0.394,
+"cropland": 0.386,
+"built_up": 0.034,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-gatsibo-rugarama": {
+"main_roads_km": 13.07,
+"road_km_by_class": {
+"secondary": 6.01,
+"tertiary": 15.55,
+"trunk": 7.06
+},
+"road_km": 28.62,
+"steep_road_km": 0.19,
+"at_risk_road_km": 3.17,
+"waterway_km": 53.68,
+"drainage_density": 0.711,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.156,
+"shrub_grass": 0.29,
+"cropland": 0.501,
+"built_up": 0.045,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-gatsibo-rwimbogo": {
+"main_roads_km": 38.69,
+"road_km_by_class": {
+"primary": 7.76,
+"secondary": 27.95,
+"tertiary": 72.38,
+"trunk": 2.99
+},
+"road_km": 111.07,
+"steep_road_km": 0.85,
+"at_risk_road_km": 17.06,
+"waterway_km": 209.14,
+"drainage_density": 0.323,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.145,
+"shrub_grass": 0.62,
+"cropland": 0.102,
+"built_up": 0.004,
+"bare": 0.0,
+"water_wetland": 0.13
+}
+},
+"RW-S-kayonza-gahini": {
+"main_roads_km": 33.2,
+"road_km_by_class": {
+"primary": 9.14,
+"secondary": 18.79,
+"tertiary": 6.27,
+"trunk": 5.27
+},
+"road_km": 39.47,
+"steep_road_km": 0.33,
+"at_risk_road_km": 2.39,
+"waterway_km": 149.64,
+"drainage_density": 0.741,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.06,
+"shrub_grass": 0.616,
+"cropland": 0.3,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-kayonza-kabare": {
+"main_roads_km": 18.76,
+"road_km_by_class": {
+"primary": 16.59,
+"secondary": 2.17,
+"tertiary": 4.45
+},
+"road_km": 23.22,
+"steep_road_km": 1.04,
+"at_risk_road_km": 1.75,
+"waterway_km": 59.71,
+"drainage_density": 0.538,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.107,
+"shrub_grass": 0.542,
+"cropland": 0.324,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.01
+}
+},
+"RW-S-kayonza-kabarondo": {
+"main_roads_km": 16.59,
+"road_km_by_class": {
+"secondary": 5.27,
+"trunk": 11.32
+},
+"road_km": 16.59,
+"steep_road_km": 1.24,
+"at_risk_road_km": 1.24,
+"waterway_km": 30.19,
+"drainage_density": 0.555,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.186,
+"shrub_grass": 0.443,
+"cropland": 0.316,
+"built_up": 0.048,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-kayonza-mukarange": {
+"main_roads_km": 16.68,
+"road_km_by_class": {
+"secondary": 4.17,
+"trunk": 12.51
+},
+"road_km": 16.68,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.25,
+"waterway_km": 18.75,
+"drainage_density": 0.351,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.17,
+"shrub_grass": 0.212,
+"cropland": 0.531,
+"built_up": 0.085,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-kayonza-murama": {
+"main_roads_km": 0.0,
+"road_km_by_class": {},
+"road_km": 0.0,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 31.91,
+"drainage_density": 0.463,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.1,
+"shrub_grass": 0.569,
+"cropland": 0.307,
+"built_up": 0.015,
+"bare": 0.0,
+"water_wetland": 0.008
+}
+},
+"RW-S-kayonza-murundi": {
+"main_roads_km": 42.22,
+"road_km_by_class": {
+"primary": 32.41,
+"secondary": 9.82,
+"tertiary": 116.32
+},
+"road_km": 158.54,
+"steep_road_km": 0.13,
+"at_risk_road_km": 3.95,
+"waterway_km": 276.63,
+"drainage_density": 0.563,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.092,
+"shrub_grass": 0.586,
+"cropland": 0.165,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.15
+}
+},
+"RW-S-kayonza-mwiri": {
+"main_roads_km": 35.21,
+"road_km_by_class": {
+"primary": 19.58,
+"secondary": 15.63,
+"tertiary": 109.42
+},
+"road_km": 144.63,
+"steep_road_km": 0.27,
+"at_risk_road_km": 3.2,
+"waterway_km": 171.12,
+"drainage_density": 0.333,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.139,
+"shrub_grass": 0.482,
+"cropland": 0.119,
+"built_up": 0.005,
+"bare": 0.0,
+"water_wetland": 0.255
+}
+},
+"RW-S-kayonza-ndego": {
+"main_roads_km": 17.42,
+"road_km_by_class": {
+"secondary": 17.42,
+"tertiary": 6.91
+},
+"road_km": 24.33,
+"steep_road_km": 0.22,
+"at_risk_road_km": 1.71,
+"waterway_km": 49.64,
+"drainage_density": 0.28,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.107,
+"shrub_grass": 0.262,
+"cropland": 0.376,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.243
+}
+},
+"RW-S-kayonza-nyamirama": {
+"main_roads_km": 16.34,
+"road_km_by_class": {
+"secondary": 8.06,
+"tertiary": 2.7,
+"trunk": 8.28
+},
+"road_km": 19.03,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 35.69,
+"drainage_density": 0.583,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.164,
+"shrub_grass": 0.365,
+"cropland": 0.429,
+"built_up": 0.039,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-kayonza-rukara": {
+"main_roads_km": 25.28,
+"road_km_by_class": {
+"primary": 7.01,
+"secondary": 11.46,
+"trunk": 6.81
+},
+"road_km": 25.28,
+"steep_road_km": 0.1,
+"at_risk_road_km": 0.35,
+"waterway_km": 31.6,
+"drainage_density": 0.491,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.19,
+"shrub_grass": 0.237,
+"cropland": 0.478,
+"built_up": 0.047,
+"bare": 0.0,
+"water_wetland": 0.048
+}
+},
+"RW-S-kayonza-ruramira": {
+"main_roads_km": 0.0,
+"road_km_by_class": {
+"tertiary": 6.78
+},
+"road_km": 6.78,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.42,
+"waterway_km": 31.07,
+"drainage_density": 0.743,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.162,
+"shrub_grass": 0.332,
+"cropland": 0.486,
+"built_up": 0.019,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kayonza-rwinkwavu": {
+"main_roads_km": 28.06,
+"road_km_by_class": {
+"primary": 20.24,
+"secondary": 7.82,
+"tertiary": 2.94
+},
+"road_km": 31.0,
+"steep_road_km": 0.04,
+"at_risk_road_km": 1.32,
+"waterway_km": 39.42,
+"drainage_density": 0.426,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.031,
+"shrub_grass": 0.501,
+"cropland": 0.428,
+"built_up": 0.037,
+"bare": 0.0,
+"water_wetland": 0.003
+}
+},
+"RW-S-kirehe-gahara": {
+"main_roads_km": 14.85,
+"road_km_by_class": {
+"secondary": 14.85,
+"tertiary": 2.56
+},
+"road_km": 17.41,
+"steep_road_km": 0.92,
+"at_risk_road_km": 1.67,
+"waterway_km": 53.87,
+"drainage_density": 0.506,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.368,
+"shrub_grass": 0.402,
+"cropland": 0.196,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.023
+}
+},
+"RW-S-kirehe-gatore": {
+"main_roads_km": 19.1,
+"road_km_by_class": {
+"secondary": 10.65,
+"trunk": 8.45
+},
+"road_km": 19.1,
+"steep_road_km": 0.35,
+"at_risk_road_km": 1.4,
+"waterway_km": 30.71,
+"drainage_density": 0.48,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.383,
+"shrub_grass": 0.356,
+"cropland": 0.193,
+"built_up": 0.021,
+"bare": 0.0,
+"water_wetland": 0.048
+}
+},
+"RW-S-kirehe-kigarama": {
+"main_roads_km": 14.56,
+"road_km_by_class": {
+"secondary": 10.34,
+"tertiary": 23.59,
+"trunk": 4.22
+},
+"road_km": 38.15,
+"steep_road_km": 0.8,
+"at_risk_road_km": 3.07,
+"waterway_km": 39.77,
+"drainage_density": 0.345,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.156,
+"shrub_grass": 0.453,
+"cropland": 0.304,
+"built_up": 0.018,
+"bare": 0.001,
+"water_wetland": 0.068
+}
+},
+"RW-S-kirehe-kigina": {
+"main_roads_km": 17.75,
+"road_km_by_class": {
+"secondary": 7.18,
+"tertiary": 7.07,
+"trunk": 10.58
+},
+"road_km": 24.83,
+"steep_road_km": 1.03,
+"at_risk_road_km": 1.53,
+"waterway_km": 39.93,
+"drainage_density": 0.596,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.081,
+"shrub_grass": 0.562,
+"cropland": 0.322,
+"built_up": 0.035,
+"bare": 0.0,
+"water_wetland": 0.0
+}
+},
+"RW-S-kirehe-kirehe": {
+"main_roads_km": 7.4,
+"road_km_by_class": {
+"trunk": 7.4
+},
+"road_km": 7.4,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 26.08,
+"drainage_density": 0.534,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.231,
+"shrub_grass": 0.443,
+"cropland": 0.285,
+"built_up": 0.04,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-kirehe-mahama": {
+"main_roads_km": 19.83,
+"road_km_by_class": {
+"primary": 8.73,
+"secondary": 11.09,
+"tertiary": 2.0
+},
+"road_km": 21.82,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.84,
+"waterway_km": 13.89,
+"drainage_density": 0.215,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.09,
+"shrub_grass": 0.173,
+"cropland": 0.567,
+"built_up": 0.07,
+"bare": 0.001,
+"water_wetland": 0.099
+}
+},
+"RW-S-kirehe-mpanga": {
+"main_roads_km": 42.25,
+"road_km_by_class": {
+"primary": 35.88,
+"secondary": 6.37,
+"tertiary": 22.17
+},
+"road_km": 64.41,
+"steep_road_km": 1.06,
+"at_risk_road_km": 4.15,
+"waterway_km": 69.18,
+"drainage_density": 0.278,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.147,
+"shrub_grass": 0.429,
+"cropland": 0.225,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.187
+}
+},
+"RW-S-kirehe-musaza": {
+"main_roads_km": 8.65,
+"road_km_by_class": {
+"secondary": 8.65,
+"tertiary": 8.48
+},
+"road_km": 17.13,
+"steep_road_km": 0.3,
+"at_risk_road_km": 1.65,
+"waterway_km": 48.14,
+"drainage_density": 0.526,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.233,
+"shrub_grass": 0.429,
+"cropland": 0.275,
+"built_up": 0.02,
+"bare": 0.0,
+"water_wetland": 0.042
+}
+},
+"RW-S-kirehe-mushikiri": {
+"main_roads_km": 3.94,
+"road_km_by_class": {
+"secondary": 3.94
+},
+"road_km": 3.94,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.23,
+"waterway_km": 55.15,
+"drainage_density": 0.579,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.196,
+"shrub_grass": 0.572,
+"cropland": 0.215,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.005
+}
+},
+"RW-S-kirehe-nasho": {
+"main_roads_km": 16.55,
+"road_km_by_class": {
+"primary": 10.05,
+"secondary": 6.5,
+"tertiary": 3.98
+},
+"road_km": 20.53,
+"steep_road_km": 0.19,
+"at_risk_road_km": 2.06,
+"waterway_km": 49.61,
+"drainage_density": 0.481,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.073,
+"shrub_grass": 0.442,
+"cropland": 0.369,
+"built_up": 0.017,
+"bare": 0.0,
+"water_wetland": 0.099
+}
+},
+"RW-S-kirehe-nyamugari": {
+"main_roads_km": 26.28,
+"road_km_by_class": {
+"primary": 7.98,
+"secondary": 8.91,
+"tertiary": 11.9,
+"trunk": 9.39
+},
+"road_km": 38.18,
+"steep_road_km": 1.16,
+"at_risk_road_km": 1.82,
+"waterway_km": 26.05,
+"drainage_density": 0.266,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.034,
+"shrub_grass": 0.239,
+"cropland": 0.678,
+"built_up": 0.032,
+"bare": 0.002,
+"water_wetland": 0.016
+}
+},
+"RW-S-kirehe-nyarubuye": {
+"main_roads_km": 18.49,
+"road_km_by_class": {
+"secondary": 18.49,
+"tertiary": 11.73
+},
+"road_km": 30.21,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.48,
+"waterway_km": 38.19,
+"drainage_density": 0.445,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.039,
+"shrub_grass": 0.567,
+"cropland": 0.381,
+"built_up": 0.013,
+"bare": 0.0,
+"water_wetland": 0.001
+}
+},
+"RW-S-ngoma-gashanda": {
+"main_roads_km": 13.01,
+"road_km_by_class": {
+"primary": 13.01
+},
+"road_km": 13.01,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 25.02,
+"drainage_density": 0.649,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.21,
+"shrub_grass": 0.334,
+"cropland": 0.433,
+"built_up": 0.007,
+"bare": 0.0,
+"water_wetland": 0.016
+}
+},
+"RW-S-ngoma-jarama": {
+"main_roads_km": 15.44,
+"road_km_by_class": {
+"secondary": 15.44
+},
+"road_km": 15.44,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 21.47,
+"drainage_density": 0.235,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.287,
+"shrub_grass": 0.133,
+"cropland": 0.237,
+"built_up": 0.008,
+"bare": 0.0,
+"water_wetland": 0.336
+}
+},
+"RW-S-ngoma-karembo": {
+"main_roads_km": 8.41,
+"road_km_by_class": {
+"secondary": 8.41,
+"tertiary": 1.26
+},
+"road_km": 9.68,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.28,
+"waterway_km": 23.96,
+"drainage_density": 0.652,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.19,
+"shrub_grass": 0.306,
+"cropland": 0.469,
+"built_up": 0.012,
+"bare": 0.0,
+"water_wetland": 0.023
+}
+},
+"RW-S-ngoma-kazo": {
+"main_roads_km": 13.26,
+"road_km_by_class": {
+"primary": 4.87,
+"secondary": 8.4
+},
+"road_km": 13.26,
+"steep_road_km": 0.14,
+"at_risk_road_km": 0.23,
+"waterway_km": 44.86,
+"drainage_density": 0.641,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.23,
+"shrub_grass": 0.406,
+"cropland": 0.303,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.05
+}
+},
+"RW-S-ngoma-kibungo": {
+"main_roads_km": 13.13,
+"road_km_by_class": {
+"primary": 6.23,
+"trunk": 6.9
+},
+"road_km": 13.13,
+"steep_road_km": 1.95,
+"at_risk_road_km": 1.95,
+"waterway_km": 25.96,
+"drainage_density": 0.599,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.164,
+"shrub_grass": 0.551,
+"cropland": 0.221,
+"built_up": 0.063,
+"bare": 0.001,
+"water_wetland": 0.0
+}
+},
+"RW-S-ngoma-mugesera": {
+"main_roads_km": 0.0,
+"road_km_by_class": {},
+"road_km": 0.0,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 8.57,
+"drainage_density": 0.117,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.261,
+"shrub_grass": 0.112,
+"cropland": 0.359,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.245
+}
+},
+"RW-S-ngoma-murama": {
+"main_roads_km": 10.86,
+"road_km_by_class": {
+"secondary": 0.53,
+"trunk": 10.33
+},
+"road_km": 10.86,
+"steep_road_km": 0.45,
+"at_risk_road_km": 1.4,
+"waterway_km": 26.13,
+"drainage_density": 0.509,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.47,
+"shrub_grass": 0.364,
+"cropland": 0.15,
+"built_up": 0.009,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-ngoma-mutenderi": {
+"main_roads_km": 5.74,
+"road_km_by_class": {
+"secondary": 5.74,
+"tertiary": 0.05
+},
+"road_km": 5.79,
+"steep_road_km": 1.01,
+"at_risk_road_km": 1.29,
+"waterway_km": 29.37,
+"drainage_density": 0.389,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.357,
+"shrub_grass": 0.348,
+"cropland": 0.188,
+"built_up": 0.006,
+"bare": 0.0,
+"water_wetland": 0.101
+}
+},
+"RW-S-ngoma-remera": {
+"main_roads_km": 8.54,
+"road_km_by_class": {
+"trunk": 8.54
+},
+"road_km": 8.54,
+"steep_road_km": 0.16,
+"at_risk_road_km": 0.16,
+"waterway_km": 33.6,
+"drainage_density": 0.668,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.236,
+"shrub_grass": 0.374,
+"cropland": 0.348,
+"built_up": 0.041,
+"bare": 0.0,
+"water_wetland": 0.002
+}
+},
+"RW-S-ngoma-rukira": {
+"main_roads_km": 19.1,
+"road_km_by_class": {
+"secondary": 15.1,
+"trunk": 4.0
+},
+"road_km": 19.1,
+"steep_road_km": 1.4,
+"at_risk_road_km": 1.44,
+"waterway_km": 41.59,
+"drainage_density": 0.609,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.224,
+"shrub_grass": 0.514,
+"cropland": 0.238,
+"built_up": 0.021,
+"bare": 0.001,
+"water_wetland": 0.001
+}
+},
+"RW-S-ngoma-rukumberi": {
+"main_roads_km": 11.85,
+"road_km_by_class": {
+"primary": 11.85
+},
+"road_km": 11.85,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.2,
+"waterway_km": 13.68,
+"drainage_density": 0.159,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.098,
+"shrub_grass": 0.125,
+"cropland": 0.468,
+"built_up": 0.034,
+"bare": 0.0,
+"water_wetland": 0.274
+}
+},
+"RW-S-ngoma-rurenge": {
+"main_roads_km": 4.01,
+"road_km_by_class": {
+"primary": 0.6,
+"secondary": 3.42
+},
+"road_km": 4.01,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.17,
+"waterway_km": 35.65,
+"drainage_density": 0.548,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.236,
+"shrub_grass": 0.305,
+"cropland": 0.441,
+"built_up": 0.011,
+"bare": 0.0,
+"water_wetland": 0.007
+}
+},
+"RW-S-ngoma-sake": {
+"main_roads_km": 18.29,
+"road_km_by_class": {
+"primary": 10.19,
+"secondary": 8.1
+},
+"road_km": 18.29,
+"steep_road_km": 0.11,
+"at_risk_road_km": 0.22,
+"waterway_km": 20.15,
+"drainage_density": 0.352,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.195,
+"shrub_grass": 0.26,
+"cropland": 0.331,
+"built_up": 0.024,
+"bare": 0.0,
+"water_wetland": 0.189
+}
+},
+"RW-S-ngoma-zaza": {
+"main_roads_km": 6.89,
+"road_km_by_class": {
+"secondary": 6.89
+},
+"road_km": 6.89,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.56,
+"waterway_km": 23.96,
+"drainage_density": 0.391,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.184,
+"shrub_grass": 0.191,
+"cropland": 0.484,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.124
+}
+},
+"RW-S-bugesera-gashora": {
+"main_roads_km": 25.77,
+"road_km_by_class": {
+"primary": 9.87,
+"secondary": 8.26,
+"trunk": 7.64
+},
+"road_km": 25.77,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.84,
+"waterway_km": 18.8,
+"drainage_density": 0.19,
+"at_risk_facilities": 1,
+"land_cover": {
+"tree_cover": 0.113,
+"shrub_grass": 0.199,
+"cropland": 0.433,
+"built_up": 0.041,
+"bare": 0.004,
+"water_wetland": 0.21
+}
+},
+"RW-S-bugesera-juru": {
+"main_roads_km": 21.21,
+"road_km_by_class": {
+"secondary": 21.21,
+"tertiary": 3.12
+},
+"road_km": 24.33,
+"steep_road_km": 0.54,
+"at_risk_road_km": 2.15,
+"waterway_km": 41.38,
+"drainage_density": 0.508,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.164,
+"shrub_grass": 0.214,
+"cropland": 0.566,
+"built_up": 0.026,
+"bare": 0.002,
+"water_wetland": 0.027
+}
+},
+"RW-S-bugesera-kamabuye": {
+"main_roads_km": 8.67,
+"road_km_by_class": {
+"primary": 8.67
+},
+"road_km": 8.67,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 16.85,
+"drainage_density": 0.166,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.088,
+"shrub_grass": 0.209,
+"cropland": 0.597,
+"built_up": 0.023,
+"bare": 0.0,
+"water_wetland": 0.083
+}
+},
+"RW-S-bugesera-mareba": {
+"main_roads_km": 7.39,
+"road_km_by_class": {
+"primary": 0.35,
+"secondary": 7.05
+},
+"road_km": 7.39,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.07,
+"waterway_km": 27.79,
+"drainage_density": 0.498,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.046,
+"shrub_grass": 0.091,
+"cropland": 0.77,
+"built_up": 0.048,
+"bare": 0.0,
+"water_wetland": 0.045
+}
+},
+"RW-S-bugesera-mayange": {
+"main_roads_km": 15.05,
+"road_km_by_class": {
+"primary": 1.89,
+"secondary": 0.18,
+"tertiary": 8.35,
+"trunk": 12.99
+},
+"road_km": 23.4,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.19,
+"waterway_km": 60.41,
+"drainage_density": 0.413,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.078,
+"shrub_grass": 0.335,
+"cropland": 0.514,
+"built_up": 0.052,
+"bare": 0.001,
+"water_wetland": 0.021
+}
+},
+"RW-S-bugesera-musenyi": {
+"main_roads_km": 15.69,
+"road_km_by_class": {
+"secondary": 15.69,
+"tertiary": 1.43
+},
+"road_km": 17.12,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.61,
+"waterway_km": 52.85,
+"drainage_density": 0.602,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.215,
+"shrub_grass": 0.212,
+"cropland": 0.511,
+"built_up": 0.036,
+"bare": 0.0,
+"water_wetland": 0.025
+}
+},
+"RW-S-bugesera-mwogo": {
+"main_roads_km": 6.96,
+"road_km_by_class": {
+"secondary": 6.96,
+"tertiary": 5.38
+},
+"road_km": 12.34,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.34,
+"waterway_km": 36.54,
+"drainage_density": 0.693,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.186,
+"shrub_grass": 0.1,
+"cropland": 0.62,
+"built_up": 0.059,
+"bare": 0.0,
+"water_wetland": 0.034
+}
+},
+"RW-S-bugesera-ngeruka": {
+"main_roads_km": 3.48,
+"road_km_by_class": {
+"primary": 3.48
+},
+"road_km": 3.48,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 33.42,
+"drainage_density": 0.363,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.022,
+"shrub_grass": 0.076,
+"cropland": 0.793,
+"built_up": 0.031,
+"bare": 0.0,
+"water_wetland": 0.077
+}
+},
+"RW-S-bugesera-ntarama": {
+"main_roads_km": 18.6,
+"road_km_by_class": {
+"secondary": 10.11,
+"trunk": 8.49
+},
+"road_km": 18.6,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.48,
+"waterway_km": 32.87,
+"drainage_density": 0.514,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.184,
+"shrub_grass": 0.224,
+"cropland": 0.467,
+"built_up": 0.097,
+"bare": 0.002,
+"water_wetland": 0.027
+}
+},
+"RW-S-bugesera-nyamata": {
+"main_roads_km": 35.42,
+"road_km_by_class": {
+"secondary": 25.4,
+"tertiary": 1.02,
+"trunk": 10.02
+},
+"road_km": 36.44,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.79,
+"waterway_km": 30.24,
+"drainage_density": 0.32,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.069,
+"shrub_grass": 0.161,
+"cropland": 0.648,
+"built_up": 0.116,
+"bare": 0.003,
+"water_wetland": 0.004
+}
+},
+"RW-S-bugesera-nyarugenge": {
+"main_roads_km": 13.31,
+"road_km_by_class": {
+"primary": 10.22,
+"secondary": 3.09
+},
+"road_km": 13.31,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.06,
+"waterway_km": 12.87,
+"drainage_density": 0.28,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.087,
+"shrub_grass": 0.214,
+"cropland": 0.583,
+"built_up": 0.028,
+"bare": 0.001,
+"water_wetland": 0.087
+}
+},
+"RW-S-bugesera-rilima": {
+"main_roads_km": 19.29,
+"road_km_by_class": {
+"secondary": 17.96,
+"tertiary": 3.08,
+"trunk": 1.34
+},
+"road_km": 22.37,
+"steep_road_km": 0.0,
+"at_risk_road_km": 1.34,
+"waterway_km": 15.67,
+"drainage_density": 0.192,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.019,
+"shrub_grass": 0.187,
+"cropland": 0.6,
+"built_up": 0.064,
+"bare": 0.065,
+"water_wetland": 0.064
+}
+},
+"RW-S-bugesera-ruhuha": {
+"main_roads_km": 12.36,
+"road_km_by_class": {
+"primary": 8.62,
+"secondary": 3.74
+},
+"road_km": 12.36,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 10.75,
+"drainage_density": 0.248,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.041,
+"shrub_grass": 0.111,
+"cropland": 0.744,
+"built_up": 0.065,
+"bare": 0.001,
+"water_wetland": 0.039
+}
+},
+"RW-S-bugesera-rweru": {
+"main_roads_km": 25.51,
+"road_km_by_class": {
+"primary": 4.26,
+"secondary": 14.16,
+"trunk": 7.08
+},
+"road_km": 25.51,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.31,
+"waterway_km": 45.91,
+"drainage_density": 0.213,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.101,
+"shrub_grass": 0.194,
+"cropland": 0.279,
+"built_up": 0.018,
+"bare": 0.0,
+"water_wetland": 0.408
+}
+},
+"RW-S-bugesera-shyara": {
+"main_roads_km": 8.11,
+"road_km_by_class": {
+"secondary": 8.11
+},
+"road_km": 8.11,
+"steep_road_km": 0.0,
+"at_risk_road_km": 0.0,
+"waterway_km": 12.21,
+"drainage_density": 0.388,
+"at_risk_facilities": 0,
+"land_cover": {
+"tree_cover": 0.181,
+"shrub_grass": 0.283,
+"cropland": 0.483,
+"built_up": 0.024,
+"bare": 0.001,
+"water_wetland": 0.029
+}
+}
+}
