@@ -34,7 +34,9 @@ export function Layout() {
       items: [
         { to: '/', label: 'Dashboard', icon: 'dashboard' },
         { to: '/map', label: 'Risk map', icon: 'map' },
+        { to: '/exposure', label: 'Exposure', icon: 'home', perm: 'view_details' },
         { to: '/recommendations', label: 'Recommendations', icon: 'check', perm: 'view_recommendations' },
+        { to: '/reports', label: 'Community reports', icon: 'report' },
         { to: '/notifications', label: 'Notifications', icon: 'bell', badge: pending },
       ],
     },
@@ -42,6 +44,7 @@ export function Layout() {
       title: 'Analysis',
       items: [
         { to: '/rainfall', label: 'Rainfall analysis', icon: 'rain' },
+        { to: '/scenarios', label: 'Scenario simulator', icon: 'sliders', perm: 'run_scenarios' },
         { to: '/history', label: 'Historical validation', icon: 'history', perm: 'view_details' },
         { to: '/models', label: 'Model performance', icon: 'model', perm: 'view_models' },
       ],
@@ -83,7 +86,7 @@ export function Layout() {
           )
         })}
         <div className="sidebar-foot">
-          Prototype v0.1 · Rwanda
+          Prototype v0.2 · Rwanda
           <br />
           Not an official warning service
         </div>
