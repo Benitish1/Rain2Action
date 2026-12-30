@@ -17,3 +17,9 @@ services:
         value: "true"
       - key: R2A_CORS_ORIGINS
         value: '["https://rain2action-ai.vercel.app"]'
+      - key: R2A_APP_URL
+        value: https://rain2action-ai.vercel.app
+      - key: R2A_WEBHOOK_TOKEN
+        generateValue: true
+      # Optional features, off until set here: R2A_SCHEDULER_ENABLED, R2A_EMAIL_PROVIDER + R2A_SMTP_*,
+      # R2A_SMS_PROVIDER + R2A_SMS_*, R2A_METEO_RWANDA_URL. See README "Configuration".
