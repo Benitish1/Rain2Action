@@ -1,3 +1,5 @@
+from datetime import datetime, timezone
+
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, EmailStr, Field
 from sqlalchemy import func, select
@@ -77,6 +79,7 @@ def update_user(user_id: int, body: UserUpdate, db: Session = Depends(get_db), a
         raise HTTPException(422, "You cannot deactivate or demote your own account")
     if "password" in changes:
         u.password_hash = hash_password(changes.pop("password"))
+        u.password_changed_at = datetime.now(timezone.utc)
         changes["password"] = "(changed)"
     for k, v in changes.items():
         if k != "password":
