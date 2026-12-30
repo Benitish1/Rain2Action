@@ -1,13 +1,13 @@
 import threading
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
 from ..db import SessionLocal, get_db
 from ..models import ModelVersion, User
 from ..security import audit, require
-from ..services import risk_model
+from ..services import monitoring, risk_model
 
 router = APIRouter(prefix="/models", tags=["model performance"])
 
@@ -58,6 +58,18 @@ def _train_job(user_id: int):
         db.close()
 
 
+@router.get("/{model_id}/monitoring")
+def model_monitoring(model_id: int, days: int = Query(60, ge=14, le=365), db: Session = Depends(get_db),
+                     _: User = Depends(require("view_models"))):
+    """Input drift, live performance and the state of real-world evidence for one version."""
+    m = db.get(ModelVersion, model_id)
+    if m is None:
+        raise HTTPException(404, "Model not found")
+    high = risk_model.risk_config()["risk_categories"][2]["min_probability"]
+    return {"drift": monitoring.input_drift(db, m), "performance": monitoring.live_performance(db, m, days, high),
+            "real_world": monitoring.real_world_validation(db, m)}
+
+
 @router.post("/train", status_code=202)
 def train(user: User = Depends(require("train_models"))):
     """Retrain on the current database as a *candidate* version. Activation is a separate, deliberate step."""
@@ -73,7 +85,8 @@ def activate(model_id: int, db: Session = Depends(get_db), user: User = Depends(
     m = db.get(ModelVersion, model_id)
     if m is None:
         raise HTTPException(404, "Model not found")
-    db.execute(text("UPDATE model_versions SET deployment_status='archived' WHERE deployment_status='active'"))
+    db.execute(text("UPDATE model_versions SET deployment_status='archived' WHERE deployment_status='active' AND model_id <> :m"),
+               {"m": model_id})
     m.deployment_status = "active"
     audit(db, user, "model_activated", "model_version", m.model_id, {"version": m.version})
     db.commit()
