@@ -140,6 +140,8 @@ export default function AssessmentDetail() {
         ) : a.recommendations.map((r: any) => <RecommendationItem key={r.recommendation_id} rec={r} />)}
       </Card>
 
+      {!insufficient && <Sensitivity id={a.assessment_id} />}
+
       <RainfallContext a={a} fv={fv} />
 
       {a.outcome && <Outcome a={a} />}
@@ -160,6 +162,34 @@ export default function AssessmentDetail() {
       </div>
       <Disclaimer />
     </>
+  )
+}
+
+function Sensitivity({ id }: { id: number }) {
+  const q = useQuery({ queryKey: ['sensitivity', id], queryFn: () => api(`/assessments/${id}/sensitivity`), staleTime: Infinity })
+  if (q.isLoading) return <Loading label="Calculating the response to rain…" />
+  if (q.error || q.data.status !== 'ok') return null
+  const s = q.data
+  return (
+    <Card title="What if more or less rain falls?" subtitle={s.note}>
+      <div className="grid g-main">
+        <Chart height={240} data={[{
+          type: 'scatter', mode: 'lines', x: s.points.map((p: any) => p.forecast_mm), y: s.points.map((p: any) => p.risk_score),
+          line: { color: '#257de0', width: 2 }, name: 'Likelihood', hovertemplate: '%{x:.0f} mm: %{y:.0%}<extra></extra>',
+        }]} layout={{
+          showlegend: false, hovermode: 'closest', xaxis: { title: { text: 'forecast rain in 72 h (mm)' } }, yaxis: { title: { text: 'likelihood of impact' }, tickformat: '.0%' },
+          shapes: [{ type: 'line', yref: 'paper', x0: s.current_mm, x1: s.current_mm, y0: 0, y1: 1, line: { color: '#15212b', width: 1.5, dash: 'dash' } }],
+          annotations: [{ yref: 'paper', y: 1, x: s.current_mm, text: `Forecast ${n0(s.current_mm)} mm`, showarrow: false, xanchor: 'left', yanchor: 'top', xshift: 4, font: { size: 11, color: '#15212b' } }],
+        }} />
+        <div>
+          <table className="tbl">
+            <thead><tr><th>Category</th><th className="r">Starts at</th></tr></thead>
+            <tbody>{s.category_starts.map((c: any) => <tr key={c.category}><td><RiskBadge category={c.category} pill={false} /></td><td className="r num">{c.forecast_mm == null ? 'not reached' : c.forecast_mm === 0 ? 'any forecast' : `about ${c.forecast_mm} mm`}</td></tr>)}</tbody>
+          </table>
+          {s.beyond_training_range && <p className="subtle" style={{ marginTop: 8 }}>The right end of the curve goes beyond the rain the model has seen.</p>}
+        </div>
+      </div>
+    </Card>
   )
 }
 
