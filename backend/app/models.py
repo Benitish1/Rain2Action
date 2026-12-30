@@ -48,6 +48,8 @@ class User(Base):
     organization: Mapped[str | None] = mapped_column(String(200), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     last_login_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Tokens issued before this moment are refused, so a password change signs out every session.
+    password_changed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
     area: Mapped["GeographicArea | None"] = relationship()
 
@@ -381,3 +383,160 @@ class Notification(Base):
     status_changed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
     assessment: Mapped[RiskAssessment | None] = relationship()
+
+
+# --------------------------------------------------------------- real climate products (Phase 1)
+
+
+class RainfallProduct(Base):
+    """Daily sector rainfall from each real source, kept side by side.
+
+    ``area_rainfall_daily`` is the single operational series used by assessments; this table keeps every
+    product separately, so real data can be compared with it and never mixes silently with simulated rainfall.
+    """
+
+    __tablename__ = "rainfall_products"
+
+    product: Mapped[str] = mapped_column(String(40), primary_key=True)  # chirps_v3, meteo_rwanda
+    area_id: Mapped[int] = mapped_column(ForeignKey("geographic_areas.area_id"), primary_key=True)
+    date: Mapped[date] = mapped_column(Date, primary_key=True)
+    rainfall_mm: Mapped[float] = mapped_column(Float)
+    stage: Mapped[str] = mapped_column(String(20))  # final, preliminary
+    quality_status: Mapped[str] = mapped_column(String(20), default="valid")
+    dataset_id: Mapped[int | None] = mapped_column(ForeignKey("datasets.dataset_id"), nullable=True)
+    import_id: Mapped[int | None] = mapped_column(ForeignKey("data_imports.import_id"), nullable=True)
+
+
+class DataSource(Base):
+    """State of one automated source: drives freshness monitoring."""
+
+    __tablename__ = "data_sources"
+
+    source_key: Mapped[str] = mapped_column(String(40), primary_key=True)
+    enabled: Mapped[bool] = mapped_column(Boolean, default=True)
+    last_attempt_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    last_success_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    last_error: Mapped[str | None] = mapped_column(Text, nullable=True)
+    consecutive_failures: Mapped[int] = mapped_column(Integer, default=0)
+
+
+# ------------------------------------------------------------------- infrastructure (Phase 2)
+
+
+class InfrastructureAsset(Base):
+    """Roads, rivers and facilities split by sector, with the terrain they stand on."""
+
+    __tablename__ = "infrastructure_assets"
+    __table_args__ = (Index("ix_asset_area_kind", "area_id", "kind"),)
+
+    asset_id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    area_id: Mapped[int] = mapped_column(ForeignKey("geographic_areas.area_id"))
+    kind: Mapped[str] = mapped_column(String(20))  # road, health, school
+    asset_class: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    name: Mapped[str | None] = mapped_column(String(200), nullable=True)
+    length_km: Mapped[float | None] = mapped_column(Float, nullable=True)
+    slope_deg: Mapped[float | None] = mapped_column(Float, nullable=True)
+    river_distance_m: Mapped[float | None] = mapped_column(Float, nullable=True)
+    geometry = mapped_column(Geometry("GEOMETRY", srid=4326))
+
+
+# ---------------------------------------------------------------- community reports (Phase 4)
+
+
+class CommunityReport(Base):
+    __tablename__ = "community_reports"
+
+    report_id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    reference: Mapped[str] = mapped_column(String(20), unique=True)
+    area_id: Mapped[int] = mapped_column(ForeignKey("geographic_areas.area_id"), index=True)
+    location = mapped_column(Geometry("POINT", srid=4326), nullable=True)
+    event_time: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    impact_category: Mapped[str] = mapped_column(String(60))
+    severity: Mapped[str] = mapped_column(String(20))
+    description: Mapped[str] = mapped_column(Text)
+    submitted_by: Mapped[int | None] = mapped_column(ForeignKey("users.user_id"), nullable=True)
+    reporter_name: Mapped[str | None] = mapped_column(String(120), nullable=True)
+    reporter_contact: Mapped[str | None] = mapped_column(String(120), nullable=True)
+    status: Mapped[str] = mapped_column(String(20), default="submitted", index=True)
+    # submitted, under_review, verified, rejected, duplicate
+    reviewed_by: Mapped[int | None] = mapped_column(ForeignKey("users.user_id"), nullable=True)
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    review_note: Mapped[str | None] = mapped_column(Text, nullable=True)
+    impact_report_id: Mapped[int | None] = mapped_column(
+        ForeignKey("impact_reports.report_id", ondelete="SET NULL"), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, index=True)
+
+    area: Mapped[GeographicArea] = relationship()
+    reviewer: Mapped[User | None] = relationship(foreign_keys=[reviewed_by])
+    evidence: Mapped[list["ReportEvidence"]] = relationship(cascade="all, delete-orphan")
+
+
+class ReportEvidence(Base):
+    """Photos are re-encoded on upload, which drops EXIF data such as the phone's GPS position."""
+
+    __tablename__ = "report_evidence"
+
+    evidence_id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    report_id: Mapped[int] = mapped_column(ForeignKey("community_reports.report_id", ondelete="CASCADE"), index=True)
+    content_type: Mapped[str] = mapped_column(String(40))
+    size_bytes: Mapped[int] = mapped_column(Integer)
+    sha256: Mapped[str] = mapped_column(String(64), index=True)
+    content: Mapped[bytes] = mapped_column(LargeBinary, deferred=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+# ------------------------------------------------------------- notification delivery (Phase 5)
+
+
+class NotificationPreference(Base):
+    """Opt-in per user and channel: nothing leaves the platform without one."""
+
+    __tablename__ = "notification_preferences"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.user_id", ondelete="CASCADE"), primary_key=True)
+    channel: Mapped[str] = mapped_column(String(10), primary_key=True)  # email, sms
+    destination: Mapped[str] = mapped_column(String(254))
+    enabled: Mapped[bool] = mapped_column(Boolean, default=True)
+    min_priority: Mapped[str] = mapped_column(String(20), default="high")  # high, urgent
+
+
+class NotificationDelivery(Base):
+    """One message on one channel, with its full delivery history."""
+
+    __tablename__ = "notification_deliveries"
+    __table_args__ = (UniqueConstraint("notification_id", "channel", name="uq_delivery_channel"),)
+
+    delivery_id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    notification_id: Mapped[int] = mapped_column(
+        ForeignKey("notifications.notification_id", ondelete="CASCADE"), index=True)
+    channel: Mapped[str] = mapped_column(String(10))
+    destination: Mapped[str] = mapped_column(String(254))
+    provider: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    status: Mapped[str] = mapped_column(String(20), default="queued", index=True)
+    # queued, sending, sent, delivered, failed, dry_run
+    attempts: Mapped[int] = mapped_column(Integer, default=0)
+    next_attempt_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    provider_message_id: Mapped[str | None] = mapped_column(String(200), nullable=True, index=True)
+    error: Mapped[str | None] = mapped_column(Text, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    sent_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    delivered_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+    notification: Mapped[Notification] = relationship()
+
+
+# --------------------------------------------------------------------------- scenarios (Phase 6)
+
+
+class Scenario(Base):
+    __tablename__ = "scenarios"
+
+    scenario_id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    name: Mapped[str] = mapped_column(String(120))
+    parameters: Mapped[dict] = mapped_column(JSONB)
+    summary: Mapped[dict] = mapped_column(JSONB)
+    run_id: Mapped[int | None] = mapped_column(ForeignKey("assessment_runs.run_id", ondelete="SET NULL"), nullable=True)
+    created_by: Mapped[int] = mapped_column(ForeignKey("users.user_id"))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+    author: Mapped[User] = relationship()
