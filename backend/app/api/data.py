@@ -124,7 +124,7 @@ async def upload(
     ds = db.get(Dataset, dataset_id)
     if ds is None:
         raise HTTPException(404, "Register the dataset first (source, licence, coverage)")
-    content = await file.read()
+    content = await file.read(MAX_UPLOAD + 1)
     if len(content) > MAX_UPLOAD:
         raise HTTPException(413, "File too large (max 200 MB)")
     s = get_settings()
