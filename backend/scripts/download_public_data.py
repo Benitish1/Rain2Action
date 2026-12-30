@@ -1,12 +1,13 @@
 """Download the real public datasets that the geography and exposure layer is built from.
 
-Writes to backend/data/raw/ (then run scripts/prepare_geodata.py):
+Writes to backend/data/raw/ (then run scripts/prepare_geodata.py and
+scripts/prepare_infrastructure.py):
 
   boundaries/rwa_ADM{1,2,3}.geojson  geoBoundaries gbOpen, Rwanda (CC BY 4.0)
   dem/Copernicus_DSM_COG_30_*.tif    Copernicus GLO-90 DEM tiles covering Rwanda
                                      (free licence; "produced using Copernicus WorldDEM-90")
   population/rwa_ppp_2020_UNadj.tif  WorldPop 2020, 100 m, UN-adjusted (CC BY 4.0)
-  osm/{health,schools,roads}.json    OpenStreetMap via Overpass API (ODbL). Optional: Overpass
+  osm/{health,schools,roads,waterways}.json  OpenStreetMap via Overpass API (ODbL). Optional: Overpass
                                      is often busy; missing files leave those exposure fields empty.
 
 Usage:  python scripts/download_public_data.py [--skip-osm] [--force]
@@ -15,6 +16,7 @@ Usage:  python scripts/download_public_data.py [--skip-osm] [--force]
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
@@ -36,7 +38,9 @@ OSM_QUERIES = {
     "health": f'[out:json][timeout:240];{RW}(nwr["amenity"~"^(hospital|clinic|doctors|health_post)$"](area.rw);'
               f'nwr["healthcare"](area.rw););out center tags;',
     "schools": f'[out:json][timeout:240];{RW}(nwr["amenity"~"^(school|college|university)$"](area.rw););out center tags;',
-    "roads": f'[out:json][timeout:280];{RW}way["highway"~"^(motorway|trunk|primary|secondary)$"](area.rw);out geom;',
+    "roads": f'[out:json][timeout:280];{RW}way["highway"~"^(motorway|trunk|primary|secondary|tertiary)(_link)?$"](area.rw);'
+             'out tags geom;',
+    "waterways": f'[out:json][timeout:280];{RW}way["waterway"~"^(river|stream|canal)$"](area.rw);out tags geom;',
 }
 
 
@@ -84,8 +88,12 @@ def osm(force: bool) -> None:
         for attempt, server in enumerate(OVERPASS * 2):
             try:
                 fetch(server, dest, True, params={"data": query})
+                # an overloaded Overpass server answers HTTP 200 with an HTML error page
+                if not json.loads(dest.read_text(encoding="utf-8")).get("elements"):
+                    raise ValueError("empty answer")
                 break
-            except requests.RequestException as e:
+            except (requests.RequestException, ValueError) as e:
+                dest.unlink(missing_ok=True)
                 print(f"  {name}: {server} failed ({e.__class__.__name__}); retrying")
                 time.sleep(10 * (attempt + 1))
         else:
@@ -102,7 +110,7 @@ def main() -> int:
     population(args.force)
     if not args.skip_osm:
         osm(args.force)
-    print("Done. Next: python scripts/prepare_geodata.py")
+    print("Done. Next: python scripts/prepare_geodata.py, then python scripts/prepare_infrastructure.py")
     return 0
 
 
