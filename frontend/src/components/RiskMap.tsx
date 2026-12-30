@@ -4,7 +4,7 @@ import { GeoJSON, MapContainer, TileLayer, useMap } from 'react-leaflet'
 import L, { type Layer, type PathOptions } from 'leaflet'
 import type { Feature, FeatureCollection } from 'geojson'
 import { api } from '../lib/api'
-import { CATEGORIES, RISK_COLOR, RISK_FILL, n0, prob } from '../lib/format'
+import { CATEGORIES, RISK_COLOR, RISK_FILL, n0, n1, prob } from '../lib/format'
 import { useTheme } from '../lib/theme'
 
 export type AreaRow = {
@@ -82,6 +82,8 @@ export function RiskMap({
   markers,
   height = '100%',
   colorBy,
+  tip,
+  overlay,
 }: {
   level: 'sector' | 'district' | 'province'
   rows: AreaRow[]
@@ -92,6 +94,10 @@ export function RiskMap({
   markers?: { lat: number; lon: number; label: string }[]
   height?: number | string
   colorBy?: (row: AreaRow | undefined) => string | undefined
+  /** Tooltip text that replaces the risk lines. Trusted HTML: escape any outside text. */
+  tip?: (row: AreaRow | undefined) => string
+  /** Roads (lines) and facilities (points) drawn above the areas. */
+  overlay?: FeatureCollection
 }) {
   const geo = useGeo(level)
   const districts = useGeo('district')
@@ -100,7 +106,7 @@ export function RiskMap({
   const selEdge = dark ? '#5cc8d8' : '#0d3b4f'
   const byId = useMemo(() => new Map(rows.map((r) => [r.area_id, r])), [rows])
   const version = useMemo(
-    () => `${dark}-${level}-${rows.length}-${rows.map((r) => r.risk_category[0]).join('')}-${selectedId}-${focus?.district_id}-${focus?.province_id}-${visibleCategories?.join()}`,
+    () => `${dark}-${level}-${rows.length}-${rows.map((r) => r.risk_category.replace(/[a-z ]/g, '') + Math.round((r.risk_score ?? -1) * 1000)).join('')}-${selectedId}-${focus?.district_id}-${focus?.province_id}-${visibleCategories?.join()}`,
     [level, rows, selectedId, focus, visibleCategories, dark],
   )
 
@@ -138,7 +144,7 @@ export function RiskMap({
           (r.category_counts ? `<div>${Object.entries(r.category_counts).map(([k, v]) => `${k}: ${v}`).join(' · ')}</div>` : '')
         : ''
     layer.bindTooltip(
-      `<div><b>${p.area_name}</b>${where}<div style="margin-top:3px">${sw}<b>${cat}</b></div>${extra}</div>`,
+      `<div><b>${p.area_name}</b>${where}${tip ? `<div style="margin-top:3px">${tip(r)}</div>` : `<div style="margin-top:3px">${sw}<b>${cat}</b></div>${extra}`}</div>`,
       { sticky: true, className: 'r2a-tip', direction: 'top', offset: [0, -6] },
     )
     layer.on({
@@ -163,6 +169,7 @@ export function RiskMap({
           <GeoJSON key={`district-lines-${dark}`} data={districts.data} interactive={false}
             style={{ color: dark ? '#c9d6de' : '#2b3a46', weight: 1.4, fill: false, opacity: 0.55 }} />
         )}
+        {overlay && <AssetLayer key={`assets-${overlay.features.length}-${(overlay.features[0]?.properties as any)?.asset_id}-${version}`} fc={overlay} dark={dark} />}
         {markers && markers.length > 0 && (
           <GeoJSON key={`m-${markers.length}-${version}`}
             data={{ type: 'FeatureCollection', features: markers.map((m) => ({ type: 'Feature', properties: { label: m.label }, geometry: { type: 'Point', coordinates: [m.lon, m.lat] } })) } as any}
@@ -172,6 +179,26 @@ export function RiskMap({
         <FitTo fc={geo.data} focus={focus} />
       </MapContainer>
     </div>
+  )
+}
+
+const esc = (s: unknown) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
+
+function AssetLayer({ fc, dark }: { fc: FeatureCollection; dark: boolean }) {
+  const plain = dark ? '#c9d6de' : '#4f5d69'
+  return (
+    <GeoJSON data={fc}
+      style={(f) => {
+        const p = f?.properties as any
+        return { color: p.at_risk ? (dark ? '#e8834a' : '#c2571a') : plain, weight: p.at_risk ? 3 : 1.6, opacity: 0.95 }
+      }}
+      pointToLayer={(f, ll) => L.circleMarker(ll, { radius: 5, color: '#ffffff', weight: 1.5, fillOpacity: 1, fillColor: (f.properties as any).at_risk ? '#c2571a' : '#15212b' })}
+      onEachFeature={(f, layer) => {
+        const p = f.properties as any
+        // names come from OpenStreetMap, which anyone can edit
+        layer.bindTooltip(`<b>${esc(p.name ?? 'No name on the map')}</b><div>${esc(p.asset_class)} ${p.kind === 'road' ? 'road' : ''}${p.length_km ? `, ${n1(p.length_km)} km` : ''}</div>` +
+          (p.at_risk ? '<div><b>On steep land or near water</b></div>' : ''), { sticky: true, className: 'r2a-tip' })
+      }} />
   )
 }
 
