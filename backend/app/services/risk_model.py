@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import io
 import json
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
@@ -30,7 +31,23 @@ from sqlalchemy.orm import Session
 
 from ..config import get_settings
 from ..models import GeographicArea, ModelVersion
-from .features import FEATURES, MONOTONE, UNAVAILABLE_FEATURES, WINDOW_DAYS, feature_matrix, impact_labels, load_cube
+from .features import (
+    BASE_FEATURES,
+    EXTENDED_FEATURES,
+    MONOTONE,
+    RAIN_FEATURES,
+    UNAVAILABLE_FEATURES,
+    WINDOW_DAYS,
+    feature_matrix,
+    impact_labels,
+    load_cube,
+    rolling_sum,
+)
+from .monitoring import reference_distribution
+
+SELECTION_MARGIN = 0.01  # a smaller validation gain does not justify a more complex model
+N_MEMBERS = 12  # resampled models behind the uncertainty range
+ERROR_LEVELS = [10, 30, 50, 70, 90]  # percentiles of past forecast error, each standing for a fifth of cases
 
 TARGET_DEFINITION = (
     "Probability that at least one significant rainfall-related impact (flooding, urban flooding, "
@@ -62,6 +79,8 @@ class LoadedModel:
     algorithm: str
     features: list[str]
     median: dict
+    members: list | None = None  # models refitted on resampled months
+    error_factors: list[float] | None = None  # observed / forecast ratios at ERROR_LEVELS
 
     def _x(self, X: pd.DataFrame) -> pd.DataFrame:
         Xf = X[self.features]
@@ -69,6 +88,11 @@ class LoadedModel:
 
     def predict(self, X: pd.DataFrame) -> np.ndarray:
         return self.estimator.predict_proba(self._x(X))[:, 1]
+
+    def predict_members(self, X: pd.DataFrame) -> np.ndarray:
+        """[n_members, n]: how much the estimate depends on which past months were used for training."""
+        Xf = self._x(X)
+        return np.stack([m.predict_proba(Xf)[:, 1] for m in self.members or [self.estimator]])
 
     def contributions(self, X: pd.DataFrame) -> np.ndarray:
         """Per-feature contributions to the log-odds, shape [n, n_features]."""
@@ -94,18 +118,20 @@ def artifact_file(stored: str) -> Path:
 
 def load_active_model(db: Session) -> LoadedModel | None:
     rec = db.scalar(select(ModelVersion).where(ModelVersion.deployment_status == "active").order_by(ModelVersion.created_at.desc()))
-    if rec is None:
-        return None
+    return None if rec is None else load_model(db, rec)
+
+
+def load_model(db: Session, rec: ModelVersion) -> LoadedModel:
     if rec.model_id not in _cache:
+        # The database copy belongs to this record. A file does not have to: seeding a second database writes
+        # another model under the same version name. So the file is only used for records without a copy.
+        blob = db.scalar(select(ModelVersion.artifact_blob).where(ModelVersion.model_id == rec.model_id))
         path = artifact_file(rec.artifact_path)
-        if not path.exists():  # e.g. a fresh container: restore the file from the database copy
-            blob = db.scalar(select(ModelVersion.artifact_blob).where(ModelVersion.model_id == rec.model_id))
-            if blob is None:
-                raise FileNotFoundError(f"Model artifact {path.name} is missing and has no database copy")
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(blob)
-        bundle = joblib.load(path)
-        _cache[rec.model_id] = LoadedModel(rec, bundle["estimator"], bundle["algorithm"], bundle["features"], bundle.get("train_median", {}))
+        if blob is None and not path.exists():
+            raise FileNotFoundError(f"Model artifact {path.name} is missing and has no database copy")
+        bundle = joblib.load(io.BytesIO(blob) if blob is not None else path)
+        _cache[rec.model_id] = LoadedModel(rec, bundle["estimator"], bundle["algorithm"], bundle["features"],
+                                          bundle.get("train_median", {}), bundle.get("members"), bundle.get("error_factors"))
     return _cache[rec.model_id]
 
 
@@ -149,6 +175,8 @@ def evaluate(y: np.ndarray, p: np.ndarray, cfg: dict) -> dict:
         if m.sum():
             rel.append({"mean_predicted": float(p[m].mean()), "observed_rate": float(y[m].mean()), "n": int(m.sum())})
     out["reliability"] = rel
+    # expected calibration error: average gap between predicted and observed frequency
+    out["ece"] = float(sum(r["n"] * abs(r["mean_predicted"] - r["observed_rate"]) for r in rel) / len(y))
     return out
 
 
@@ -173,12 +201,68 @@ def _training_frame(db: Session, step_days: int = 2):
     return cube, y, exposure, valid_days, district_of, prov
 
 
+def forecast_error_factors(cube, train_end: date, min_mm: float = 10.0) -> dict | None:
+    """How observed 72 h totals compared with the forecasts issued for them, in the training period only."""
+    s3, c3 = rolling_sum(cube.observed, WINDOW_DAYS)
+    n = int((cube.dates <= pd.Timestamp(train_end)).sum()) - WINDOW_DAYS
+    fc, obs, ok = cube.forecast72[:n], s3[WINDOW_DAYS:n + WINDOW_DAYS], c3[WINDOW_DAYS:n + WINDOW_DAYS] == WINDOW_DAYS
+    use = ok & (np.nan_to_num(fc) >= min_mm)
+    if use.sum() < 200:
+        return None
+    return {"factors": [round(float(q), 3) for q in np.percentile(obs[use] / fc[use], ERROR_LEVELS)],
+            "levels": ERROR_LEVELS, "pairs": int(use.sum()), "min_forecast_mm": min_mm}
+
+
+def choose(eligible: list[str], selection: dict) -> str:
+    """``eligible`` runs from the simplest to the most complex candidate."""
+    top = max(selection[k]["pr_auc"] or 0 for k in eligible)
+    return next(k for k in eligible if (selection[k]["pr_auc"] or 0) >= top - SELECTION_MARGIN)
+
+
+def fit_members(est, X: pd.DataFrame, y: pd.Series, months: pd.Series, n: int = N_MEMBERS) -> list:
+    """Refit on months drawn with replacement. Whole months keep neighbouring days and sectors together:
+    resampling single rows would make the model look far more certain than it is."""
+    from sklearn.base import clone
+
+    rng = np.random.default_rng(2026)
+    codes, uniq = pd.factorize(months)
+    out = []
+    while len(out) < n:
+        w = np.bincount(rng.integers(0, len(uniq), len(uniq)), minlength=len(uniq))[codes]
+        keep = w > 0
+        if y[keep].sum() < 10:
+            continue
+        m = clone(est)
+        if isinstance(m, xgb.XGBClassifier):
+            m.set_params(n_estimators=200, learning_rate=0.1)
+            m.fit(X[keep], y[keep], sample_weight=w[keep])
+        else:
+            m.fit(X[keep], y[keep], logisticregression__sample_weight=w[keep], standardscaler__sample_weight=w[keep])
+        out.append(m)
+    return out
+
+
+def permutation_drop(predict, X: pd.DataFrame, y: np.ndarray, features: list[str], repeats: int = 3) -> dict[str, float]:
+    """Loss of test PR-AUC when one input is shuffled: what the model really relies on."""
+    rng = np.random.default_rng(7)
+    base = average_precision_score(y, predict(X))
+    out = {}
+    for f in features:
+        drops = []
+        for _ in range(repeats):
+            Z = X.copy()
+            Z[f] = rng.permutation(Z[f].values)
+            drops.append(base - average_precision_score(y, predict(Z)))
+        out[f] = round(float(np.mean(drops)), 4)
+    return out
+
+
 def train_and_register(db: Session, version: str | None = None, activate: bool = True,
                        train_end: date = date(2021, 12, 31), val_end: date = date(2023, 12, 31)) -> ModelVersion:
     cfg = risk_config()
     cube, y, exposure, days, district_of, prov = _training_frame(db)
 
-    X, _ = feature_matrix(cube, exposure, days, clim_base_end=train_end)
+    X, _ = feature_matrix(cube, exposure, days, clim_base_end=train_end, compact=True)
     X["y"] = y[X.issue_idx.values, np.searchsorted(cube.area_ids, X.area_id.values)]
     X["issue_date"] = cube.dates[X.issue_idx.values]
     X["province"] = X.area_id.map(lambda a: prov.get(district_of.get(a)))
@@ -191,49 +275,61 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
     va = X[(X.issue_date > pd.Timestamp(train_end)) & (X.issue_date <= pd.Timestamp(val_end))]
     te = X[X.issue_date > pd.Timestamp(val_end)]
 
-    pos_w = float((~tr.y).sum() / max(tr.y.sum(), 1))
+    # inputs that are entirely missing (e.g. the infrastructure layer is not loaded) cannot be used
+    extended = [f for f in EXTENDED_FEATURES if tr[f].notna().any()]
+    months = tr.issue_date.dt.strftime("%Y-%m")
+
+    def logistic():
+        return make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000, C=1.0))
+
     candidates = {
-        "logistic_regression": make_pipeline(
-            StandardScaler(), LogisticRegression(max_iter=2000, C=1.0)
-        ),
-        "xgboost": xgb.XGBClassifier(
+        "logistic_regression": (logistic(), BASE_FEATURES),
+        "logistic_regression_extended": (logistic(), extended),
+        "xgboost": (xgb.XGBClassifier(
             n_estimators=400, max_depth=4, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8,
             min_child_weight=5, reg_lambda=2.0, eval_metric="aucpr", tree_method="hist", n_jobs=4,
-            monotone_constraints="(" + ",".join(str(MONOTONE[f]) for f in FEATURES) + ")",
-        ),
+            monotone_constraints="(" + ",".join(str(MONOTONE[f]) for f in extended) + ")",
+        ), extended),
     }
-    selection = {}
-    fitted = {}
-    for name, est in candidates.items():
-        Xtr = tr[FEATURES].fillna(tr[FEATURES].median()) if name == "logistic_regression" else tr[FEATURES]
-        est.fit(Xtr, tr.y)
-        Xva = va[FEATURES].fillna(tr[FEATURES].median()) if name == "logistic_regression" else va[FEATURES]
-        p = est.predict_proba(Xva)[:, 1]
-        selection[name] = evaluate(va.y.values, p, cfg)
+    median = tr[extended].median()
+
+    def inputs(name: str, frame: pd.DataFrame) -> pd.DataFrame:
+        Xf = frame[candidates[name][1]]
+        return Xf if name == "xgboost" else Xf.fillna(median)
+
+    selection, fitted = {}, {}
+    for name, (est, feats) in candidates.items():
+        est.fit(inputs(name, tr), tr.y)
+        selection[name] = evaluate(va.y.values, est.predict_proba(inputs(name, va))[:, 1], cfg)
+        selection[name]["features"] = feats
         fitted[name] = est
     # Physical-consistency gate: a model whose learned effect contradicts the expected direction
     # (e.g. more forecast rain lowering risk) produces misleading explanations and is not eligible.
     for name, est in fitted.items():
-        if name == "logistic_regression":
+        bad = []  # xgboost: enforced by monotone_constraints during training
+        if name != "xgboost":
             coef = est.named_steps["logisticregression"].coef_[0]
-            bad = [f for f, c in zip(FEATURES, coef) if MONOTONE[f] * c < 0]
-        else:
-            bad = []  # enforced by monotone_constraints during training
+            bad = [f for f, c in zip(candidates[name][1], coef) if MONOTONE[f] * c < 0]
         selection[name]["violates_expected_direction"] = bad
         selection[name]["eligible"] = not bad
     eligible = [k for k in selection if selection[k]["eligible"]] or list(selection)
-    best = max(eligible, key=lambda k: selection[k]["pr_auc"] or 0)
+    best = choose(eligible, selection)
+    features = list(candidates[best][1])
 
     # held-out test (time) for every candidate, so the baseline comparison is reported
-    test_metrics = {}
-    for name, est in fitted.items():
-        Xte = te[FEATURES].fillna(tr[FEATURES].median()) if name == "logistic_regression" else te[FEATURES]
-        test_metrics[name] = evaluate(te.y.values, est.predict_proba(Xte)[:, 1], cfg)
+    test_metrics = {name: evaluate(te.y.values, est.predict_proba(inputs(name, te))[:, 1], cfg) for name, est in fitted.items()}
 
     est = fitted[best]
-    Xte = te[FEATURES].fillna(tr[FEATURES].median()) if best == "logistic_regression" else te[FEATURES]
-    p_te = est.predict_proba(Xte)[:, 1]
-    te = te.assign(p=p_te)
+    te = te.assign(p=est.predict_proba(inputs(best, te))[:, 1])
+
+    members = fit_members(est, inputs(best, tr), tr.y, months)
+    errors = forecast_error_factors(cube, train_end)
+    model = LoadedModel(None, est, best, features, median.to_dict(), members, errors["factors"] if errors else None)
+
+    # permutation importance on every positive case plus a sample of negatives
+    neg = te[~te.y]
+    sample = pd.concat([te[te.y], neg.sample(min(len(neg), 60_000), random_state=1)])
+    permutation = permutation_drop(model.predict, sample, sample.y.values, features) if te.y.sum() else {}
 
     by_province = {}
     for pv, g in te.groupby("province"):
@@ -254,28 +350,24 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
     # spatial generalisation: retrain without Western Province, test there (test period)
     spatial = None
     if best == "xgboost" and "Western Province" in set(te.province):
-        sp = xgb.XGBClassifier(**candidates["xgboost"].get_params())
+        sp = xgb.XGBClassifier(**candidates["xgboost"][0].get_params())
         trw = tr[tr.province != "Western Province"]
-        sp.fit(trw[FEATURES], trw.y)
+        sp.fit(trw[features], trw.y)
         tw = te[te.province == "Western Province"]
         if tw.y.sum():
-            m = evaluate(tw.y.values, sp.predict_proba(tw[FEATURES])[:, 1], cfg)
+            m = evaluate(tw.y.values, sp.predict_proba(tw[features])[:, 1], cfg)
             spatial = {"held_out_region": "Western Province", "roc_auc": m["roc_auc"], "pr_auc": m["pr_auc"],
                        "recall_high": m["at_threshold"]["High+"]["recall"], "positives": m["positives"]}
 
-    if best == "xgboost":
-        booster = est.get_booster()
-        contrib = booster.predict(xgb.DMatrix(te[FEATURES], missing=np.nan), pred_contribs=True)[:, :-1]
-        importance = dict(zip(FEATURES, np.abs(contrib).mean(axis=0).round(4).tolist()))
-    else:
-        importance = dict(zip(FEATURES, np.abs(est.named_steps["logisticregression"].coef_[0]).round(4).tolist()))
+    importance = dict(zip(features, np.abs(model.contributions(te)).mean(axis=0).round(4).tolist()))
 
     settings = get_settings()
     existing = db.scalar(text("SELECT count(*) FROM model_versions")) or 0
     version = version or f"0.{existing + 1}.0"
     settings.model_store.mkdir(parents=True, exist_ok=True)
     path = settings.model_store / f"impact_risk_{version}.joblib"
-    joblib.dump({"estimator": est, "algorithm": best, "features": FEATURES, "train_median": tr[FEATURES].median().to_dict()}, path)
+    joblib.dump({"estimator": est, "algorithm": best, "features": features, "train_median": model.median,
+                 "members": members, "error_factors": model.error_factors}, path)
 
     obs_kind = cube.observed_kind
     simulated = "simulated" in obs_kind or "simulated" in cube.forecast_kind
@@ -284,7 +376,7 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
         version=version,
         algorithm=best,
         target_definition=TARGET_DEFINITION,
-        features=FEATURES,
+        features=features,
         training_dataset={
             "observed_rainfall_kind": obs_kind,
             "forecast_kind": cube.forecast_kind,
@@ -300,7 +392,8 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
             "unavailable_inputs": UNAVAILABLE_FEATURES,
         },
         evaluation_metrics={
-            "selected_by": "validation PR-AUC among candidates consistent with expected physical directions",
+            "selected_by": f"simplest candidate within {SELECTION_MARGIN} of the best validation PR-AUC, among those consistent with "
+                           "expected physical directions",
             "validation": selection,
             "test": test_metrics,
             "selected": best,
@@ -308,6 +401,13 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
             "by_forecast_rainfall_test": by_rain,
             "spatial_holdout": spatial,
             "feature_importance": importance,
+            "permutation_importance": permutation,
+            "uncertainty": {
+                "members": len(members), "forecast_error": errors,
+                "method": "Models refitted on resampled months, each run with the forecast scaled by past forecast errors.",
+            },
+            "reference_distribution": reference_distribution(tr, [f for f in RAIN_FEATURES if f in tr]),
+            "training_range": {f: [round(float(tr[f].min()), 2), round(float(tr[f].max()), 2)] for f in features},
             "thresholds": {c["name"]: c["min_probability"] for c in cfg["risk_categories"]},
             "thresholds_status": cfg.get("approval_status"),
         },
@@ -319,7 +419,7 @@ def train_and_register(db: Session, version: str | None = None, activate: bool =
             *(["Trained and evaluated on SIMULATED rainfall and impact records: metrics show that the "
                "pipeline works, not that the model is skilful on real events."] if simulated else []),
             "Impact labels depend on reporting: unreported events look like true negatives.",
-            "Land cover and drainage are not yet used (datasets not integrated).",
+            "Soil type and the condition of urban drains are not used (datasets not available).",
             "Sector-level averages hide very local hazards (e.g. a single steep slope or a blocked culvert).",
             "Copernicus GLO-90 is a surface model (includes trees and buildings); slopes are approximate.",
             "OpenStreetMap facility and road coverage is incomplete in places.",
