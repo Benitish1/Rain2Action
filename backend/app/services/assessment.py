@@ -17,7 +17,7 @@ from . import recommendations as rec_engine
 from .features import (
     FEATURE_INFO,
     CONTEXT_FEATURES,
-    FEATURES,
+    EXTENDED_FEATURES,
     UNAVAILABLE_FEATURES,
     WINDOW_DAYS,
     RainfallCube,
@@ -25,6 +25,7 @@ from .features import (
     format_feature,
     load_cube,
 )
+from .delivery import notify as notify_user
 from .risk_model import LoadedModel, categorize, load_active_model, risk_config
 
 CATEGORY_ORDER = ["Insufficient Data", "Low", "Moderate", "High", "Very High"]
@@ -50,9 +51,9 @@ def _sector_frame(db: Session) -> pd.DataFrame:
     ).set_index("area_id")
 
 
-def _explain(row_contrib: np.ndarray, row: pd.Series) -> list[dict]:
+def _explain(row_contrib: np.ndarray, row: pd.Series, features: list[str]) -> list[dict]:
     items = []
-    for name, c in zip(FEATURES, row_contrib):
+    for name, c in zip(features, row_contrib):
         v = row.get(name)
         items.append({
             "feature": name,
@@ -68,7 +69,7 @@ def _explain(row_contrib: np.ndarray, row: pd.Series) -> list[dict]:
 
 
 def _confidence(p: float, p_low: float, p_high: float, q: pd.Series, quality: str, province_metrics: dict | None,
-                cfg: dict, demo: bool) -> tuple[str, dict]:
+                cfg: dict, demo: bool, range_method: str) -> tuple[str, dict]:
     penalties: list[str] = []
     if quality == "partial":
         penalties.append("Some exposure inputs are missing for this area.")
@@ -92,7 +93,7 @@ def _confidence(p: float, p_low: float, p_high: float, q: pd.Series, quality: st
         "level": level,
         "probability": round(p, 4),
         "probability_range": [round(p_low, 4), round(p_high, 4)],
-        "range_method": "Model re-run with the 72 h forecast scaled to 0.7× and 1.4× (typical forecast error).",
+        "range_method": range_method,
         "reasons": notes,
         "limitations": [
             "This is a decision-support estimate, not an official warning.",
@@ -158,6 +159,25 @@ def run_assessments(
     return runs
 
 
+def probability_range(model: LoadedModel, scaled: list[pd.DataFrame], p: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """10th to 90th percentile over model uncertainty and forecast error. Always contains the estimate itself."""
+    if model.members and model.error_factors:
+        runs = np.concatenate([model.predict_members(X) for X in scaled])
+        lo, hi = np.percentile(runs, [10, 90], axis=0)
+    else:  # models trained before uncertainty estimation existed
+        runs = np.stack([model.predict(X) for X in scaled])
+        lo, hi = runs.min(axis=0), runs.max(axis=0)
+    return np.minimum(lo, p), np.maximum(hi, p)
+
+
+def range_method(model: LoadedModel) -> str:
+    if model.members and model.error_factors:
+        return (f"10th to 90th percentile of {len(model.members) * len(model.error_factors)} runs: {len(model.members)} models "
+                f"trained on resampled months, each with the forecast scaled by {model.error_factors[0]:.2f}× to "
+                f"{model.error_factors[-1]:.2f}× (past forecast errors).")
+    return "Model re-run with the 72 h forecast scaled to 0.7× and 1.4× (typical forecast error)."
+
+
 def _run_one(db, run, cube, sectors, exposure, model: LoadedModel, cfg, dq, base_end, by_prov, demo,
              with_recommendations, notify):
     issue = run.issue_date
@@ -167,7 +187,7 @@ def _run_one(db, run, cube, sectors, exposure, model: LoadedModel, cfg, dq, base
 
     if di is None:
         X = pd.DataFrame({"area_id": cube.area_ids})
-        for f in FEATURES:
+        for f in EXTENDED_FEATURES + CONTEXT_FEATURES:
             X[f] = np.nan
         Q = pd.DataFrame({"area_id": cube.area_ids, "obs_days_7": 0, "obs_days_30": 0, "has_forecast": False,
                           "has_terrain": False, "has_population": False})
@@ -190,16 +210,15 @@ def _run_one(db, run, cube, sectors, exposure, model: LoadedModel, cfg, dq, base
 
     ok = ~X.area_id.isin(reasons_insufficient.keys())
     p = np.full(len(X), np.nan)
-    contrib = np.zeros((len(X), len(FEATURES)))
+    contrib = np.zeros((len(X), len(model.features)))
     p_lo = np.full(len(X), np.nan)
     p_hi = np.full(len(X), np.nan)
     if ok.any():
         p[ok.values] = model.predict(X[ok])
         contrib[ok.values] = model.contributions(X[ok])
-        Xl, _ = feature_matrix(_scaled_cube(cube, di, 0.7), exposure, np.array([di]), clim_base_end=base_end)
-        Xh, _ = feature_matrix(_scaled_cube(cube, di, 1.4), exposure, np.array([di]), clim_base_end=base_end)
-        p_lo[ok.values] = model.predict(Xl[ok.values])
-        p_hi[ok.values] = model.predict(Xh[ok.values])
+        scaled = [feature_matrix(_scaled_cube(cube, di, k), exposure, np.array([di]), clim_base_end=base_end)[0][ok.values]
+                  for k in model.error_factors or [0.7, 1.4]]
+        p_lo[ok.values], p_hi[ok.values] = probability_range(model, scaled, p[ok.values])
 
     rows: list[RiskAssessment] = []
     counts: Counter = Counter()
@@ -209,7 +228,8 @@ def _run_one(db, run, cube, sectors, exposure, model: LoadedModel, cfg, dq, base
         meta = sectors.loc[aid]
         ex = exposure.loc[aid] if aid in exposure.index else None
         q = Qi.loc[aid]
-        fvals = {f: (None if pd.isna(row.get(f)) else round(float(row.get(f)), 4)) for f in FEATURES + CONTEXT_FEATURES}
+        # full precision: tree models split on exact values, and the simulator scores these again
+        fvals = {f: (None if pd.isna(row.get(f)) else float(row.get(f))) for f in EXTENDED_FEATURES + CONTEXT_FEATURES}
         if aid in reasons_insufficient:
             cat, score, level = "Insufficient Data", None, None
             quality = "insufficient"
@@ -222,9 +242,9 @@ def _run_one(db, run, cube, sectors, exposure, model: LoadedModel, cfg, dq, base
             score = float(p[i])
             cat = categorize(score, cfg)
             quality = "complete" if q.has_population else "partial"
-            factors = _explain(contrib[i], row)
+            factors = _explain(contrib[i], row, model.features)
             level, conf = _confidence(score, float(min(p_lo[i], p_hi[i])), float(max(p_lo[i], p_hi[i])), q, quality,
-                                      by_prov.get(meta.province), cfg, demo)
+                                      by_prov.get(meta.province), cfg, demo, range_method(model))
         counts[cat] += 1
         impact = None
         if ex is not None:
@@ -303,7 +323,7 @@ def _notify(db: Session, run: AssessmentRun, rows: list[RiskAssessment], sectors
     vh = sum(a.risk_category == "Very High" for a in flagged)
     for u in users:
         if u.role in NOTIFY_ROLES:
-            db.add(Notification(
+            notify_user(db, Notification(
                 user_id=u.user_id, run_id=run.run_id, assessment_id=flagged[0].assessment_id,
                 title=f"{len(flagged)} sectors assessed High or Very High for {window}",
                 notification_message=f"New assessment issued {run.issue_date:%d %b %Y}: " + "; ".join(names) + more + ".",
@@ -312,7 +332,7 @@ def _notify(db: Session, run: AssessmentRun, rows: list[RiskAssessment], sectors
         elif u.role == "district_authority" and u.area_id is not None:
             mine = [a for a in flagged if int(sectors.loc[a.area_id].district_id) == u.area_id]
             if mine:
-                db.add(Notification(
+                notify_user(db, Notification(
                     user_id=u.user_id, run_id=run.run_id, assessment_id=mine[0].assessment_id,
                     title=f"{len(mine)} sector(s) in your district assessed High or Very High for {window}",
                     notification_message="; ".join(
