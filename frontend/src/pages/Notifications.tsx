@@ -1,10 +1,13 @@
+import { useState } from 'react'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link } from 'react-router-dom'
 import { api } from '../lib/api'
 import { dt } from '../lib/format'
+import { DeliveryLog, NotificationChannels } from '../components/NotificationChannels'
 import { Alert, Card, ErrorBox, Loading } from '../components/ui'
 
 export default function Notifications() {
+  const [tab, setTab] = useState<'inbox' | 'channels' | 'log'>('inbox')
   const qc = useQueryClient()
   const q = useQuery({ queryKey: ['notifications'], queryFn: () => api('/notifications') })
   const m = useMutation({
@@ -20,7 +23,12 @@ export default function Notifications() {
         </div>
       </div>
       <Alert level="info">External public warnings are distributed only through approved institutional procedures.</Alert>
-      {q.isLoading ? <Loading /> : q.error ? <ErrorBox error={q.error} /> : (
+      <div className="tabs" role="tablist">
+        {([['inbox', 'Inbox'], ['channels', 'Email and SMS'], ['log', 'Delivery log']] as const).map(([k, v]) => (
+          <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{v}</button>
+        ))}
+      </div>
+      {tab === 'channels' ? <NotificationChannels /> : tab === 'log' ? <DeliveryLog /> : q.isLoading ? <Loading /> : q.error ? <ErrorBox error={q.error} /> : (
         <Card title="Your notifications" subtitle={Object.entries(q.data.counts).map(([k, v]) => `${v} ${k}`).join(' · ') || 'none'}>
           {q.data.items.length === 0 ? <div className="empty">No notifications for your role.</div> : q.data.items.map((n: any) => (
             <div key={n.notification_id} style={{ padding: '12px 0', borderBottom: '1px solid var(--line)' }}>
