@@ -1,7 +1,7 @@
 from datetime import date, timedelta
 
 import pandas as pd
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Query
 from pydantic import BaseModel
 from sqlalchemy import select, text
 from sqlalchemy.orm import Session
@@ -11,6 +11,8 @@ from ..models import AssessmentRun, GeographicArea, RiskAssessment, User
 from ..security import audit, can, get_current_user, require
 from ..services import rainfall as rf
 from ..services.assessment import run_assessments
+from ..services.delivery import deliver_pending
+from ..services.scenarios import sensitivity
 from ..services.features import FEATURE_INFO, UNAVAILABLE_FEATURES
 from .common import CATEGORY_RANK, check_area_scope, get_run, run_out, sector_ids_for
 
@@ -59,7 +61,7 @@ class RunIn(BaseModel):
 
 
 @router.post("/assessments/runs", status_code=201)
-def create_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(require("run_assessment"))):
+def create_run(body: RunIn, tasks: BackgroundTasks, db: Session = Depends(get_db), user: User = Depends(require("run_assessment"))):
     if body.mode not in ("operational", "backtest"):
         raise HTTPException(422, "mode must be operational or backtest")
     try:
@@ -68,6 +70,7 @@ def create_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(
         raise HTTPException(409, str(e))
     audit(db, user, "assessment_run", "assessment_run", run.run_id, {"issue_date": str(body.issue_date), "mode": body.mode})
     db.commit()
+    tasks.add_task(deliver_pending)
     return run_out(run)
 
 
@@ -211,6 +214,16 @@ def assessment_detail(assessment_id: int, db: Session = Depends(get_db), user: U
         "outcome": {"observed_window": observed_window, "impacts_reported": impacts} if observed_window else None,
         "neighbours": neighbours,
     }
+
+
+@router.get("/assessments/{assessment_id}/sensitivity")
+def assessment_sensitivity(assessment_id: int, db: Session = Depends(get_db), user: User = Depends(require("view_details"))):
+    """How this sector's likelihood responds to more or less forecast rain."""
+    a = db.get(RiskAssessment, assessment_id)
+    if a is None:
+        raise HTTPException(404, "Assessment not found")
+    check_area_scope(db, user, a.area_id)
+    return sensitivity(db, a)
 
 
 @router.get("/assessments/area/{area_id}/history")
