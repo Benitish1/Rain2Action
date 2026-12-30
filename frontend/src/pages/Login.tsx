@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { api } from '../lib/api'
 import { useAuth } from '../lib/auth'
@@ -72,6 +73,7 @@ export default function Login() {
           <button className="btn primary" disabled={busy} style={{ justifyContent: 'center', padding: '10px 12px' }}>
             {busy ? 'Signing in…' : 'Sign in'}
           </button>
+          {health.data?.public_reporting && <Link className="btn" to="/report" style={{ justifyContent: 'center' }}>Report rain damage (no account needed)</Link>}
           {health.data?.demo_mode && (
             <div className="card" style={{ padding: 12 }}>
               <div className="row between">
