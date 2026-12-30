@@ -68,3 +68,10 @@ export async function api<T = any>(path: string, opts: { method?: string; body?:
   }
   return res.status === 204 ? (undefined as T) : res.json()
 }
+
+/** Files that need the sign-in token, such as report photos. */
+export async function fetchBlob(path: string): Promise<Blob> {
+  const res = await fetch(`/api${path}`, { headers: { Authorization: `Bearer ${tokenStore.get()}` } })
+  if (!res.ok) throw new ApiError(res.status, fallbackMessage(res.status, res.statusText))
+  return res.blob()
+}
