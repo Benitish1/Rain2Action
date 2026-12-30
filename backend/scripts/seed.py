@@ -1,6 +1,6 @@
 """Build a complete demonstration database.
 
-    python scripts/seed.py            # full rebuild (drops all tables)
+    python scripts/seed.py            # full rebuild: DROPS ALL TABLES, including synced CHIRPS data and community reports
     python scripts/seed.py --no-backtest
     python scripts/seed.py --start-year 2024   # ~3 years of history: fits a 0.5 GB free database
 
@@ -35,7 +35,7 @@ from app.models import (  # noqa: E402
     User,
 )
 from app.security import hash_password  # noqa: E402
-from app.services import risk_model  # noqa: E402
+from app.services import infrastructure, risk_model  # noqa: E402
 from app.services.assessment import run_assessments  # noqa: E402
 from app.services.simulation import SIM_SOURCE, simulate  # noqa: E402
 
@@ -164,6 +164,8 @@ def main() -> int:
             ))
     db.commit()
 
+    log(f"  infrastructure layer: {infrastructure.load(db)}", t0)
+
     log("Simulating rainfall, forecasts and impacts (DEMO DATA)", t0)
     sec = areas[areas.level == "sector"].copy()
     pts = sec.geometry.representative_point()
@@ -249,7 +251,7 @@ def main() -> int:
         split = dict(train_end=date(ref.year - 2, 12, 31), val_end=date(ref.year - 1, 12, 31))
         if split["train_end"] < sim_start:
             raise SystemExit("--start-year leaves no training years; use at least 3 years of history")
-    rec = risk_model.train_and_register(db, version="0.1.0", **split)
+    rec = risk_model.train_and_register(db, version="0.2.0", **split)
     log(f"  active model {rec.version} ({rec.algorithm}); test metrics: {risk_model.summarize(rec)}", t0)
 
     from app.services.features import load_cube
