@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { api, tokenStore } from '../lib/api'
 import { useAuth } from '../lib/auth'
 import { d, dt, n0, pct } from '../lib/format'
+import { ClimateSources } from '../components/ClimateSources'
 import { Alert, Bar, Card, ErrorBox, Icon, KindTag, Loading } from '../components/ui'
 
 const TYPE_LABEL: Record<string, string> = {
@@ -15,7 +16,7 @@ const TYPE_LABEL: Record<string, string> = {
 
 export default function DataManagement() {
   const { can } = useAuth()
-  const [tab, setTab] = useState<'import' | 'datasets' | 'quality'>('import')
+  const [tab, setTab] = useState<'sources' | 'import' | 'datasets' | 'quality'>('sources')
   return (
     <>
       <div className="page-head">
@@ -25,12 +26,13 @@ export default function DataManagement() {
         </div>
       </div>
       <div className="tabs" role="tablist">
-        {(['import', 'datasets', 'quality'] as const).map((t) => (
+        {(['sources', 'import', 'datasets', 'quality'] as const).map((t) => (
           <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>
-            {t === 'import' ? 'Imports' : t === 'datasets' ? 'Dataset registry' : 'Data quality'}
+            {t === 'sources' ? 'Live sources' : t === 'import' ? 'Imports' : t === 'datasets' ? 'Dataset registry' : 'Data quality'}
           </button>
         ))}
       </div>
+      {tab === 'sources' && <ClimateSources />}
       {tab === 'import' && (can('import_data') ? <ImportTab /> : <><Alert level="info">Your role can view imports but not upload data.</Alert><ImportHistory /></>)}
       {tab === 'datasets' && <Datasets />}
       {tab === 'quality' && <Quality />}
