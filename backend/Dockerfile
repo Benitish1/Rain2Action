@@ -14,4 +14,5 @@ USER r2a
 
 EXPOSE 8000
 # Hosts such as Render set $PORT; default 8000 for docker compose
-CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
+# migrate.py only adds what is missing, so it is safe at every start
+CMD ["sh", "-c", "python scripts/migrate.py && exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
