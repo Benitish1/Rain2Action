@@ -135,6 +135,8 @@ def osm_roads() -> gpd.GeoDataFrame | None:
     lines = []
     for el in data.get("elements", []):
         geom = el.get("geometry")
+        if el.get("tags", {}).get("highway", "primary").startswith("tertiary"):
+            continue  # "main roads" are secondary and above; tertiary roads are used by prepare_infrastructure.py
         if el.get("type") == "way" and geom and len(geom) >= 2:
             lines.append(LineString([(g["lon"], g["lat"]) for g in geom]))
     return gpd.GeoDataFrame(geometry=lines, crs=4326) if lines else None
