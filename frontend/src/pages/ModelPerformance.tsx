@@ -5,14 +5,18 @@ import { useAuth } from '../lib/auth'
 import { d, dt, n0, pct } from '../lib/format'
 import { Alert, Card, ErrorBox, Loading, Stat } from '../components/ui'
 import { useConfirm } from '../components/Confirm'
+import { ModelMonitoring } from '../components/ModelMonitoring'
 import { Chart } from '../components/Chart'
 
 const f3 = (v: number | null | undefined) => (v == null ? '–' : v.toFixed(3))
-const ALG: Record<string, string> = { logistic_regression: 'Logistic regression (baseline)', xgboost: 'XGBoost (monotone-constrained)' }
+const ALG: Record<string, string> = {
+  logistic_regression: 'Logistic regression (baseline)', logistic_regression_extended: 'Logistic regression (more inputs)',
+  xgboost: 'XGBoost (monotone-constrained)' }
 const FEAT: Record<string, string> = {
   forecast_72h_mm: 'Forecast 72 h rainfall', forecast_72h_percentile: 'Forecast vs climatology', observed_7d_mm: 'Rain past 7 days',
   observed_30d_mm: 'Rain past 30 days', elevation_m: 'Elevation', slope_deg: 'Mean slope', steep_area_fraction: 'Steep terrain share',
-  log_population_density: 'Population density',
+  log_population_density: 'Population density', observed_3d_mm: 'Rain past 3 days', antecedent_index_mm: 'Ground wetness index',
+  rain_on_steep_mm: 'Forecast rain on steep land', drainage_density: 'River and stream density', built_up_fraction: 'Built-up share',
 }
 
 const bandStart = (label: string) => (label.startsWith('<') ? -1 : label.startsWith('>') ? 1e9 : parseFloat(label))
@@ -90,7 +94,8 @@ function ModelDetail({ m }: { m: any }) {
   const t = ev.test[m.algorithm]
   const td = m.training_dataset
   const thresholdRows = Object.entries(t.at_threshold) as [string, any][]
-  const imp = Object.entries(ev.feature_importance as Record<string, number>).sort((a, b) => a[1] - b[1])
+  const perm = ev.permutation_importance as Record<string, number> | undefined
+  const imp = Object.entries((perm ?? ev.feature_importance) as Record<string, number>).sort((a, b) => a[1] - b[1])
   return (
     <>
       {m.trained_on_simulated_data && (
@@ -106,6 +111,8 @@ function ModelDetail({ m }: { m: any }) {
         <Stat label="Brier score" value={t.brier.toFixed(4)} foot="probability accuracy; lower is better" />
       </div>
 
+      <ModelMonitoring id={m.model_id} feat={FEAT} />
+
       <div className="grid g2">
         <Card title="What the model predicts">
           <p>{m.target_definition}</p>
@@ -114,6 +121,7 @@ function ModelDetail({ m }: { m: any }) {
             <dt>Selection rule</dt><dd>{ev.selected_by}</dd>
             <dt>Inputs</dt><dd>{m.features.map((f: string) => FEAT[f] ?? f).join(', ')}</dd>
             <dt>Not yet available</dt><dd>{Object.keys(td.unavailable_inputs ?? {}).join(', ').replace(/_/g, ' ')}</dd>
+            {ev.uncertainty && <><dt>Uncertainty range</dt><dd>{ev.uncertainty.method} {ev.uncertainty.members} refits.</dd></>}
             <dt>Artifact</dt><dd><code>{m.artifact}</code></dd>
           </dl>
         </Card>
@@ -155,7 +163,7 @@ function ModelDetail({ m }: { m: any }) {
             },
           ]} layout={{ hovermode: 'closest', xaxis: { title: { text: 'mean predicted likelihood' }, tickformat: '.0%' }, yaxis: { title: { text: 'observed frequency' }, tickformat: '.0%' } }} />
         </Card>
-        <Card title="Average influence of each input" subtitle={m.algorithm === 'xgboost' ? 'Mean absolute contribution (log-odds), test period' : 'Absolute standardised coefficient'}>
+        <Card title="Average influence of each input" subtitle={perm ? 'Loss of PR-AUC when the input is shuffled' : m.algorithm === 'xgboost' ? 'Mean absolute contribution (log-odds), test period' : 'Absolute standardised coefficient'}>
           <Chart height={260} data={[{
             type: 'bar', orientation: 'h', x: imp.map((x) => x[1]), y: imp.map((x) => FEAT[x[0]] ?? x[0]), marker: { color: '#257de0' },
             hovertemplate: '%{x:.3f}<extra></extra>',
