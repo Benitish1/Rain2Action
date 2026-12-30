@@ -22,6 +22,8 @@ services:
       R2A_DATABASE_URL: postgresql+psycopg://rain2action:rain2action@db:5432/rain2action
       R2A_JWT_SECRET: ${R2A_JWT_SECRET:-change-me}
       R2A_CORS_ORIGINS: '["http://localhost:8080"]'
+      R2A_APP_URL: http://localhost:8080
+      R2A_SCHEDULER_ENABLED: ${R2A_SCHEDULER_ENABLED:-false}
     volumes:
       - ./backend/model_store:/app/model_store
     depends_on:
