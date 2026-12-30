@@ -26,6 +26,7 @@ import pandas as pd
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
+from ..config import get_settings
 from ..models import DataImport, Dataset
 
 RWANDA_BBOX = (28.85, -2.85, 30.90, -1.04)  # lon_min, lat_min, lon_max, lat_max (with a small margin)
@@ -52,6 +53,9 @@ ALIASES = {
 }
 IMPACT_CATEGORIES = {"flooding", "urban_flooding", "flash_flood", "landslide", "infrastructure_damage", "crop_damage",
                      "house_damage", "casualties", "other"}
+
+
+DEMO_NOTE = "Stored as a real product, separate from the simulated series used by the demonstration."
 
 
 @dataclass
@@ -291,8 +295,19 @@ def validate(df: pd.DataFrame, import_type: str, db: Session, now: datetime) -> 
 
 def _upsert_area_rainfall(db: Session, rows: pd.DataFrame, data_kind: str, source: str, dataset_id: int | None,
                           import_id: int):
+    """Write daily sector rainfall. Observed values are also kept per product, and in demo mode *only* there:
+    the operational series is simulated and must not become a mix of real and synthetic days."""
     if rows.empty:
         return
+    if data_kind == "observed":
+        from .climate import store_product
+
+        product = "meteo_rwanda" if "meteo rwanda" in source.lower() else "imported"
+        store_product(db, product, rows.assign(
+            stage="final", quality_status=rows.get("quality_status", pd.Series("valid", index=rows.index))),
+            dataset_id, import_id)
+        if get_settings().demo_mode:
+            return
     db.execute(text(
         "INSERT INTO area_rainfall_daily (area_id, date, rainfall_mm, data_kind, source, quality_status, dataset_id, import_id) "
         "SELECT * FROM unnest(CAST(:a AS int[]), CAST(:d AS date[]), CAST(:r AS float8[]), CAST(:k AS text[]), "
@@ -306,6 +321,13 @@ def _upsert_area_rainfall(db: Session, rows: pd.DataFrame, data_kind: str, sourc
         "q": rows.get("quality_status", pd.Series(["valid"] * len(rows))).tolist(),
         "ds": [dataset_id] * len(rows), "im": [import_id] * len(rows),
     })
+
+
+def station_daily_means(out: pd.DataFrame) -> pd.DataFrame:
+    """Daily total of each station first, then the mean across the stations of a sector."""
+    local = out.assign(date=out.time.dt.tz_convert("Africa/Kigali").dt.date)
+    return local.groupby(["sector_id", "date", "station_id"]).rainfall_mm.sum().groupby(level=[0, 1]).mean() \
+        .reset_index().rename(columns={"sector_id": "area_id"})
 
 
 def store(db: Session, import_type: str, out: pd.DataFrame, suspect: pd.Series, imp: DataImport, ds: Dataset) -> dict:
@@ -339,15 +361,18 @@ def store(db: Session, import_type: str, out: pd.DataFrame, suspect: pd.Series, 
         summary["observations_inserted"] = res.rowcount
         summary["already_present"] = len(out) - res.rowcount
         # daily station totals -> areal rainfall for the sector containing each station (mean of its stations)
-        daily = out.assign(date=out.time.dt.tz_convert("Africa/Kigali").dt.date).groupby(["sector_id", "date"]) \
-            .rainfall_mm.sum().groupby(level=[0, 1]).mean().reset_index().rename(columns={"sector_id": "area_id"})
+        daily = station_daily_means(out)
         _upsert_area_rainfall(db, daily, kind, f"{source} (station daily totals)", ds.dataset_id, imp.import_id)
         summary["stations"] = len(stations)
         summary["sector_days_updated"] = len(daily)
+        if kind == "observed" and get_settings().demo_mode:
+            summary["note"] = DEMO_NOTE
     elif import_type == "area_rainfall":
         rows = out.assign(quality_status=["suspect" if s else "valid" for s in suspect.loc[out.index]])
         _upsert_area_rainfall(db, rows, kind, source, ds.dataset_id, imp.import_id)
         summary["sector_days_updated"] = len(rows)
+        if kind == "observed" and get_settings().demo_mode:
+            summary["note"] = DEMO_NOTE
     elif import_type == "forecasts":
         db.execute(text(
             "INSERT INTO weather_forecasts (area_id, issue_time, valid_start, valid_end, forecast_horizon, rainfall_estimate, "
@@ -528,6 +553,7 @@ def run_import(db: Session, *, content: bytes, filename: str, import_type: str, 
 def _extend_coverage(db: Session, ds: Dataset):
     r = db.execute(text(
         "SELECT min(d), max(d) FROM (SELECT date AS d FROM area_rainfall_daily WHERE dataset_id = :i "
+        "UNION ALL SELECT date FROM rainfall_products WHERE dataset_id = :i "
         "UNION ALL SELECT (issue_time AT TIME ZONE 'UTC')::date FROM weather_forecasts WHERE dataset_id = :i "
         "UNION ALL SELECT (event_time AT TIME ZONE 'UTC')::date FROM impact_reports WHERE dataset_id = :i) x"
     ), {"i": ds.dataset_id}).first()
