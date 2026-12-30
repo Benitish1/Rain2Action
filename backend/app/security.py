@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import threading
+import time
+from collections import defaultdict, deque
 from datetime import datetime, timedelta, timezone
 
 import bcrypt
@@ -38,6 +41,10 @@ PERMISSIONS: dict[str, set[str]] = {
     "train_models": {"admin", "researcher"},
     "manage_users": {"admin"},
     "view_audit": {"admin"},
+    "view_reports": {"admin", "meteorologist", "disaster_officer", "district_authority"},
+    "review_reports": {"admin", "disaster_officer", "district_authority"},
+    "run_scenarios": {"admin", "meteorologist", "disaster_officer", "district_authority", "researcher"},
+    "view_deliveries": {"admin"},
 }
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/api/auth/token")
@@ -67,11 +74,13 @@ def get_current_user(token: str = Depends(oauth2_scheme), db: Session = Depends(
                              headers={"WWW-Authenticate": "Bearer"})
     try:
         payload = jwt.decode(token, s.jwt_secret, algorithms=[s.jwt_algorithm])
-        uid = int(payload["sub"])
+        uid, issued = int(payload["sub"]), int(payload["iat"])
     except (jwt.PyJWTError, KeyError, ValueError):
         raise cred_exc
     user = db.get(User, uid)
     if user is None or user.account_status != "active":
+        raise cred_exc
+    if user.password_changed_at and issued < int(user.password_changed_at.timestamp()):
         raise cred_exc
     return user
 
@@ -87,6 +96,26 @@ def require(capability: str):
         return user
 
     return dep
+
+
+_hits: dict[str, deque] = defaultdict(deque)
+_hits_lock = threading.Lock()
+
+
+def rate_limit(key: str, limit: int, seconds: int) -> None:
+    """Sliding-window limit, in memory: enough for the single API process this service runs as."""
+    now = time.monotonic()
+    with _hits_lock:
+        if len(_hits) > 10_000:  # drop idle clients
+            for k in [k for k, q in _hits.items() if not q or q[-1] < now - 3600]:
+                del _hits[k]
+        q = _hits[key]
+        while q and q[0] < now - seconds:
+            q.popleft()
+        if len(q) >= limit:
+            raise HTTPException(429, "Too many requests. Please try again later.",
+                                headers={"Retry-After": str(int(seconds - (now - q[0])) + 1)})
+        q.append(now)
 
 
 def audit(db: Session, user: User | None, action: str, entity: str | None = None, entity_id=None, details: dict | None = None):
