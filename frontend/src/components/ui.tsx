@@ -26,6 +26,9 @@ const PATHS: Record<string, string> = {
   moon: 'M12.3 2a10 10 0 1 0 9.7 12.4A8 8 0 0 1 12.3 2z',
   print: 'M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3zm-3 11H8v-5h8v5zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM18 3H6v4h12V3z',
   download: 'M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z',
+  home: 'M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z',
+  report: 'M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8l-5 4V4a1 1 0 0 1 1-1zm7 3v5h2V6h-2zm0 6.5v2h2v-2h-2z',
+  sliders: 'M3 6h9v2H3zm13 0h5v2h-5zM13 4h2v6h-2zM3 16h3v2H3zm7 0h11v2H10zM7 14h2v6H7zM3 11h12v2H3zm15 0h3v2h-3zm-2-2h2v6h-2z',
   pulse: 'M3 13h4l3-8 4 14 3-6h4v-2h-5.2L14 14.6 10 1 6.3 11H3z',
 }
 
